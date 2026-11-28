@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="#s"?>
+<i>
+  <!--
+mikufans录播姬 2.18.1-codex-danmaku-reconnect-singleflight.1+22.Branch.codex-danmaku-reconnect-singleflight.Sha.d7fd76001d74eb4aa01441c7793be8d779309d55
+https://rec.danmuji.org/user/danmaku/
+本文件的弹幕信息兼容mikufans主站视频弹幕XML格式
+本XML自带样式可以在浏览器里打开（推荐使用Chrome）
+
+sc 为SuperChat
+gift为礼物
+guard为上船
+
+attribute "raw" 为原始数据
+-->
+  <chatserver>chat.bilibili.com</chatserver>
+  <chatid>0</chatid>
+  <mission>0</mission>
+  <maxlimit>1000</maxlimit>
+  <state>0</state>
+  <real_name>0</real_name>
+  <source>0</source>
+  <BililiveRecorder version="2.18.1-codex-danmaku-reconnect-singleflight.1+22" />
+  <BililiveRecorderRecordInfo roomid="31368705" shortid="0" name="米汀Nagisa" title="看看「塞尔达传说：智慧的再现」" areanameparent="虚拟主播" areanamechild="虚拟日常" start_time="2026-11-29T02:49:49.3008957+08:00" />
+  <BililiveRecorderXmlStyle><z:stylesheet version="1.0" id="s" xml:id="s" xmlns:z="http://www.w3.org/1999/XSL/Transform"><z:output method="html"/><z:template match="/"><html><meta name="viewport" content="width=device-width"/><title>mikufans录播姬弹幕文件 - <z:value-of select="/i/BililiveRecorderRecordInfo/@name"/></title><style>body{margin:0}h1,h2,p,table{margin-left:5px}table{border-spacing:0}td,th{border:1px solid grey;padding:1px}th{position:sticky;top:0;background:#4098de}tr:hover{background:#d9f4ff}div{overflow:auto;max-height:80vh;max-width:100vw;width:fit-content}</style><h1><a href="https://rec.danmuji.org">mikufans录播姬</a>弹幕XML文件</h1><p>本文件不支持在 IE 浏览器里预览，请使用 Chrome Firefox Edge 等浏览器。</p><p>文件用法参考文档 <a href="https://rec.danmuji.org/user/danmaku/">https://rec.danmuji.org/user/danmaku/</a></p><table><tr><td>录播姬版本</td><td><z:value-of select="/i/BililiveRecorder/@version"/></td></tr><tr><td>房间号</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@roomid"/></td></tr><tr><td>主播名</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@name"/></td></tr><tr><td>录制开始时间</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@start_time"/></td></tr><tr><td><a href="#d">弹幕</a></td><td>共<z:value-of select="count(/i/d)"/>条记录</td></tr><tr><td><a href="#guard">上船</a></td><td>共<z:value-of select="count(/i/guard)"/>条记录</td></tr><tr><td><a href="#sc">SC</a></td><td>共<z:value-of select="count(/i/sc)"/>条记录</td></tr><tr><td><a href="#gift">礼物</a></td><td>共<z:value-of select="count(/i/gift)"/>条记录</td></tr></table><h2 id="d">弹幕</h2><div id="dm"><table><tr><th>用户名</th><th>出现时间</th><th>用户ID</th><th>弹幕</th><th>参数</th></tr><z:for-each select="/i/d"><tr><td><z:value-of select="@user"/></td><td></td><td></td><td><z:value-of select="."/></td><td><z:value-of select="@p"/></td></tr></z:for-each></table></div><script>Array.from(document.querySelectorAll('#dm tr')).slice(1).map(t=>t.querySelectorAll('td')).forEach(t=>{let p=t[4].textContent.split(','),a=p[0];t[1].textContent=`${(Math.floor(a/60/60)+'').padStart(2,0)}:${(Math.floor(a/60%60)+'').padStart(2,0)}:${(a%60).toFixed(3).padStart(6,0)}`;t[2].innerHTML=`&lt;a target=_blank rel="nofollow noreferrer" href="https://space.bilibili.com/${p[6]}"&gt;${p[6]}&lt;/a&gt;`})</script><h2 id="guard">舰长购买</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>舰长等级</th><th>购买数量</th><th>出现时间</th></tr><z:for-each select="/i/guard"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="@level"/></td><td><z:value-of select="@count"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div><h2 id="sc">SuperChat 醒目留言</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>内容</th><th>显示时长</th><th>价格</th><th>出现时间</th></tr><z:for-each select="/i/sc"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="."/></td><td><z:value-of select="@time"/></td><td><z:value-of select="@price"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div><h2 id="gift">礼物</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>礼物名</th><th>礼物数量</th><th>出现时间</th></tr><z:for-each select="/i/gift"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="@giftname"/></td><td><z:value-of select="@giftcount"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div></html></z:template></z:stylesheet></BililiveRecorderXmlStyle>
+  <d p="26.405,4,25,14893055,1795891818801,0,360569,0" user="米汀家的夜阑梦雪">哇啊啊</d>
+  <d p="34.198,1,25,14893055,1795891825992,0,351531386,0" user="invins-">只是开了个入口</d>
+  <d p="40.704,4,25,14893055,1795891832743,0,360569,0" user="米汀家的夜阑梦雪">意思是我们还没进圣域吗</d>
+  <d p="69.309,4,25,14893055,1795891860995,0,360569,0" user="米汀家的夜阑梦雪">太努力了塞尔达</d>
+  <d p="82.299,4,25,14893055,1795891874933,0,360569,0" user="米汀家的夜阑梦雪">终于进来了</d>
+  <d p="100.500,4,25,14893055,1795891892203,0,360569,0" user="米汀家的夜阑梦雪">看一眼（</d>
+  <d p="107.014,4,25,14893055,1795891899152,0,360569,0" user="米汀家的夜阑梦雪">怎么不是绿帽剑士</d>
+  <d p="129.094,1,25,14893055,1795891921806,0,351531386,0" user="invins-">三点钟，也还早</d>
+  <gift ts="131.583" user="田中水陆两栖" uid="185370871" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="131.890,4,25,14893055,1795891923498,0,360569,0" user="米汀家的夜阑梦雪">哈哈</d>
+  <d p="139.340,1,25,16777215,1795891931147,0,294605335,0" user="短衣射虎">喜欢</d>
+  <d p="142.095,4,25,14893055,1795891934597,0,360569,0" user="米汀家的夜阑梦雪">进来看一眼</d>
+  <d p="143.397,1,25,16777215,1795891935366,0,76566583,0" user="_OOT_">可以直接同步移过去会快点</d>
+  <d p="156.410,1,25,16777215,1795891948348,0,228879,0" user="嘁里咔嚓剑">能推动比人高比人宽的大石头已经很了不起了（</d>
+  <d p="173.295,4,25,14893055,1795891965866,0,360569,0" user="米汀家的夜阑梦雪">塞尔达也有力量手套</d>
+  <d p="195.397,4,25,14893055,1795891987765,0,360569,0" user="米汀家的夜阑梦雪">怪还没打</d>
+  <d p="205.807,1,25,16777215,1795891997710,0,228879,0" user="嘁里咔嚓剑">能用东西卡住吗</d>
+  <d p="213.633,4,25,14893055,1795892005458,0,360569,0" user="米汀家的夜阑梦雪">看起来是乌鸦的特性</d>
+  <d p="217.349,1,25,16772431,1795892009324,0,79902177,0" user="硬果水糖">哈哈</d>
+  <d p="218.797,1,25,14893055,1795892011225,0,351531386,0" user="invins-">应该要先铺路一直拉着过去吧</d>
+  <d p="226.535,1,25,16777215,1795892018639,0,12314,0" user="王小明">乌鸦的机制</d>
+  <d p="227.908,4,25,14893055,1795892019935,0,360569,0" user="米汀家的夜阑梦雪">首次攻击敌人必掉10块</d>
+  <d p="247.392,4,25,14893055,1795892039233,0,360569,0" user="米汀家的夜阑梦雪">我数了就是十块</d>
+  <gift ts="260.309" user="冰吸生椰七分糖" uid="453090740" giftname="粉丝团灯牌" giftcount="1" />
+</i>
