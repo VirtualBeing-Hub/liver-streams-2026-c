@@ -1,0 +1,210 @@
+## 晚安回复
+
+---
+generatedAt: "2026-12-02T07:11:20.798Z"
+sourceHighlight: "录制-1791260716-20261202-120223-066-uu远程怎么收费了；；_AI_HIGHLIGHT.txt"
+provider: "daiYu"
+model: "gpt-6-luna"
+fallback: false
+attempts:
+  - provider: "daiYu"
+    model: "gpt-6-luna"
+    status: "success"
+    finishReason: "completed"
+    maxTokens: 100000
+    completionTokens: 488
+    promptTokens: 27609
+    cachedTokens: 4224
+    cacheWriteTokens: 0
+    reasoningTokens: 401
+    apiModeRequested: "responses"
+    apiModeUsed: "responses"
+    sharedPromptCacheKey: "952ebc8f53eeb09a28166469d5a7567065331d3802727201b620ad69f2466299"
+    sharedPromptPrefixChars: 35553
+    explicitPromptCache: "implicit_routed"
+    promptCacheRolloutBucket: 8111
+    totalTokens: 28097
+    requestId: "8a58de85-1465-4d9d-9664-a2c7aa9cb702"
+    responseId: "resp_0454bcdefdf2b16b016b0fc48fa45087d08f2c1dc1ff173424"
+    requestStarted: true
+---
+香草榜第六、海报里踮脚还嫌矮，犬绒这身高脑洞笑死我了；拼豆拼到店家关门也太投入，UU远程打卡讨论又把没上过班的困惑问全了。三个小时辛苦啦，记得吃饭喝水，晚上八点联动见！
+
+---
+
+## Highlight
+
+【摘要】(保留率: 前35%热度 + 10%随机)
+---
+【参与者】计划参与: 无
+【参与者】实际出声: 无
+【归属说明】名单不证明逐句身份；实际出声仅指音轨匹配，也可能来自被观看内容。UNKNOWN和匿名标签不可归给房主。
+---
+[0m] ▫️ [UNKNOWN] 嗯。[UNKNOWN] 嗯嗯。[UNKNOWN] 嗯嗯。[UNKNOWN] 嗯嗯。[UNKNOWN] 好冷。[UNKNOWN] 你好。[UNKNOWN] 我真的是崩溃了。[UNKNOWN] 怎么这么快呀。[UNKNOWN] 啊的灯牌谢谢金色梦的灯牌。[UNKNOWN] 谢谢樊东的灯牌。[UNKNOWN] 陪我免费用远程未来  (💬 mua(x4) / 爱你(x4) / 抱抱(x4) / 中午好 / 贴贴)
+[3m] ▫️ [UNKNOWN] 呃我后面后面就是把那个。[UNKNOWN] 嗯谢谢。[UNKNOWN] 哇十二月的第一个题图了。[UNKNOWN] 我不是这个意思啊等一下嘛。[UNKNOWN] 好吧好嘛等一下嘛。[UNKNOWN] 我人天穿裤子穿袜子呢还。[UNKNOWN] 想做为什么他又要做了啥报名啊。[UNKNOWN] 怎么这样等一下  (💬 狗王(x5) / 贴贴(x4) / 爱你 / 嘻嘻 / omg)
+[3m] 🔥 [UNKNOWN] 我去了。[UNKNOWN] 有啊。[UNKNOWN] 很冷的呀不穿裤子。[UNKNOWN] 不穿袜子很冷。[UNKNOWN] 没穿裤子。[UNKNOWN] 看香草宝。[UNKNOWN] 香草宝没有花礼花蕾的。[UNKNOWN] 怎么可能呢。[UNKNOWN] 他看香草宝为什么要打我呀。[UNKNOWN] 为什么  (💬 贴贴(x4) / mua / 爱你 / 穿裤子穿裤子 / omg)
+[4m] 🔥 [UNKNOWN] 那你开这个吧。[UNKNOWN] 对啊为他看下场榜为什么要打我。[UNKNOWN] 这是什么一个道理。[UNKNOWN] 这是啥一个道理呢。[UNKNOWN] 他为什么要当我的沙包名啊。[UNKNOWN] 为什么呀。[UNKNOWN] 啊真的是无主吗。[UNKNOWN] 那待会吧。[UNKNOWN] 我先穿个衣穿个裤子哦  (💬 都有 / 贴贴 / 她想当你沙包民 / 你是第六名啊我的绒绒 / 因为你比她排名高吧（)
+[4m] 🔥 [UNKNOWN] 第六名。[UNKNOWN] 又答应。[UNKNOWN] 唉等一下啊。[UNKNOWN] 咋没有人办一个粉丝香草榜啊。[UNKNOWN] 为什么为什么就一直在办人香当房。[UNKNOWN] 能不能办一个粉丝香号吧。[UNKNOWN] 哼。[UNKNOWN] 为什么。[UNKNOWN] 你问我靠哎。[UNKNOWN] 你换一个粉丝上淘宝吧  (💬 宝宝宝中午好 / 你个香合规女 / 才第六；； / 我们是六强 / 绒姐低了)
+[5m] 🔥 [UNKNOWN] 我感觉荣名挺挺排名应该挺高的。[UNKNOWN] 荣名很色啊我觉得荣名很色。[UNKNOWN] 嗯嗯。[UNKNOWN] 真的很热。[UNKNOWN] 哎呦穿个裤子。[UNKNOWN] 谢谢阿卡林的灯牌。[UNKNOWN] 谢沃克五零三三的灯牌。[UNKNOWN] 谢啊。[UNKNOWN] 在六是外一道灯牌  (💬 不香艹同担 / 不如nbz榜 / 你要干什么 / 你只是怕了 / 别草rr.m。。。)
+[6m] 🔥 [UNKNOWN] 谢谢早点早点的灯牌。[UNKNOWN] 谢谢又发射的灯牌。[UNKNOWN] 谢谢顾且的灯牌。[UNKNOWN] 谢谢裁缝的灯牌。[UNKNOWN] 在我昵称在哪等来自开心的样的吧。[UNKNOWN] 谢谢天降遨游盾牌。[UNKNOWN] 谢谢东明的盾牌。[UNKNOWN] 谢谢有。[UNKNOWN] 我真的感觉被蚊子咬了很多口  (💬 对同担没那么感兴趣 / 贴贴 / 绒姐不能在床上办公了 / 同担都是杯子 / 中午好小绒，你的声音好像有点沙哑)
+[7m] ▫️ [UNKNOWN] 就是我的哎余光中  (💬 爱你 / 呆呆 / 狗王 / 刷怪了 / 咬你)
+[9m] 🔥 [UNKNOWN] 谢谢银杏与秋风的灯牌。[UNKNOWN] 我瞅厌吧。[UNKNOWN] 那抽烟那个熟记的切片嗯。[UNKNOWN] 让我看。[UNKNOWN] 哦对。[UNKNOWN] 荣明今天的联动是晚上八点钟啊。[UNKNOWN] 大家。[UNKNOWN] 今天是晚上八点钟联动啊。[UNKNOWN] 谢谢快乐当狗的灯牌谢谢哦  (💬 爱你(x4) / 贴贴 / 狗王 / 没有 / 吐魂)
+[9m] 🔥 [UNKNOWN] 蓉姐在虎牙上好不好。[UNKNOWN] 死夺第六名有何感想。[UNKNOWN] 有点那个。[UNKNOWN] 体重都不在。[UNKNOWN] 直播间了。[UNKNOWN] 但是上了又出色才你知道吗。[UNKNOWN] 提度又没有自动续费。[UNKNOWN] 一看你就没给别人上提督。[UNKNOWN] 特大号大黑鼠啊  (💬 狗王(x3) / 没有 / 好的哦 / 是黄金矿工吗 / 贴贴)
+[10m] 🔥 [UNKNOWN] VR第三届VR。[UNKNOWN] 对今天是。[UNKNOWN] 今天是那个什么。[UNKNOWN] 相淘宝啊  (💬 爱你(x3) / 贴贴 / 呃呃 / 还真是没有 / 你上过？)
+[11m] ▫️ [UNKNOWN] 真的假的。[UNKNOWN] 谢福梅亚的灯牌。[UNKNOWN] 不是我靠给你们。[UNKNOWN] 不是恋童癖的没化妆。[UNKNOWN] 不是不去了我不谢谢。[UNKNOWN] 以后禁止禁止哗里。[UNKNOWN] 哈哩和终于终于见面了我靠。[UNKNOWN] 发这人在说什么呢。[UNKNOWN] 我真的受不了了我靠  (💬 嘻嘻(x6) / 呆呆(x3) / 哈哈哈 / 小狗名列前茅 / 怎么都统计进去了)
+[12m] 🔥 [UNKNOWN] 我以后要禁止他们俩见面了。[UNKNOWN] 我的天哪。[UNKNOWN] 我要赶紧搬到上海去。[UNKNOWN] 我害怕呀。[UNKNOWN] 周一周一你等我等来保护你。[UNKNOWN] 我靠。[UNKNOWN] 我真的受不了了。[UNKNOWN] 我去。[UNKNOWN] 我近水楼台了要。[UNKNOWN] 真的是我真我真的是服了  (💬 嘻嘻(x5) / 你已急哭(x3) / 哈哈哈哈 / 你担心啥 花礼是想当轴伊妈妈的人 / [花礼Harei收藏集表情包_有股味])
+[12m] 🔥 [UNKNOWN] 什么叫我真的是无语了。[UNKNOWN] 看看嗯真的别担心吗。[UNKNOWN] 大长。[UNKNOWN] 一六一一六一也这么低吗。[UNKNOWN] 我这么高了吗。[UNKNOWN] 为什么为什么花礼才二十二名啊。[UNKNOWN] 你们对我们黑头发有意见吗我。[UNKNOWN] 没黑我我就低  (💬 你已急哭 / 绒姐你觉得你能前五吗 / 桌椅争夺战？ / 先过米米那关吧（ / 攻击性呢)
+[14m] 🔥 [UNKNOWN] 我我就是打算自己租房了之后。[UNKNOWN] 小雅这么低有没有品味呀。[UNKNOWN] 我请问我去为什么扣呀。[UNKNOWN] 这么低呀品味呀。[UNKNOWN] 不是。[UNKNOWN] 怎么这么低呀。[UNKNOWN] 税级怎么也这么低啊。[UNKNOWN] 还有很后面还有这么多人。[UNKNOWN] 还有谁呀  (💬 ltp来了(x4) / 爆了 / 嘻嘻 / ltp / 不爱太下头的)
+[14m] 🔥 [UNKNOWN] 我都没有什么海海这么低呀。[UNKNOWN] 他说已经这么的呀。[UNKNOWN] 低了吧看谁都低了。[UNKNOWN] 我手名气还这么高。[UNKNOWN] 真的假的。[UNKNOWN] Mita可以可以上贝香草榜啊。[UNKNOWN] 感觉有没有觉得小雨为什么落地啊。[UNKNOWN] 苏苏怎么那么高啊  (💬 ltp来了(x5) / 爆了 / 嘻嘻 / ltp / 绒姐不合租很难的啊，找个同事吧)
+[14m] 🔥 [UNKNOWN] 为什么这么高啊哈哈。[UNKNOWN] 有恋童癖啊感觉。[UNKNOWN] 勺。[UNKNOWN] 在行李装这么高三厘米。[UNKNOWN] 最大乐高。[UNKNOWN] 又雨这么。[UNKNOWN] 合理合理合理哈合理哦。[UNKNOWN] 汽用奖教成的这么高吗。[UNKNOWN] 合理合理密衣吗  (💬 嘻嘻(x4) / 爆了(x3) / ltp来了(x3) / 哈哈哈哈 / ltp)
+[15m] 🔥 [UNKNOWN] 嗯合理合理合理呀。[UNKNOWN] 很美丽。[UNKNOWN] 犬儒猫夫。[UNKNOWN] 我比较想当他的沙包名。[UNKNOWN] 啥意思。[UNKNOWN] 小满小满这么高吗。[UNKNOWN] 小满是小女孩啊。[UNKNOWN] 电死你们不是。[UNKNOWN] 可是如果你这样子看的话。[UNKNOWN] 我其实也不明白  (💬 狗王(x3) / 草，拿下 / 嘻嘻 / 你已急哭 / 哈哈哈哈)
+[15m] 🔥 [UNKNOWN] 为什么自己这么高了。[UNKNOWN] 合理合理合理合理是就是。[UNKNOWN] 就是明白白第一吧血。[UNKNOWN] 竹珠这么高吗这。[UNKNOWN] 看完之后合理合理。[UNKNOWN] 看完之后不知道为什么我这么合理。[UNKNOWN] 你们这群变态。[UNKNOWN] 你们这群变态我说白了  (💬 狗王(x3) / 贴贴 / 你已急哭 / 你是想打榜 / 咬你)
+[16m] 🔥 [UNKNOWN] 你们这群变态我靠。[UNKNOWN] 哎对哦咪咪和雪猪猪是同期。[UNKNOWN] 他们两个。[UNKNOWN] 明明是此死日。[UNKNOWN] 同时两个人包揽第一第二啊。[UNKNOWN] 嗯。[UNKNOWN] 真的是。[UNKNOWN] 嗯。[UNKNOWN] 还真是吧大家。[UNKNOWN] 我靠我怎么这么高的  (💬 狗王(x3) / 你已急哭 / 抓心挠肝确实有用 / 因为你在信吧人气高 / 枝堇第三小绒有没有什么评价)
+[17m] 🔥 [UNKNOWN] 肯定知道了吧。[UNKNOWN] 为什么没有米西miki啊。[UNKNOWN] 如果把米西miki加进去的话。[UNKNOWN] 如果把米西miki加进去的话。[UNKNOWN] 这个我的是排名肯定会下降。[UNKNOWN] 呃。[UNKNOWN] 我吃了真的好困啊。[UNKNOWN] 嗯。[UNKNOWN] 冰业的不算那怎么有游啊游啊  (💬 贴贴 / 其实是粉丝压抑榜 / 犬绒什么时候争个第一 / 娘的又在养 / 还小女孩)
+[17m] 🔥 [UNKNOWN] 谢谢m藏信m的灯牌。[UNKNOWN] 谢谢周刀鱼的名的灯牌。[UNKNOWN] 谢谢八级猫很哒谢谢灯牌。[UNKNOWN] 谢谢瑞子的灯牌。[UNKNOWN] 谢柳柳陶谦柳十三的灯牌。[UNKNOWN] 谢谢。[UNKNOWN] 嗯。[UNKNOWN] 哦哦今年播过呢。[UNKNOWN] 原来是这样  (💬 爆了(x4) / 贴贴(x3) / 就是 / 狗王 / 刚开播就困？)
+[17m] 🔥 [UNKNOWN] 好吧。[UNKNOWN] 啊。[UNKNOWN] 哦对呀对呀。[UNKNOWN] 那怎么还有希望谢恩培。[UNKNOWN] 啊不是啊。[UNKNOWN] 寿城没有毕业。[UNKNOWN] 嗯。[UNKNOWN] 他们没毕业他们没毕业。[UNKNOWN] 哎好像没看到出来。[UNKNOWN] 哎怎么好像每天要出来呀  (💬 爆了(x5) / 贴贴 / 还有框框呢 / 没事第六也很厉害了rrm好有面儿 / 希侑4016都fifa了也在呢)
+[18m] 🔥 [UNKNOWN] 大奖。[UNKNOWN] 嗯谢谢BRCCED的处女座。[UNKNOWN] 谢谢。[UNKNOWN] 啊。[UNKNOWN] 爆了抱在哪里。[UNKNOWN] 嗯放在哪里呀。[UNKNOWN] 大家。[UNKNOWN] 他下播了。[UNKNOWN] 嗯没有人踢吧  (💬 狗王(x4) / 出来是谁 / 还真是 / 框姐只是不播 不是似了 / 咋这样)
+[20m] 🔥 [UNKNOWN] 找傻子犯法原则。[UNKNOWN] 那以后默认默认我不是傻子了。[UNKNOWN] 嗯嗯。[UNKNOWN] 我还是太聪明了。[UNKNOWN] 比如说每个人都限定。[UNKNOWN] 加破榜是定制了。[UNKNOWN] 我跟你说不可能。[UNKNOWN] 那就强迫强迫所有人打粉。[UNKNOWN] 结论是难说  (💬 你是沙包 / 绒姐还是太聪明了 / 还是信吧人太少了…没有说服力 / 绒姐还真不是。 / kly可能比较呆呆兽，跟liko同理)
+[22m] ▫️ [UNKNOWN] 嗯嗯。[UNKNOWN] 我有点害怕了  (💬 力挺(x3) / 狗王 / 绒绒来打，哪些人的分会不一样 / 什么时候vr官方搞个香草榜 / 嘻嘻)
+[23m] 🔥 [UNKNOWN] 这也三点一如明。[UNKNOWN] 我跟你们讲说。[UNKNOWN] 在我看到织锦的欺骗。[UNKNOWN] 说知锦。[UNKNOWN] 只是之己的那种办公室。[UNKNOWN] 三减一呵。[UNKNOWN] 我还没有勇气点进去啊啊。[UNKNOWN] 给我留个勇气点惊喜。[UNKNOWN] 嗯嗯第二个  (💬 大大方方看 / 看看 / 不要打绒绒啊 / 摸狗 / 嘻嘻)
+[24m] 🔥 [UNKNOWN] 大方不是我跟你们说。[UNKNOWN] 我我以前从来不知道。[UNKNOWN] 三减一是什么东西。[UNKNOWN] 你们知道吗。[UNKNOWN] 我都不知道。[UNKNOWN] 我不知道这是三减一是什么东西。[UNKNOWN] 完全不知道。[UNKNOWN] 你知道我是怎么知道。[UNKNOWN] 就是三减一这个东西的吗  (💬 爱你(x4) / 抱抱(x3) / 看看 / 对不起 / mua)
+[24m] 🔥 [UNKNOWN] 其实是我出道了之后。[UNKNOWN] 有一天刷到了鱿鱼的三减一。[UNKNOWN] 然后点进去听了一下。[UNKNOWN] 大为震撼。[UNKNOWN] 嗯。[UNKNOWN] 我没有啊我去。[UNKNOWN] 怎么没有这个意思嗯。[UNKNOWN] 我点进去之后。[UNKNOWN] 我想说什么同期的切片  (💬 爱你(x5) / 看看(x3) / 抱抱(x3) / mua(x3) / 对不起)
+[24m] 🔥 [UNKNOWN] 点进去看看吧。[UNKNOWN] 然后点进去之后听越听越不对劲。[UNKNOWN] 我的吧。[UNKNOWN] 越听越听越不对劲。[UNKNOWN] 我说这什么东西。[UNKNOWN] 什么东西啊我靠。[UNKNOWN] 我没有。[UNKNOWN] 我没有沉默剑。[UNKNOWN] 不是我。[UNKNOWN] 不是我你自己搜的呀  (💬 爱你(x4) / 抱抱 / mua / 看看 / 想看小绒的三剪一了)
+[25m] 🔥 [UNKNOWN] 自己受去。[UNKNOWN] 嗯的。[UNKNOWN] 是的。[UNKNOWN] 妈哦我问一下。[UNKNOWN] 等一下。[UNKNOWN] 没有没有。[UNKNOWN] 不要不要不杀了一下。[UNKNOWN] 我要给个喷补水喷雾。[UNKNOWN] 我哪想期待他。[UNKNOWN] 我现在已经离不开暖脚气了  (💬 绒姐也想要了 / 看看 / V圈萌新小狗一枚口牙 / qrmf的一句不用剪 / 耶！)
+[26m] 🔥 [UNKNOWN] 柔你你知道吗。[UNKNOWN] 我昨天晚上太冷了。[UNKNOWN] 脚好冷然后我就。[UNKNOWN] 打开淘宝的购想购入羊毛啊。[UNKNOWN] 然后就是买羊毛袜大脚。[UNKNOWN] 嗯嗯哼。[UNKNOWN] 嘿嘿还没呢还没完。[UNKNOWN] 昨天晚上。[UNKNOWN] 小字写了只还有百分之三的羊毛  (💬 不用剪 / 绒姐玩这个了吗100bcards / 其实我一直在收集267的3-1素材 / 恋如雨止 / 大大方方引导)
+[26m] ▫️ [UNKNOWN] 我真的是真的是无语。[UNKNOWN] 稍微贵一点的。[UNKNOWN] 居然。[UNKNOWN] 真哒嘟。[UNKNOWN] 怕电。[UNKNOWN] 可是我觉得我真的就是就是。[UNKNOWN] 排名加二十几十几名的时候的的。[UNKNOWN] 有的人我真的是觉得他们比我要那个。[UNKNOWN] 感觉  (💬 呆呆 / 狗王 / hhhhh / 经典百分号当0 / 绒毛袜要不要)
+[28m] 🔥 [UNKNOWN] 但是我感觉纯的这个。[UNKNOWN] 这个烂潮气。[UNKNOWN] 陈默默的那么高真成成烂潮了。[UNKNOWN] 感觉。[UNKNOWN] 嗯。[UNKNOWN] 这蛋好烫烫手嗯。[UNKNOWN] 谢刻意的。[UNKNOWN] 灯牌。[UNKNOWN] 对你好呀我坐牢都要。[UNKNOWN] 那那要给他遭晕  (💬 爱你(x5) / 呆呆 / 那就是低了 / 低估自己的魅力了 / 谦虚了)
+[29m] 🔥 [UNKNOWN] 妈呀这个。[UNKNOWN] 真小海周很多人故意打了你。[UNKNOWN] 对呀所以不是我觉得我觉得。[UNKNOWN] 小周出现这个榜上让我很难接受。[UNKNOWN] 嗯嗯。[UNKNOWN] 好烫。[UNKNOWN] 总姐姐想满高了低了。[UNKNOWN] 嗯小满在我心里跟感觉跟。[UNKNOWN] 小周有一点点有一点点相似生态味  (💬 懂你意思 / ？！ / 香草绒 / 绒姐觉得小满高了低了 / 羞死了)
+[29m] 🔥 [UNKNOWN] 所以。[UNKNOWN] 就是就是不赞成吧。[UNKNOWN] 切尔莫夫的意见是并不赞成。[UNKNOWN] 嘿嘿都是小孩呀小孩呀。[UNKNOWN] 感觉感觉小婉在我。[UNKNOWN] 在我心里是小孩来的对呀。[UNKNOWN] 这是这小孩。[UNKNOWN] 对呀感觉该变了。[UNKNOWN] 我去  (💬 呆呆(x3) / 懂你意思 / 满神低了 / 绒姐中午吃什么 / 小女孩生态位)
+[30m] 🔥 [UNKNOWN] 有些有些这个有些这个小女孩角色。[UNKNOWN] 真的是感觉大家该该变了。[UNKNOWN] 该变了。[UNKNOWN] 谢非我一的灯牌嗯。[UNKNOWN] 看那是小孩吗。[UNKNOWN] 也有点。[UNKNOWN] 也有点反正如果说我。[UNKNOWN] 如果是我选的话。[UNKNOWN] 我反正肯定嗯  (💬 呆呆 / 嘻嘻 / 这么说来，白色和轴宝的区别还蛮大 / 小满是那种不是特别有星雨但是如果稍微欺负一下会很有趣的类型（ / 抱抱)
+[30m] 🔥 [UNKNOWN] 肯定就是小女孩肯定不会那个什么。[UNKNOWN] 嗯。[UNKNOWN] 是赫兹型的的。[UNKNOWN] 可以宣发什么的。[UNKNOWN] 明天萤火虫那边会宣发。[UNKNOWN] 你也看看你听的。[UNKNOWN] 你知道吗。[UNKNOWN] 是是这四个人的。[UNKNOWN] 我说我说我说ok  (💬 嘻嘻(x4) / ltp太多了，比如直播的这个就是 / 栞栞还挺xny的 / 你也是小孩，你看看萤火虫的图 / mei也是)
+[32m] 🔥 [UNKNOWN] 这这图上面没我呀。[UNKNOWN] 然后他又给我发了我的。[UNKNOWN] 然后给我发过来之后。[UNKNOWN] 我说我的发我怎么这么矮。[UNKNOWN] 我当时第一反应就是我。[UNKNOWN] 去我怎么这么矮给你们看好。[UNKNOWN] 啊。[UNKNOWN] 我不么喊呀我想认就不到  (💬 谁家小孩(x4) / 嘻嘻 / 鼠姐的大手 / 话说鼠姐为什么能比你高啊？！ / ci小鬼和真小孩的区别吧)
+[32m] 🔥 [UNKNOWN] 哇。[UNKNOWN] 哼这谁封的。[UNKNOWN] 住这谁封的住。[UNKNOWN] 我这个感觉自己我。[UNKNOWN] 感觉自己真的像一条狗一样。[UNKNOWN] 像我就是狗但是你不觉得吗。[UNKNOWN] 感觉像他们牵的狗一样。[UNKNOWN] 什么东西谢谢。[UNKNOWN] 粉红宿命的塞外素差哥的蓉姐  (💬 嘻嘻(x3) / 话说鼠姐为什么能比你高啊？！ / 大大方方听 / 花礼身高 / 跟鼠姐换个位置就对了)
+[33m] 🔥 [UNKNOWN] 你听这个那你我看一下。[UNKNOWN] 就像那种像那种小型犬。[UNKNOWN] 感觉我真的像一个宠物。[UNKNOWN] 你们觉不觉得。[UNKNOWN] 我看了这个鼻眼。[UNKNOWN] 我差点喷出来。[UNKNOWN] 我去了妈呀三减一。[UNKNOWN] 我真的要听同事三减一吗。[UNKNOWN] 我有点不我  (💬 嘻嘻 / 大大方方听 / 狗小只点也正常 / 绒姐你咋比鼠姐还矮 / 蒜蓉蘑菇是宠物位)
+[33m] 🔥 [UNKNOWN] 我。[UNKNOWN] 我这这我这样这这。[UNKNOWN] 然后喷出来就是我刚在喝水呀。[UNKNOWN] 嗯哼。[UNKNOWN] 我我是被提提起来了。[UNKNOWN] 哈我是人质。[UNKNOWN] 丑味缩小吗。[UNKNOWN] 不知道呀。[UNKNOWN] 不知道。[UNKNOWN] 我的我的我的那个  (💬 大大方方听 / 阿一古 / 虽然你体型小，但是你头好像最大 / 都成狗了狗还是小型犬[捂脸] / 主播 隔壁花礼的手在摸你哪里)
+[34m] 🔥 [UNKNOWN] 新服要下个月才开始画呢。[UNKNOWN] 但是三十次不太点呢嘿。[UNKNOWN] 看到吗。[UNKNOWN] 看到吗。[UNKNOWN] 再近点。[UNKNOWN] 再近点啊。[UNKNOWN] 妈要这么近吗。[UNKNOWN] 会太近了吧。[UNKNOWN] 不会太近了吗。[UNKNOWN] 啊离大家好近啊  (💬 盾构 / 下套衣服会变高吗 / 绒姐五头身 / 狗王 / 狗质吧)
+[35m] 🔥 [UNKNOWN] 我们我们关系进展这么快。[UNKNOWN] 真的可以吗。[UNKNOWN] 嗯我们。[UNKNOWN] 啊。[UNKNOWN] 谢谢不可以贴贴。[UNKNOWN] 不可以贴贴。[UNKNOWN] 不好我不看了。[UNKNOWN] 我不看了。[UNKNOWN] 好。[UNKNOWN] 怎么回事。[UNKNOWN] 嗯  (💬 omg(x3) / 爱你 / [花礼Harei收藏集表情包_真的155] / 妈呀 / 酥酥；；)
+[36m] 🔥 [UNKNOWN] 另外一个三减一温泉主情了。[UNKNOWN] 我没有哎。[UNKNOWN] 没有没汗了 药还要煮吗。[UNKNOWN] 别洗我啊我看我都。[UNKNOWN] 忘记今天今天中午要煮面了。[UNKNOWN] 为啥不看。[UNKNOWN] 为啥不看。[UNKNOWN] 若米。[UNKNOWN] 问问一下你们觉得  (💬 都行 / 自己偷偷看？ / 怕再来一天了(指被ban) / 看看温水煮企鹅 / 别煮了)
+[36m] 🔥 [UNKNOWN] 今天今天煮面还是跟明天交换下。[UNKNOWN] 算了。[UNKNOWN] 忘记今天是煮面了。[UNKNOWN] 你要不跟明天交换一下嘛。[UNKNOWN] 今天煮明天煮。[UNKNOWN] 有什么有什么区别吗。[UNKNOWN] 谢谢色兰丝的钢泵蓉姐。[UNKNOWN] 也没啥状态杂谈。[UNKNOWN] 今天主是少了半小时又笑了  (💬 都行 / 别煮了 / 今天煮 / 可以交换 / 狗王)
+[37m] ▫️ [UNKNOWN] 对呀又又收费了  (💬 绒姐等咱收集素材给你整个扫的 / 绿白是对的啊 / onp绒姐直播间都有30sc点视频了 / 狗王 / 偷看？)
+[38m] ▫️ [UNKNOWN] 为你等开用每一秒的夜里啊。[UNKNOWN] 亲爱的声音我爱我  (💬 狗王 / 抱抱 / 对不起 / 吐魂 / 哭了绒姐下次送你上香草榜榜一)
+[40m] ▫️ [UNKNOWN] 哼。[UNKNOWN] 因为我这个因为我这个啊。[UNKNOWN] 悟空悟空因为我没有播的很好。[UNKNOWN] 我首播没有播好。[UNKNOWN] 所以。[UNKNOWN] 所以大家很多人看我乐是吧。[UNKNOWN] Oh my god当时当时。[UNKNOWN] 心情很差发了条QQ空间。[UNKNOWN] 然后小日就过来问我说怎么了  (💬 llbbhhb(x3) / 狗王 / 感觉你马上就要昏迷了 / 呆呆犬 / 嘻嘻)
+[41m] 🔥 [UNKNOWN] 然后过来安慰我。[UNKNOWN] 别这样说自己是最棒的。[UNKNOWN] 看你直播每次都很开心。[UNKNOWN] 你是不绿白白和好吧。[UNKNOWN] 我的妈呀真要哭了。[UNKNOWN] 不可能不毕业吧。[UNKNOWN] 为什么会BE。[UNKNOWN] 谢谢小们。[UNKNOWN] 小绿不是你想的太少绿了告诉你  (💬 吐魂 / 嘻嘻 / 对不起 / be了绒姐怎么当第三者 / 昨天两人对邦了)
+[41m] 🔥 [UNKNOWN] 有点白绿。[UNKNOWN] 白我们我们是我们是西那次。[UNKNOWN] 我们是什么来着。[UNKNOWN] My i dardy对孙女问。[UNKNOWN] 你的是绿色白色是普通红色吗。[UNKNOWN] 然后对这一部分抱有期待的。[UNKNOWN] 呵。[UNKNOWN] 小宋蜜。[UNKNOWN] 脑子里好恐怖啊  (💬 吐魂 / 嘻嘻 / 咋这样 / 绿绿白白和好吧 / be才好吃)
+[42m] 🔥 [UNKNOWN] 这这可咋说。[UNKNOWN] 反啊。[UNKNOWN] 我真的不是很善很常表达这些东西。[UNKNOWN] 感觉一定要说一个。[UNKNOWN] 理由去喜欢一个别人的话。[UNKNOWN] 我我应该说不出来。[UNKNOWN] 喜欢的人有理由吗。[UNKNOWN] 就感觉只是说一句喜欢你就可以了  (💬 绿绿白白和好吧(x4) / 咋这样 / 嘻嘻 / llbbhhb / 狗王)
+[42m] 🔥 [UNKNOWN] 那我那我知道了。[UNKNOWN] 那我懂了。[UNKNOWN] 有点小心大喜的模小色妹。[UNKNOWN] 只是对所有人都有点暴力。[UNKNOWN] 反正我们先回去吧不要。[UNKNOWN] 不可能的。[UNKNOWN] 我现在好敏感啊。[UNKNOWN] 我现在特别。[UNKNOWN] 真的流点累了  (💬 绿绿白白和好吧(x3) / 狗王(x3) / 魔法已经解开乐。。。。 / 咋这样 / xsl现在的当务之急是去隔壁PSP找露蒂丝)
+[43m] ▫️ [UNKNOWN] 人人就是类型的人啊等等。[UNKNOWN] 但是你们捡的这种  (💬 绿色是皇帝 很正常 / bbllhhb / 再不打电话就没有优势了！ / 防御型 / 小松绿intp确实比较少吧)
+[45m] ▫️ [UNKNOWN] 有没有灯呢。[UNKNOWN] 没有像小苏松这种特别理性的。[UNKNOWN] 听不懂。[UNKNOWN] 应该是一辈子都一辈子。[UNKNOWN] 倒点水喝好卡糖啊。[UNKNOWN] 小松榈一点都不是个孔  (💬 狗王 / 窝里横皇帝 / 懂你意思 / xsl纯爱玩小手机的懒狗 / 哭哭)
+[51m] 🔥 [UNKNOWN] 嗯嗯。[UNKNOWN] 嗯。[UNKNOWN] 啊。[UNKNOWN] 啥意思。[UNKNOWN] 就这太朴了吧。[UNKNOWN] 长这样也配有人喜欢笑死吧。[UNKNOWN] 丑八怪别出门吓人。[UNKNOWN] 我们知道你住哪儿。[UNKNOWN] 妈呀。[UNKNOWN] 啊。[UNKNOWN] 吓哭了  (💬 吓哭了(x3) / 这第一句的语气怎么跟狍子似的 / 🐒 / 墙上怎么是星姐 / 这个昨天刚刷过 有点搞)
+[51m] 🔥 [UNKNOWN] 妈妈你还好吧。[UNKNOWN] 我吃啊。[UNKNOWN] 就这太丑了吧爸爸长这样。[UNKNOWN] 样样也有人喜欢。[UNKNOWN] 嗯。[UNKNOWN] 吴康。[UNKNOWN] 辣泽满惠妹。[UNKNOWN] what could do。[UNKNOWN] 你是你是谁。[UNKNOWN] 我靠  (💬 变身(x3) / 变身了(x3) / 好女孩(x3) / 我去 / 哈哈哈)
+[52m] 🔥 [UNKNOWN] 我靠。[UNKNOWN] 发生啥事了。[UNKNOWN] 这在这个在不是你。[UNKNOWN] 你在这在房间里都不晒太阳。[UNKNOWN] 就把自己美黑成功了。[UNKNOWN] 我靠。[UNKNOWN] 变身。[UNKNOWN] 好像听说我。[UNKNOWN] 啊。[UNKNOWN] 怎么后面还要还还  (💬 碗口大小了(x3) / 好女孩 / 变泽满灰身 / 丸辣 / 老实直播很枯燥吧)
+[53m] 🔥 [UNKNOWN] 加上最新最长的这个。[UNKNOWN] 呃FX。[UNKNOWN] 我的发你这做这个你就服了。[UNKNOWN] 做这个的人到底是回来啊。[UNKNOWN] 做这个的人太变态了。[UNKNOWN] 太变态了。[UNKNOWN] 没有钱去补染发根了。[UNKNOWN] 那这段这段视频我要。[UNKNOWN] 送给在二零二六年  (💬 老实直播很枯燥吧 / 还有fx / onp / 这下看懂了 / 哈哈哈哈)
+[54m] 🔥 [UNKNOWN] 我要录一个这个时光胶囊。[UNKNOWN] 知道的话送吧好变态啊。[UNKNOWN] 我去一年一年后的。[UNKNOWN] 不知道你现在变了吗。[UNKNOWN] 你。[UNKNOWN] 还在播吗。[UNKNOWN] 弹幕里还有弹幕的人还在吗。[UNKNOWN] 你获得顺不顺利。[UNKNOWN] 你的顺有被退学吗  (💬 没绷住(x4) / 难绷(x4) / ？？？？(x3) / 谁能绷住(x3) / onp)
+[54m] 🔥 [UNKNOWN] 你有没有被劝退学。[UNKNOWN] 被劝退学是何意。[UNKNOWN] 为希望你能一下。[UNKNOWN] 真的是绷不住这么平稳的一个心态。[UNKNOWN] 二零二七年十二月一号开启。[UNKNOWN] 而去我看我这是。[UNKNOWN] 太变态了我操。[UNKNOWN] 我他妈呀。[UNKNOWN] 不是还有我才有变身动画  (💬 onp(x4) / 狗王(x3) / 刷新了(x3) / ？？？？ / 跳了)
+[55m] 🔥 [UNKNOWN] 好可爱啊。[UNKNOWN] 这个有老蒙。[UNKNOWN] 这可爱惠姑论家。[UNKNOWN] 啊。[UNKNOWN] 我服了。[UNKNOWN] 不好。[UNKNOWN] 做这个太变态了。[UNKNOWN] 这个这做这个的人也太变态了。[UNKNOWN] 为什么。[UNKNOWN] 真的真的太变态了  (💬 刷新了(x4) / onp(x3) / 狗王 / 呆呆 / 嘻嘻)
+[55m] 🔥 [UNKNOWN] 真的太真的真的真的太变态了。[UNKNOWN] 好方便是。[UNKNOWN] 我不要。[UNKNOWN] 我不要不要你。[UNKNOWN] 真的哭了。[UNKNOWN] 那你嗯那你挺厉害。[UNKNOWN] 那你挺厉害。[UNKNOWN] 谢谢青山剑的灯牌。[UNKNOWN] 十岁紫碎的牛啊牛啊  (💬 嘻嘻(x3) / 狗王 / 我真的哭了 / 这东西逻辑堪比24号混凝土 / 绿冻都是暖男，坏了我也是绿冻)
+[57m] ▫️ [UNKNOWN] 你住的大房子吗。[UNKNOWN] 看我去嗯。[UNKNOWN] 这个口是倡导肚。[UNKNOWN] 哼我去被可瑞单杀了。[UNKNOWN] 哥。[UNKNOWN] 不知道唱到哪儿了。[UNKNOWN] 没说来不了啊。[UNKNOWN] 我真不知道。[UNKNOWN] 应该。[UNKNOWN] 应该没有吧  (💬 吐魂 / 千万不要做溶解的恶堕视频 / 八角笼二创 / 呆呆 / 被口水单杀)
+[60m] ▫️ [UNKNOWN] 嗯no。[UNKNOWN] 他什么时候说的呀。[UNKNOWN] 哎呀我吃啊。[UNKNOWN] 他说四号有事儿。[UNKNOWN] 谢谢sink先生的灯牌。[UNKNOWN] 结果结果之个。[UNKNOWN] 结果结果我就喝了。[UNKNOWN] 我只开了一杯。[UNKNOWN] 喝了的一半可能都不到  (💬 绒姐以防万一你问一下吧 / 今天早上定周表的时候说的 / 吐魂 / 时间对的上 / 她以为3号是周三)
+[63m] 🔥 [UNKNOWN] 因为我发现拼斗的时候。[UNKNOWN] 根本就。[UNKNOWN] 拼斗的时候其实根本就不那个什么。[UNKNOWN] 没有啊那是怎么会倒闭。[UNKNOWN] 不是是拼斗的太那个太专注了。[UNKNOWN] 根本想不起来要合。[UNKNOWN] 你知道吗。[UNKNOWN] 顾不上合适了。[UNKNOWN] 争分夺秒拼斗中  (💬 拼豆女工 / 血亏半顿🧊寿司 / 放生了 / 奈雪还没倒闭吗 / 嘻嘻)
+[63m] 🔥 [UNKNOWN] 完全争分夺秒。[UNKNOWN] 我去人家店。[UNKNOWN] 拼到人家店都关门了。[UNKNOWN] 你知道拼到人家店都休息。[UNKNOWN] 我想说我去我这个。[UNKNOWN] 图能在人家休息之前拼完吗。[UNKNOWN] 然后在那争分夺秒。[UNKNOWN] 的拼好讨厌这种感觉。[UNKNOWN] 我都我真的是有点想买买回家拼了  (💬 拼豆女工 / rm自提 / 心流了说是 / 不是要减脂吗 / 拼豆这么有意思吗)
+[64m] ▫️ [UNKNOWN] 把我的把我的那个。[UNKNOWN] 烫的好烂嗯烫的好坏呀。[UNKNOWN] 我打算换一家店嘘坏大天堂。[UNKNOWN] 小迷就说这家店烫的确实不行。[UNKNOWN] 有懂了吗。[UNKNOWN] 我不在生理期。[UNKNOWN] 昨天还有人就是。[UNKNOWN] 艾特艾特我跟我跟楠奶。[UNKNOWN] 欺负容人死别  (💬 呆呆 / 避雷了 / 那真不太行 / 所以萤火虫有绒姐的拼豆派放吗 / 我也想在家拼，但又怕自己烫不好)
+[67m] ▫️ [UNKNOWN] 欺欺负我好吗。[UNKNOWN] 有没有漏勺环境。[UNKNOWN] 哼哼嗯。[UNKNOWN] 你怎么这么矮  (💬 嘻嘻(x3) / 贴贴 / 没有漏勺环节吗 / 那不可以哦 / 你必须先攻击那个带嘲讽的随从)
+[70m] ▫️ [UNKNOWN] 好像一直在打。[UNKNOWN] 怎么变少了  (💬 2次 / 两次，以前是三次 / 一年两次 / 黑豹也很猛 / 最近黑豹夺冠多)
+[71m] ▫️ [UNKNOWN] 那有点帅了。[UNKNOWN] 中午好呀。[UNKNOWN] 嗯。[UNKNOWN] 啥意思哦。[UNKNOWN] 职业选手年纪都很小啊。[UNKNOWN] 其实不报纸大家都在穿。[UNKNOWN] simple on。[UNKNOWN] 这个人我知道啊。[UNKNOWN] 很多画手画画的。[UNKNOWN] 时候都会把它写上去  (💬 嘻嘻 / 爆了 / 何意味啊 / 别带 / 肯定不玩)
+[73m] 🔥 [UNKNOWN] 谢谢大妹可隆大的。[UNKNOWN] 画画的心图的意思。[UNKNOWN] 画画的simple不是力图的意思。[UNKNOWN] 哦simple。[UNKNOWN] 我去了对不起真是。[UNKNOWN] 宝宝。[UNKNOWN] 我英语不好大家别那个什么。[UNKNOWN] 我只是说我吃了。[UNKNOWN] 你告诉我 你告诉我他的这个  (💬 那是sample(x3) / 搞了个大笑(x3) / 嘻嘻(x3) / 呆呆 / apex不止草台水平把)
+[75m] ▫️ [UNKNOWN] 巴西教父不认识唉。[UNKNOWN] 我还知知有一个学学叫叫a配s。[UNKNOWN] 你还是长得像像憨豆啊。[UNKNOWN] 嗯不是不别麦了。[UNKNOWN] 小龙知道了。[UNKNOWN] 所以为什么CN CS正吃呢。[UNKNOWN] 大伙。[UNKNOWN] CSCS去不去如米。[UNKNOWN] 别别我乱说一通啊去吗  (💬 豆豆(x3) / 豆豆知道了 / 明年就退役了 / 你知道蛋吗 / [花礼Harei收藏集表情包_prpr])
+[76m] 🔥 [UNKNOWN] 大伙。[UNKNOWN] 你晕喝油啊。[UNKNOWN] 嗯嗯一次娶三个女人这么厉害。[UNKNOWN] 谢谢辛格娃娃的人气票。[UNKNOWN] 我觉得他都已经算是。[UNKNOWN] FPS最看的人最多的比赛了吧。[UNKNOWN] Cs本着社区比赛成绩不好。[UNKNOWN] 我们赚钱。[UNKNOWN] 看人就是商业性不好吗  (💬 区啊 / 爱你 / 区完了 / 区到解散了 / 管理太不正规了)
+[77m] 🔥 [UNKNOWN] 意思是瓦瓦确实赚。[UNKNOWN] 原来如此。[UNKNOWN] 对营收都是跑全国各地。[UNKNOWN] 安净。[UNKNOWN] 你别急我告诉你。[UNKNOWN] 我问你那我问你。[UNKNOWN] 你就说想不想看吧。[UNKNOWN] 我靠他什么时候开打呀。[UNKNOWN] 我真是想看好想看啊  (💬 不赚钱吸引不到人，成绩不好，恶性循环 / 国外主要靠菠菜 / 要解散的那支队都亏了8位数了 / cs的营收都是跑全球各地打比赛拿奖金的 / 腾竞确实牛逼)
+[79m] 🔥 [UNKNOWN] 我靠好想看看。[UNKNOWN] 好想看看他们到底。[UNKNOWN] 是散尸满天星还是散尸满天星。[UNKNOWN] 死者下载音乐周梦。[UNKNOWN] 哎。[UNKNOWN] 怎么这么晚了。[UNKNOWN] 又没有自谢小盘。[UNKNOWN] 夜游计水器也好看的吧。[UNKNOWN] 我我去了这个直播间  (💬 狗王 / 你解说我就看看 / 一般 / [大会员专属身份表情包_你币有了] / 启点赛得一月中了)
+[80m] ▫️ [UNKNOWN] 还有APS口子。[UNKNOWN] ALGSALGS好看的不是这个好看。[UNKNOWN] 早就这个供那个那个供这个了。[UNKNOWN] 挺好的我说实话。[UNKNOWN] 但是我觉得AI真的。[UNKNOWN] 完全没有办法取代人类。[UNKNOWN] 我昨天晚上刷抖。[UNKNOWN] 刷了一个直播间给我  (💬 不如期待明年猎鹰阵容 / 最大的考子在直播 / 考子来了考子来了 / 前几天6657那边已经有ai造梗了，很变态 / 贴贴)
+[82m] 🔥 [UNKNOWN] 吓死了我操。[UNKNOWN] 真的我立刻就截图发给鬼蜜。[UNKNOWN] 我说鬼蜜我活到头了。[UNKNOWN] 然后连带我闺蜜一起活到头刷了一个。[UNKNOWN] 直播呀我靠太变态了。[UNKNOWN] 容易给你们看。[UNKNOWN] 我靠太变态了大伙。[UNKNOWN] 如民我们一起活到疼吧  (💬 呆呆(x5) / 摆了 / 看看 / man / man！)
+[82m] 🔥 [UNKNOWN] 如民。[UNKNOWN] 小心。[UNKNOWN] 笑刀心眼睛。[UNKNOWN] 我看我这好拉头了。[UNKNOWN] 我靠我觉得觉得自己活到头了。[UNKNOWN] 有没有动到。[UNKNOWN] 妈呀。[UNKNOWN] 谢谢文云文企蛇灯牌啊。[UNKNOWN] 谢谢。[UNKNOWN] 我靠  (💬 man / man！ / 我也要活到头了吗 / 不是男的不看 / 看看)
+[83m] 🔥 [UNKNOWN] 你说这AI能取代人类吗。[UNKNOWN] 我感觉AI完全取代不了人类呀。[UNKNOWN] 有懂的吗。[UNKNOWN] 谢谢皮卡丘的薯条啊。[UNKNOWN] 谢谢我期待啊。[UNKNOWN] 我真感觉活到头了。[UNKNOWN] 我靠刷那个时候都惊呆了。[UNKNOWN] 我说。[UNKNOWN] 嘎巴一下就死了  (💬 绒姐我害怕 / 溶解晚安 / 这不小雅吗 / 去午睡了，愤怒的关闭直播间 / 说到女装，我还知道一个nba巨星也会女装（）)
+[83m] 🔥 [UNKNOWN] 我靠。[UNKNOWN] 嗯。[UNKNOWN] 真的嘎巴一下就。[UNKNOWN] 就输了。[UNKNOWN] 本来你好好的被我。[UNKNOWN] 弄活弄的活到头了。[UNKNOWN] 聊天记录也非常的变态啊。[UNKNOWN] 然后我昨天在小文上。[UNKNOWN] 了太变态了吗时候。[UNKNOWN] 亲我这和平饭店呢  (💬 看看 / 我本来好好的 被你弄得活到头了 / 赶人了 / 困了晚安 / 刷到会觉得是收我来了)
+[86m] ▫️ [UNKNOWN] 哦打算搬去哪里住。[UNKNOWN] 沉默如沉默晚没有打算要搬啊。[UNKNOWN] 我卡了。[UNKNOWN] 面部一直卡呀。[UNKNOWN] 可是我觉得沙线很贵呀。[UNKNOWN] 你们不觉得沙线其实很贵吗。[UNKNOWN] 我觉得沙线真的挺贵的。[UNKNOWN] 嗯嗯 我真不知道为什么  (💬 吐魂 / 闺蜜：qrmf你做人真的可以 / 设备的问题 / ？？？？？ / device的问题)
+[86m] 🔥 [UNKNOWN] 感觉沙县真挺贵的。[UNKNOWN] 我觉得。[UNKNOWN] 真不见了吗。[UNKNOWN] 真的呀对呀我真觉得沙县挺贵的。[UNKNOWN] 贵呀。[UNKNOWN] 我这点外卖看一下。[UNKNOWN] 沙线。[UNKNOWN] 我这里。[UNKNOWN] 我这里这点鸭肠饭能二十块啊。[UNKNOWN] 二十块钱啊  (💬 吐魂 / nani / 15左右还贵 / 你问问老弥 她懂这个 / 炮打老弥)
+[87m] 🔥 [UNKNOWN] 这里的。[UNKNOWN] 什么花生酱拌面要十五块啊。[UNKNOWN] 我真的也挺贵的。[UNKNOWN] 你们不觉得贵吗。[UNKNOWN] 外卖很贵好吧。[UNKNOWN] 线下寿司一餐没有八九十吃不饱。[UNKNOWN] 可是我瘦丧就吃五十块钱啊。[UNKNOWN] 哈啊。[UNKNOWN] 剩下便宜哦  (💬 一顿饭20左右挺正常的 / 多少？？？ / 外卖肯定贵 / 谁叫你吃鸭腿饭了 / 你去店里试试呢 线下更便宜)
+[89m] ▫️ [UNKNOWN] 最生的那种。[UNKNOWN] 其实也就有一些些  (💬 没吃过面，一般都是点寿司 / 三文鱼不吃吗 / 喝啥呢 / 前辈 娜娜肠胃不好 只能吃软饭 / 想吃很多三文鱼 最后发现还是鹅肝好吃[虎年])
+[91m] ▫️ [UNKNOWN] 寿司郎没有自助。[UNKNOWN] 焦糖鹅肝狼又没有捉冰用  (💬 小肌鱼吃过没 / 那个大块厚切三文鱼挺爽 / 狗王 / 吐魂 / 呆呆)
+[92m] ▫️ [UNKNOWN] 狼没有焦糖的呀。[UNKNOWN] 他那个不是那个鹅蛋。[UNKNOWN] 明天下午一个。[UNKNOWN] 我让他把这个时间给我改改吧。[UNKNOWN] 因为周今天明天晚上都是联动。[UNKNOWN] 我认了就改改吧  (💬 冰狼 / 和成天下？ / 我这郎有焦糖的，上个月8块 / 吐魂 / 娘的又在圈米)
+[95m] ▫️ [UNKNOWN] 学习肯定是要就直接直接展示啊。[UNKNOWN] 我买了  (💬 呆呆 / 贴贴 / 上才艺 / 小绒可以备点润喉糖 / 对了绒绒，你今天打算吃什么应季水果)
+[97m] ▫️ [UNKNOWN] 是那种这个招什么来着。[UNKNOWN] 小龙有没有听说过。[UNKNOWN] 车厘子车厘子不知道哎。[UNKNOWN] 已经不行了。[UNKNOWN] 我其实比较喜欢吃蹄子。[UNKNOWN] 你们知道有一种绿色的蹄子。[UNKNOWN] 呃一口一个里面也没有什么籽。[UNKNOWN] 哦就是青皮吗  (💬 16耐久太狠了 / 配出来的 / 呆呆 / 没吃过，不懂 / 小绒有没有听说过那种白色奶油外观的苹果)
+[99m] 🔥 [UNKNOWN] 那容好听书彩如果要控糖的话。[UNKNOWN] 水果瓷不是也不能吃吗。[UNKNOWN] 因为。[UNKNOWN] 是不是大伙。[UNKNOWN] 我发现小时候很能吃甜唉。[UNKNOWN] 长大就就没有那么能吃甜了。[UNKNOWN] 有没有懂的。[UNKNOWN] 我不不道。[UNKNOWN] 我糖然疼  (💬 是的 / 还真是 / 抱抱 / 青提非常甜 / 对啊)
+[99m] 🔥 [UNKNOWN] 哇塞那感觉真的控糖的话。[UNKNOWN] 完全痛苦。[UNKNOWN] 糖到三分糖到到微就是反正  (💬 不腻嘛 / 大部分选育的水果糖分都爆炸 / 确实水果也要控制 / 111真的假的收费 / 我倒是能吃甜的，但就是牙齿撑不住，容易蛀牙)
+[101m] 🔥 [UNKNOWN] 然后老的比你们都慢哼。[UNKNOWN] 是蔬菜我才招人来。[UNKNOWN] 就是吃糖会让人老的快。[UNKNOWN] 天哪怪不得大家都要控糖呢。[UNKNOWN] 沉默个内老片。[UNKNOWN] 真的呀真的啊。[UNKNOWN] 你控糖疼是会让人变老的呀。[UNKNOWN] 你知道吗。[UNKNOWN] 比同龄人年纪大可还行  (💬 真的假的 / 绒科 / 全糖容易齁嗓子 / 吐魂 / 皮肤容易松弛)
+[103m] ▫️ [UNKNOWN] 嗯。[UNKNOWN] 谢谢沉默和孙子的灯牌。[UNKNOWN] 这个点才才行吗。[UNKNOWN] 你再串  (💬 摆了 / 酱味大鸡的就是同龄人 / 狗王 / 至少没有一年700杯奶茶，已经很健康了 / [大会员专属身份表情包_品鉴中])
+[106m] ▫️ [UNKNOWN] 如名自己喝自己买了。[UNKNOWN] 连牛奶什么的都不能喝的感觉。[UNKNOWN] 幼儿园实习对吧。[UNKNOWN] 闪耀饼干伯爵呀。[UNKNOWN] 老师我拉裤兜里了。[UNKNOWN] 八啊。[UNKNOWN] 又被我拉裤兜里了。[UNKNOWN] 嗯。[UNKNOWN] 嘿嘿。[UNKNOWN] 看吧  (💬 摆了 / 溶解萤火虫给rrm买 / emo / 栞栞今天说了小弥不是套，qrmf想当套就让她当吧 / 上次其实有rrm自费替你买了（）)
+[107m] 🔥 [UNKNOWN] 还来嗯啊嗯嗯早是。[UNKNOWN] 敢不敢不。[UNKNOWN] 不是啊可是可是这个也不算吧。[UNKNOWN] 我感觉只是 你看到业务。[UNKNOWN] 师感觉脑子里面自动就会跳出老师。[UNKNOWN] 我拉裤兜里了。[UNKNOWN] 你不觉得吗。[UNKNOWN] 你不觉得看到业务。[UNKNOWN] 师就就是就是自动脑子  (💬 呆呆(x3) / 你说拉裤兜了我不怀疑你 / qrmf你敢不敢不snp / 叉出去 / 又是类石)
+[108m] 🔥 [UNKNOWN] 里面会蹦出这么一个公式巨师吗。[UNKNOWN] 大家伙难道说你们不你们不觉得吗。[UNKNOWN] 只有你你放屁吧。[UNKNOWN] 唉。[UNKNOWN] 不会吧。[UNKNOWN] 怎么不会哦。[UNKNOWN] 谢暮白林的灯牌。[UNKNOWN] 好吧。[UNKNOWN] 小荣不要跟你们好了  (💬 不是会自动跳出纸巾嘛（ / 不会 / 小心护工打你 / 呆呆 / 不会吧)
+[109m] ▫️ [UNKNOWN] 小荣不想跟你们好了。[UNKNOWN] 嗯。[UNKNOWN] 哼哼。[UNKNOWN] 哼。[UNKNOWN] 哼哼。[UNKNOWN] 说起来刚刚现生。[UNKNOWN] 不是说他是香草榜第八吗。[UNKNOWN] 等等吗。[UNKNOWN] 魔法师前成半个月左右。[UNKNOWN] 没有我是二十八  (💬 咋这样(x4) / 贴贴(x3) / 对不起(x3) / 可爱捏 / 11)
+[111m] ▫️ [UNKNOWN] 我去了又在招摇了  (💬 贴贴 / 第一是ssxs吗 / VR的香草榜 刚刚已确定 / 第一是米米 / 喜欢你)
+[112m] 🔥 [UNKNOWN] 我去荣敏昨天晚上。[UNKNOWN] 昨天出门忘记带那个保暖措施了。[UNKNOWN] 我的耳朵好像要生冻疮唉。[UNKNOWN] 真的假的。[UNKNOWN] 嗯。[UNKNOWN] 右边这个大耳环。[UNKNOWN] 那耳朵要伸洞疮了。[UNKNOWN] 南京这么冷。[UNKNOWN] 就现在在弄耳朵  (💬 ohno / omg / 绒姐你排第六肯定在暗爽吧 / 哦，no... / 哪个耳朵)
+[113m] 🔥 [UNKNOWN] 但是也可能不是。[UNKNOWN] 我的头盔是那种。[UNKNOWN] 我没有那种冬天的头盔啊。[UNKNOWN] 那应该不是吧可能是可能  (💬 你头盔呢 / 吐魂 / 广东穿短袖了，好热 / 应该不会吧 / 不是镇江？)
+[114m] ▫️ [UNKNOWN] 呃。[UNKNOWN] 打揉。[UNKNOWN] 巴菲特不是早死了吗。[UNKNOWN] 啊刚死。[UNKNOWN] 啊。[UNKNOWN] 嗯高子。[UNKNOWN] 啊。[UNKNOWN] 王多鱼又是谁呀  (💬 吐魂 / 今天才死 / 溶解，，， / 广州现在28，感觉温度恰好 / 绒姐你知道吗跟王多鱼吃过饭的巴菲特死掉了)
+[117m] 🔥 [UNKNOWN] 巴菲特怎么还活着。[UNKNOWN] 怎么死的呀有没有懂的。[UNKNOWN] 老实的吗。[UNKNOWN] 待会儿他多大了。[UNKNOWN] 巴菲特。[UNKNOWN] 九十六了哎呦我靠。[UNKNOWN] 有钱人就是活的久啊。[UNKNOWN] 天哪。[UNKNOWN] 这夜严封  (💬 96 / 96了 / 我要阴谋论了 / 转生成久留美了 / 这种捐钱不都是偷税的手段吗)
+[120m] ▫️ [UNKNOWN] 没有感觉。[UNKNOWN] 反正我就手里头可能超级无敌的。[UNKNOWN] 那个什么。[UNKNOWN] 嗯是的。[UNKNOWN] 然后我我大概我上了。[UNKNOWN] 我上了就是。[UNKNOWN] 上了大学之后就开始做美甲。[UNKNOWN] 美甲慢把它养回来了。[UNKNOWN] 就  (💬 吐魂 / 看看 / 爱你 / 你还啃吗 / 贴贴)
+[121m] 🔥 [UNKNOWN] 不是在啃是指甲。[UNKNOWN] 不知道我感觉幼年期太。[UNKNOWN] 幼年期就是一焦虑。[UNKNOWN] 就就手就放在手指头里面啃了。[UNKNOWN] 有一块手指在那边。[UNKNOWN] 那手皮的那一块儿的那种。[UNKNOWN] 嗯指纹都比别的地方要浅一点。[UNKNOWN] 因为我真的特别喜欢  (💬 缺钙 / 就连自己也要撕咬吗，蒜蓉蘑菇你这家伙 / 爱你 / 溶解会啃美甲吗 / omg...)
+[122m] 🔥 [UNKNOWN] 就是。[UNKNOWN] 看。[UNKNOWN] 然后啃完之后四拍撕咬。[UNKNOWN] 如果有真的有一块指纹。[UNKNOWN] 都比别的地方欠的。[UNKNOWN] 是的。[UNKNOWN] 嗯养的非常狠。[UNKNOWN] 因为我那时候反正一一上课。[UNKNOWN] 虽然这次一定不啃。[UNKNOWN] 然后这个  (💬 呆呆 / 撕咬 / omg / 感觉好痛... / ohno)
+[123m] ▫️ [UNKNOWN] 就以前真的是。[UNKNOWN] 反应过来的时候已经啃完了。[UNKNOWN] 也不是吧。[UNKNOWN] 谁要坑啊我跟你说坑。[UNKNOWN] 狗屁呀。[UNKNOWN] 小时候。[UNKNOWN] 你们小时候肯定咬过自己的大脚趾。[UNKNOWN] 谁没有咬过自己的大脚趾呢。[UNKNOWN] 小当小宝宝的时候  (💬 吐魂(x5) / 嘻嘻 / 狗王 / 你也要加入他们俩的手指缺陷小家庭吗 / 啃出血我只在阿衰漫画看过)
+[125m] 🔥 [UNKNOWN] 小宝宝时期肯定肯定。[UNKNOWN] 咬过自己的大脚趾吧。[UNKNOWN] 感觉世界上所有人都咬过。[UNKNOWN] 你自己那个时候都没有意思。[UNKNOWN] 你没有印象好不好。[UNKNOWN] 你当婴儿的时候。[UNKNOWN] 肯定抱着自己的脚肯多。[UNKNOWN] 不信你问你妈妈  (💬 [UPOWER_1125641408_问号] / ？？？ / ？？？？ / zdjd / 并没有[dog])
+[125m] 🔥 [UNKNOWN] 我是你妈妈孩子啊。[UNKNOWN] 你小时候抱着自己的。[UNKNOWN] 大脚指肯你忘记啦。[UNKNOWN] 但你那个时候还是婴儿呢。[UNKNOWN] 你不知道你不知道很正常。[UNKNOWN] 哼你想做美甲师。[UNKNOWN] 男生也可以做美甲啊。[UNKNOWN] 你去想的时候搜有男生美甲  (💬 ？？？？ / 可是溶解 你们小狗和我们人类是不一样的…… / 绒姐还有人说所有人都崩过史的 / ？？？ / 好吧妈妈，我知道了)
+[125m] 🔥 [UNKNOWN] 很好看的。[UNKNOWN] 是呢。[UNKNOWN] 没有啊  (💬 可是小狗… / 我中学的时候喜欢用圆规的针扎穿手上的茧 / 造绒绒民的谣是吧 / 小时候经常玩自己的那个倒是很正常 / 想啃绒姨的大脚趾)
+[127m] ▫️ [UNKNOWN] 你小时候没在没拉过屁。[UNKNOWN] 没拉过没有这个没有得兜过纸尿布。[UNKNOWN] 我到现在不知道悠悠。[UNKNOWN] 最早进可能是  (💬 嘻嘻 / 你还用UU远程啊，那有没有什么平替 / 溶解萤火虫你是自己单独的电视还是跟同事一起 / 去年刚拉过 / 那还真是)
+[131m] ▫️ [UNKNOWN] 真的假的。[UNKNOWN] 居家办公其实等于随时办公。[UNKNOWN] 不是我的意思是说。[UNKNOWN] 连了公司的电脑可不可以就是。[UNKNOWN] 要迟到了用远程在电脑上打卡。[UNKNOWN] 哦不行是不是。[UNKNOWN] 唉我没上过班。[UNKNOWN] 主要是对不起啊。[UNKNOWN] 我没上过班我不懂  (💬 吐魂(x3) / 善意引导 / 哈哈哈 / 没有喵，居家办公其实等于随时办公() / 抱抱)
+[131m] 🔥 [UNKNOWN] 啊也俺也没上过班啊他。[UNKNOWN] 还要定位的那放一个。[UNKNOWN] 手机在那边行不行。[UNKNOWN] 可以远程那个手机定那个打卡吗。[UNKNOWN] 可以吗。[UNKNOWN] 得手机打卡那把放一个工作。[UNKNOWN] 手机放在电脑。[UNKNOWN] 放在那个公司那边。[UNKNOWN] 行不行  (💬 物理打卡机怎么说 / 要定位的，我之前的公司是钉钉打卡 / 手机打卡有定位的 / 上班远程家里电脑打游戏倒是不少[妙] / 咋这么可爱、)
+[132m] 🔥 [UNKNOWN] 啊怎么还要拍照扫脸啊哎。[UNKNOWN] 有的公司人脸打卡哎。[UNKNOWN] 真是的太坏了。[UNKNOWN] 那跟我们也没关系啊。[UNKNOWN] 我记得我终终于记得。[UNKNOWN] 你的这个你这个日语啦。[UNKNOWN] 你是格里菲斯的回归。[UNKNOWN] 我终于知道了。[UNKNOWN] 过年上班有三倍工资吗  (💬 不可能的 / 让同事上自己账号呗 / 有作弊检测的，后台能看见 / 刷脸的 / 扫脸跟照片啊)
+[134m] 🔥 [UNKNOWN] 没有啊没有啊。[UNKNOWN] 怎么就没有啊 你为什么。[UNKNOWN] 要信任主播当年的工作。[UNKNOWN] 你先跟不鸦说去吧。[UNKNOWN] 你先先让不要跟我。[UNKNOWN] 签劳合同同再说吧。[UNKNOWN] 承不不是一人合同。[UNKNOWN] 大哥。[UNKNOWN] 你先让你先让这个公司  (💬 嘻嘻(x4) / mua / 老吴 / 贴贴 / 狗王)
+[134m] 🔥 [UNKNOWN] 给我给我签这个劳务合同再说吧。[UNKNOWN] 我们拉的是艺人合同啊。[UNKNOWN] 大家我们是合作艺人。[UNKNOWN] 我不是我们家的员工。[UNKNOWN] 谢谢萌小离的灯牌谢谢哟。[UNKNOWN] 是。[UNKNOWN] 打呜不。[UNKNOWN] 然后。[UNKNOWN] hello  (💬 老吴(x3) / mua / 嘻嘻 / 贴贴 / b站stf要打卡的 典型的中厂设置)
+[135m] 🔥 [UNKNOWN] 啊哇呜哇呜哇呜。[UNKNOWN] 啊哇呜。[UNKNOWN] 我说道。[UNKNOWN] 哇。[UNKNOWN] 哇。[UNKNOWN] 这石榴你真是磨了  (💬 贴贴(x3) / 嘻嘻(x3) / mua / 老吴 / 咬你)
+[137m] 🔥 [UNKNOWN] 你们的工作一般是多少年。[UNKNOWN] 一千啊你们会有这种。[UNKNOWN] 一年一签的那种那种东西吗。[UNKNOWN] 他讲。[UNKNOWN] 什么叫做中中小主播管理条例了。[UNKNOWN] 兼职都没有做工吗。[UNKNOWN] 兼职又不签合同。[UNKNOWN] 兼职要签合同吗。[UNKNOWN] 他现在五万了  (💬 3年 / 兼职都没做过吗 / ee要4。5w了 / 日结 / 一般3年)
+[137m] 🔥 [UNKNOWN] 他涨粉怎么那么快。[UNKNOWN] 一般三年两三年。[UNKNOWN] 我们VR也是三年啊来讲。[UNKNOWN] 所以说基本上你在。[UNKNOWN] 也会开除你那。[UNKNOWN] 那如果说。[UNKNOWN] n加一n加一是什么意思。[UNKNOWN] 所以这n加一到底什么意思。[UNKNOWN] 来着  (💬 没有一年一签的 / 一般是3年 / 摆了 / 第一次3年，第二次5年，第三次永久 / 161粉丝涨这么快的吗)
+[138m] 🔥 [UNKNOWN] 哼哼。[UNKNOWN] 哦。[UNKNOWN] 年限加一个月的赔偿。[UNKNOWN] 如果他我上了八年的班。[UNKNOWN] 他要他要把我开除哈他就要给我。[UNKNOWN] 就九个月的工资赔偿吗。[UNKNOWN] 哦。[UNKNOWN] 原来如此。[UNKNOWN] 我从我丫毕业的时候。[UNKNOWN] 他能给我  (💬 对的(x3) / 年份+1 / 年限+1个月的赔偿 / 抱抱 / 对不起)
+[139m] 🔥 [UNKNOWN] 啊啊嗯。[UNKNOWN] 哼。[UNKNOWN] 就在这里异想天开啊。[UNKNOWN] 大家。[UNKNOWN] 周色连都有谁。[UNKNOWN] 一些人。[UNKNOWN] 打预防针了。[UNKNOWN] 我要给你发工资吗。[UNKNOWN] 你就呃也是哦陈功夫。[UNKNOWN] 那根本就不是工资  (💬 预告毕业了 / 打预防针了 / vr给你发工资吗你就要 / 暗示了 / 你又没工资)
+[139m] 🔥 [UNKNOWN] 哈很大。[UNKNOWN] 我们不是跟我有了合同。[UNKNOWN] 也那个什么吧。[UNKNOWN] 今天四个人明天七个人这样子的。[UNKNOWN] 我哦我看我看成了沉默夫。[UNKNOWN] 你妈妈不要你了。[UNKNOWN] 你妈妈不要你我我是我平妈妈吗。[UNKNOWN] 还有多少。[UNKNOWN] 这个暗号到时候叫你上舞台互动  (💬 溶解明示了 / 呆呆 / 不要rrm了[大哭] / 而且肯老实给N+1的企业很少 / 明晚人多吗)
+[142m] ▫️ [UNKNOWN] 没有。[UNKNOWN] PSP才能是。[UNKNOWN] 举了手都是柔民啊。[UNKNOWN] 歌水。[UNKNOWN] 这里。[UNKNOWN] 我靠我看完这个图。[UNKNOWN] 真的看这个图怎么看都怎么难崩啊。[UNKNOWN] 完全的南风来的。[UNKNOWN] 太变态了。[UNKNOWN] 我讲实话  (💬 嘻嘻(x3) / 溶解舞台和谁一起 / 吐魂 / 🙋‍♀️ / 好回答)
+[143m] 🔥 [UNKNOWN] 蓉姐好晚哎哼嗯。[UNKNOWN] 呵呵。[UNKNOWN] 这都太太假了。[UNKNOWN] 这里面所有人比我高的只有血猪。[UNKNOWN] 好吗。[UNKNOWN] 明明就只有只有血竹。[UNKNOWN] 血竹而已是没有啊。[UNKNOWN] 血珠比我高。[UNKNOWN] 哼这图太变态了。[UNKNOWN] 我觉得  (💬 嘻嘻(x4) / 呆呆 / 你之前不是说跟莉蔻不熟吗 / liko最高吗 / 明明就是最高的)
+[143m] 🔥 [UNKNOWN] 真的你不觉得很变态吗。[UNKNOWN] 对啊这是其实我排第二来的。[UNKNOWN] 我感觉我感觉那是什么吧。[UNKNOWN] 我觉得。[UNKNOWN] 之前不是说跟力后不熟吗。[UNKNOWN] 我跟力后熟不熟。[UNKNOWN] 取决于你一直在直播间。[UNKNOWN] 就是不管怎么样你都要说  (💬 呆呆 / 狗王 / 没事，虽然你矮，但是头大呀。[汤圆] / [花礼Harei收藏集表情包_加载] / 哈哈哈哈哈)
+[143m] 🔥 [UNKNOWN] 哎你去找力后你去找力后。[UNKNOWN] 你要你去找力后。[UNKNOWN] 你不是很烦吗。[UNKNOWN] 我只是跟你我只是我。[UNKNOWN] 只是懒得跟你懒得懒得说而已啊。[UNKNOWN] 保持也是那个欢迎。[UNKNOWN] 妈妈给我生的太矮了。[UNKNOWN] 我的妈妈。[UNKNOWN] 我妈妈给我身太矮了  (💬 嘻嘻(x3) / 对不起 / 怎么感觉雪烛烛这个图被下拉了很多 下面挡住的部分应该还有不少 / 懒得喷 / 已经凑成勾石投手羁绊了)
+[144m] 🔥 [UNKNOWN] 所以说。[UNKNOWN] 发现血竹这个词。[UNKNOWN] 被下压了很多。[UNKNOWN] 我也感觉呢我感觉血竹珠这个。[UNKNOWN] 这个裆的位置和这个。[UNKNOWN] 感觉感觉哎有可能。[UNKNOWN] 是被平均他们平均身高了。[UNKNOWN] 我我怀疑我怀疑这个。[UNKNOWN] 做这个图的老师也想把我拉高一点  (💬 嘻嘻(x4) / 狗王(x3) / 比莉蔻高 / 没事你是最大的 / 你去找liko 你去找liko)
+[144m] 🔥 [UNKNOWN] 但是发现潜尔莫夫拉高的话。[UNKNOWN] 脚就会露出来。[UNKNOWN] 啊哎啊。[UNKNOWN] 哈啊。[UNKNOWN] 太。[UNKNOWN] 所以就只能只能他。[UNKNOWN] 已经把我提很高了。[UNKNOWN] 待会儿你怕你们不知道。[UNKNOWN] 全部分这个底下下面的就立刻是脚  (💬 嘻嘻(x5) / 狗王 / 山竹 / 没事，你虽然是最矮的，但是头也是最大的 / 吐魂)
+[145m] 🔥 [UNKNOWN] 下面已经没有什么部分了。[UNKNOWN] 下面就完全是脚怕。[UNKNOWN] 你们不知道给你们看了。[UNKNOWN] 哼。[UNKNOWN] 这下面被红红色部分。[UNKNOWN] 截断的地方东西这里全是。[UNKNOWN] 这已经是我的脚尖了。[UNKNOWN] 嗯。[UNKNOWN] 我感觉做头老师已经尽力了  (💬 嘻嘻 / 山竹 / 把你拉高就变成老鼠干了 / 山竹漏出来了 / ？？)
+[145m] 🔥 [UNKNOWN] 有没有懂的。[UNKNOWN] 真的。[UNKNOWN] 就是是我的是我的脚尖尖了。[UNKNOWN] 我甚至是踮着脚的。[UNKNOWN] 之剪剪到剪到小腿吧。[UNKNOWN] 我感觉小腿都还下面。[UNKNOWN] 还有我去得拉伸一下。[UNKNOWN] 他要是再把我这个。[UNKNOWN] 画成这个作图的这个老师  (💬 贴贴 / 山竹太短了 / 👅 / 得拉伸一下了 / 立牌身高究竟报了多少)
+[147m] 🔥 [UNKNOWN] 我感觉这样子的话还是有点矮呀。[UNKNOWN] 怎么样我才能跟他们一样高呢。[UNKNOWN] 我要跟他们一样。[UNKNOWN] 高脚就露出来了。[UNKNOWN] 我跟他们一样高的话。[UNKNOWN] 我的脚就完全露出来了。[UNKNOWN] 咋整呀。[UNKNOWN] 嗯。[UNKNOWN] 拉长了一点  (💬 什么super面筋人？！(x6) / 狗王 / 小小狗 / 呆呆 / 差球不多)
+[147m] 🔥 [UNKNOWN] 喂以后我就。[UNKNOWN] 以后我出现在这种海报纸里面。[UNKNOWN] 我就这样子。[UNKNOWN] 我就把自己拉长。[UNKNOWN] 我就成为一个巨人。[UNKNOWN] 怎么样。[UNKNOWN] 巨钱。[UNKNOWN] 怎么样。[UNKNOWN] 我现在是最高的了。[UNKNOWN] 如何呢  (💬 什么super面筋人？！(x6) / 狗王(x3) / 最绒幻想 / ？？？ / 可以可以)
+[148m] 🔥 [UNKNOWN] 大家。[UNKNOWN] 都没有我高。[UNKNOWN] 我是单防詹姆斯好的。[UNKNOWN] 收到了。[UNKNOWN] 小荣知道了  (💬 嘻嘻 / 最绒幻想 / nba需要你 / 太哈人了 / 开了特效，空间在波动)
+[149m] ▫️ [UNKNOWN] 头其实没有特别不协调。[UNKNOWN] 这个太假了。[UNKNOWN] no。[UNKNOWN] 那哼。[UNKNOWN] 大腮帮子。[UNKNOWN] 小圆脸多可爱啊。[UNKNOWN] 小圆脸多可爱呀。[UNKNOWN] 刀我  (💬 小绒这下真的是V圈头部大主播了 / 溶解可以凭借这个图加入矮人联盟了 / 像皮球 / 很协调啊 / 吐魂)
+[152m] ▫️ [UNKNOWN] 谢谢影梦SSA的灯牌。[UNKNOWN] 然后再配一个。[UNKNOWN] 有差分吧。[UNKNOWN] 问的我问的我问的。[UNKNOWN] 我巴不得巴不得明天。[UNKNOWN] 就是我的新衣发布。[UNKNOWN] 巴不得。[UNKNOWN] 抓心挠肝抓心挠肝了。[UNKNOWN] 对你还抓紧脑袋上  (💬 这海报，鼠姐身高合不合法啊 / 狗王 / 贴贴 / 期待了 / 花礼断腿增高了[妙])
+[154m] 🔥 [UNKNOWN] 哎呦明。[UNKNOWN] 啥也没余粮了好多活动。[UNKNOWN] 反正全功夫也要等。[UNKNOWN] 承默服药。[UNKNOWN] 陈木子要那个什么是后才有个那啥。[UNKNOWN] 其实我以前觉得我。[UNKNOWN] 以前觉得过年大家都有钱。[UNKNOWN] 哎钱木木正好是正好这个这个  (💬 小狗怎么这么矮。。。 / 你笑什么 / 你敢私信跟她说她海报身高造假吗 / 爱你 / 打电话给花礼[妙])
+[155m] 🔥 [UNKNOWN] 呃正好出生在这个二月二十三号了。[UNKNOWN] 但是我现在想想。[UNKNOWN] 可能有的时候里面已经到了要。[UNKNOWN] 过年往外掏钱的。[UNKNOWN] 年轻了。[UNKNOWN] 哈。[UNKNOWN] 看看。[UNKNOWN] 对呀。[UNKNOWN] 对呀对呀。[UNKNOWN] 咋招商人没有啊  (💬 羞死了(x3) / 你就盯着rrm的钱包吧 / 吐魂 / 那里 / 这么多)
+[155m] 🔥 [UNKNOWN] 哪有你就那我不盯着荣民钱包。[UNKNOWN] 盯着荣民哪里。[UNKNOWN] 小红过年有红包收吗。[UNKNOWN] 有啊领啊。[UNKNOWN] 依旧在领压岁钱。[UNKNOWN] 去年还领了三四千块啊。[UNKNOWN] 叮。[UNKNOWN] 有啊有啊。[UNKNOWN] 但是我但是我给我爷奶了  (💬 羞死了(x3) / 这么多(x3) / 那里 / 好女孩 / 你就盯着rrm的钱包吧)
+[156m] 🔥 [UNKNOWN] 我爷奶给我一千块。[UNKNOWN] 我都怀给他们了。[UNKNOWN] 嗯啦啦嗯。[UNKNOWN] 一人一人转了。[UNKNOWN] 五百二。[UNKNOWN] 结果他们那一年不给我发压岁钱。[UNKNOWN] 我气死了我靠。[UNKNOWN] 本来想说金钱交换一下。[UNKNOWN] 还能刷一下好感度  (💬 好女孩(x3) / 贴贴(x3) / 哈哈哈哈哈哈(x3) / 犬绒在领其实我们也在领… / uaua)
+[157m] 🔥 [UNKNOWN] 结果那一年没。[UNKNOWN] 结果那一年说这个哎呀。[UNKNOWN] 今年没赚到什么钱。[UNKNOWN] 不给你压岁钱了哈好无语。[UNKNOWN] 谢西医的四块钱。[UNKNOWN] 两个钢蹦两年没打。[UNKNOWN] 攒上洗头一次性打给你好舒服啊。[UNKNOWN] 你两下就攒那么粘  (💬 嘻嘻(x6) / 笑死(x3) / 哈哈哈哈哈哈 / 你还给他们发红包啊 / 绒姐小推车是几点)
+[157m] 🔥 [UNKNOWN] 现在上不起天经第义。[UNKNOWN] 的钢蹦然易竟成小孩。[UNKNOWN] 对呀还是这个小孩。[UNKNOWN] 吧结果我靠。[UNKNOWN] 我出发事间就是失败了。[UNKNOWN] 我靠我当时心里就一阵那个什么。[UNKNOWN] 我本来就是就是过年大概。[UNKNOWN] 可能就是还没有发压岁钱的时候  (💬 可惜 / 对不起 / 犬绒大笨蛋！亲亲小脸蛋！ / 抢钱了 / 笑死)
+[157m] 🔥 [UNKNOWN] 我就给他们转了。[UNKNOWN] 然后我第二天满心坏血。[UNKNOWN] 希望我醒。[UNKNOWN] 睡醒的时候。[UNKNOWN] 我的枕头底下能多出来两个红包。[UNKNOWN] 结果。[UNKNOWN] 我自己都不知道看  (💬 嘻嘻 / 试图以小博大 / 我回去都得给老人钱，还有小登的钱 / 摸摸 / 转给rrm，rrm会加倍给你)
+[159m] ▫️ [UNKNOWN] 然后我今年就不打算给他们转了  (💬 嘻嘻 / 赔了夫人又折兵 / 就是不给啊 / 溶解厉害 / 本质小孩)
+[160m] 🔥 [UNKNOWN] 啊。[UNKNOWN] 蓉姐之前妈给你买票上海王。[UNKNOWN] 怎么可能真的要之前给钱啦。[UNKNOWN] 我开玩笑的啦真是的。[UNKNOWN] 是你帽子定位是真的吗。[UNKNOWN] 梦。[UNKNOWN] 我开玩笑呢。[UNKNOWN] 七右下耳没有啊。[UNKNOWN] 没有啊。[UNKNOWN] 直播间有没有哪个这个直播间  (💬 嘻嘻(x5) / ？？？ / 犬绒你最近好下头！ / onp / 欸欸欸)
+[160m] 🔥 [UNKNOWN] 我靠这满屏却是百字。[UNKNOWN] 陈功夫的舰长呢成功。[UNKNOWN] 有没有人想给成功夫是上剑的。[UNKNOWN] 哎我去好不好意思。[UNKNOWN] 啊啊嗯。[UNKNOWN] 好的关系再说。[UNKNOWN] 嗯嗯。[UNKNOWN] 干嘛嘛永但不是现代。[UNKNOWN] 你别先别急  (💬 嘻嘻(x5) / 贴贴(x5) / 榨什么 / 犬绒你最近好下头！ / hyw)
+[161m] 🔥 [UNKNOWN] 桃口子。[UNKNOWN] 啊我撞死你。[UNKNOWN] 撞死你们这次你人超人超人。[UNKNOWN] 谢谢米米的甜滋滋。[UNKNOWN] 谢谢中什么什么的灯牌。[UNKNOWN] 谢谢溜冰a简单的灯牌。[UNKNOWN] 谢咸鱼美滋滋的人气调和灯牌。[UNKNOWN] 哼。[UNKNOWN] 直播间直播间白的  (💬 贴贴(x5) / qrmf你再怎么圈我也是白字来的 / 白字往裡進 / 白字是因为有富哥才成为舰长的 / 绒姐直播间也是好起来了，下午有接近800人了)
+[163m] 🔥 [UNKNOWN] 这个。[UNKNOWN] 就不能就不能每个人给丑。[UNKNOWN] 么么哒。[UNKNOWN] 一块钱我靠。[UNKNOWN] 那八百个人都已都都是八百块了。[UNKNOWN] 好不好。[UNKNOWN] 你们就不能每个。[UNKNOWN] 人都给我打一块钱吗。[UNKNOWN] 那全部不不就不就赚很多了  (💬 给你一拳(x3) / 打给你了绒姐 打给你了 / 狗王 / 贴贴 / 嘻嘻)
+[163m] 🔥 [UNKNOWN] 请。[UNKNOWN] 请钱来。[UNKNOWN] 钱钱请钱来。[UNKNOWN] 谢谢心也有你的港风。[UNKNOWN] 给你打两个一块。[UNKNOWN] 好谢谢你。[UNKNOWN] 谢谢夏末送哥的你真好看。[UNKNOWN] 两个你真好看。[UNKNOWN] 谢你送的书条。[UNKNOWN] 谢谢无言的灯牌  (💬 打给你了绒姐 打给你了 / 狗王 / 公益直播，请勿打钱 / 有道理 / 给你一拳)
+[163m] 🔥 [UNKNOWN] 谢谢优优荡的香花。[UNKNOWN] 谢谢网友顺意小想你真好看。[UNKNOWN] 谢谢坦到哥哥的灯牌。[UNKNOWN] 再来快。[UNKNOWN] 谢谢成的鸟鸟啊饭堂三坑。[UNKNOWN] 妖妖的灯塔心略魂未定的牛啊。[UNKNOWN] 谢谢现今天炒淡的钢蹦。[UNKNOWN] 为啥熟掉的血肉羊羔是稀烂又对味  (💬 狗王(x3) / 公益直播，请勿打钱 / 这是一个爆米大招[大哭] / 9毛不能再多了 / 抱抱)
+[166m] 🔥 [UNKNOWN] 没有任何理由。[UNKNOWN] 就是就是掏纯的在给陈默默打米。[UNKNOWN] 谢谢。[UNKNOWN] 柠檬海藻盒送花花。[UNKNOWN] 谢换子色灯牌谢谢哟。[UNKNOWN] 谢谢娜看大梦的灯牌。[UNKNOWN] 还没看到哦。[UNKNOWN] 谢谢。[UNKNOWN] 合法集私哈嗯  (💬 嘻嘻(x5) / 狗王 / 耶！ / 暴力炸金 / 呆呆)
+[166m] 🔥 [UNKNOWN] 直播间进行一个合法集资中。[UNKNOWN] 再讨口子。[UNKNOWN] 没有啊。[UNKNOWN] 咋这么说我沉默不。[UNKNOWN] 自己已经算是脾气非常好的人了。[UNKNOWN] 你知道吗。[UNKNOWN] 我们上个月提的礼物是梯队。[UNKNOWN] 我不是拼斗吗。[UNKNOWN] 嗯结果有人私信问我  (💬 嘻嘻(x6) / 是她吗 / 有挨打特效吗？ / 暴力炸金[妙] / 把挨打特效开了)
+[166m] 🔥 [UNKNOWN] 能不能给他帮帮他。[UNKNOWN] 拼别的level沉默我这都没有。[UNKNOWN] 这都没有生气啊。[UNKNOWN] 沉木真的脾气太好了。[UNKNOWN] 我的评价还是。[UNKNOWN] 嗯屁屁。[UNKNOWN] 世界上脾气最好的人。[UNKNOWN] 这都没有生气啊。[UNKNOWN] 全部只是拒绝了这个要求  (💬 嘻嘻(x7) / 是她吗 / 啊？ / 我去 / 逆天)
+[167m] 🔥 [UNKNOWN] 但是不用但是并没有。[UNKNOWN] 但是。[UNKNOWN] 哼哼度长我就是很想啊。[UNKNOWN] 我就是很生。[UNKNOWN] 其实我生气了但是我没有。[UNKNOWN] 但是我没有太生气。[UNKNOWN] 当然不行了怎么可能呢。[UNKNOWN] 我靠。[UNKNOWN] 好的。[UNKNOWN] 我们呀  (💬 嘻嘻(x4) / 漏气了(x3) / 是她吗 / 又被当桃了 / 我去有牛啊)
+[167m] 🔥 [UNKNOWN] 谢谢啊。[UNKNOWN] 格里菲斯刚刚我回归的刚蹦。[UNKNOWN] 支持我吧支持。[UNKNOWN] 沉默又不又不是专门接单。[UNKNOWN] 拼专门接单的啊啊。[UNKNOWN] 我又不是接单带拼豆的。[UNKNOWN] 怎么能这样呢。[UNKNOWN] 坏死了我真的。[UNKNOWN] 救命点嗯  (💬 贴贴(x4) / 🐉了 / 溶解能拼个rrm吗 / 谁家水开了 / 漏气了)
+[168m] 🔥 [UNKNOWN] 爸。[UNKNOWN] 啊。[UNKNOWN] 切。[UNKNOWN] 嘿嘿。[UNKNOWN] 谢雾隐归的人气票。[UNKNOWN] 谢谢啊。[UNKNOWN] 我真的昨天晚上就是。[UNKNOWN] 今天晚上真的不行。[UNKNOWN] 我要。[UNKNOWN] 给大家当小礼物。[UNKNOWN] 嗯嗯  (💬 🐉了 / 水开了 / 我去不早说 / 虐绒了 / 拓展业务)
+[169m] 🔥 [UNKNOWN] 拼二六七三个。[UNKNOWN] 这个可以。[UNKNOWN] 这个可以啊。[UNKNOWN] 也没啥吧哪里就没啥了。[UNKNOWN] 没啥在哪里  (💬 抱抱 / 她不一样 / 绒姐可以拼一个267277287大战177187237吗 / 那能和别的lv在被窝里拼豆，吗 / 那很享受了)
+[171m] ▫️ [UNKNOWN] 哼哼。[UNKNOWN] 还是心里还是很那个啥的。[UNKNOWN] 我昨天我昨天本来准备睡觉了。[UNKNOWN] 最后看一眼b站发现这条私信。[UNKNOWN] 我想了半天。[UNKNOWN] 就是想了半天。[UNKNOWN] 算了算了该睡觉了不回了。[UNKNOWN] 第二天再回吧。[UNKNOWN] 然后我就辗转辗转反侧  (💬 主播主播，你把你岁己的舰礼给我呗 / 好舒服呀 / 别略绒 / 绒姐，我给你上舰，你可以把你填的岁己礼物地址改成我的吗 / 吐魂)
+[171m] 🔥 [UNKNOWN] 最后还是还是打开逼站回。[UNKNOWN] 还是打鼻站站拒绝一下了。[UNKNOWN] 可恶。[UNKNOWN] 我还是有点点了。[UNKNOWN] 还是有一点点生气了。[UNKNOWN] 辗转反侧夜不能寐了。[UNKNOWN] 特别生气啊  (💬 内有恶犬 / 耶！ / 呆呆 / 哈哈啥哈哈哈哈哈 / 绒姐你好卑微)
+[173m] ▫️ [UNKNOWN] 谢谢小韩天天开心的灯牌。[UNKNOWN] 人也不也不许说这个也不许说。[UNKNOWN] 这个也不是说。[UNKNOWN] 对啊其实我今其实我今天有体重。[UNKNOWN] 两天不能说吗。[UNKNOWN] 不能说不能说。[UNKNOWN] 如果是今天中午包很多。[UNKNOWN] 也不能说也不能说  (💬 同接，数据，礼物，很穷很穷的人 / 吐魂 / 小绒不要生气了，喝奶奶🍼🍼🍼🍼🍼 / [UPOWER_1125641408_嘲笑] / 翻录播，翻了好久才有歌杂)
+[173m] 🔥 [UNKNOWN] 不说不说。[UNKNOWN] 别说别说。[UNKNOWN] 之前这些都不能说都不许说了。[UNKNOWN] 谁呢。[UNKNOWN] 好敏感的人。[UNKNOWN] 哎可是可是可是你不行了吗。[UNKNOWN] 首先你老是提头一些数据礼物。[UNKNOWN] 礼物的话。[UNKNOWN] 就。[UNKNOWN] 就感觉主播主播难道在这里播了  (💬 贴贴(x3) / 爱你 / 你是谁怎么在qrmf直播间立规矩 / 同接，数据，礼物，很穷很穷的人 / 直播间敏感词好多...)
+[174m] 🔥 [UNKNOWN] 三个小时。[UNKNOWN] 荣明只在乎这个吗。[UNKNOWN] 你们不在乎。[UNKNOWN] 臣武在这里陪了你们三个小时吗。[UNKNOWN] 这不是这不这不才是最重要的吗是。[UNKNOWN] 难道不是吗。[UNKNOWN] 你们根本就不在乎陈莫夫本身而已。[UNKNOWN] 你们只是在乎在乎  (💬 贴贴(x6) / 娘的又在养(x3) / 爱你 / 距离感好远[委屈] / 先把规矩立住，然后才不烧心)
+[174m] 🔥 [UNKNOWN] 背后的数据。[UNKNOWN] 对呀嗯嗯。[UNKNOWN] 然后然后老是提这个。[UNKNOWN] 容易一直很穷很穷的人。[UNKNOWN] 你这不能老是把虫挂嘴边。[UNKNOWN] 你知道吗。[UNKNOWN] 你要注意这个磁场运势和这个什么。[UNKNOWN] 和这个叫叫什么来着。[UNKNOWN] 显化我靠要并称啊  (💬 贴贴(x4) / 娘的又在养(x3) / 爱你(x3) / 寶寶又在養 / 妈的又在养)
+[175m] 🔥 [UNKNOWN] 刘民。[UNKNOWN] 对要并称你们要说自己很有钱。[UNKNOWN] 我靠成默我最近。[UNKNOWN] 你们知道吗。[UNKNOWN] 你们不能这个样子的。[UNKNOWN] 我靠怎么那么冷。[UNKNOWN] 原来是暖角器关了迷信直播间。[UNKNOWN] 催眠自己吗。[UNKNOWN] 对要说说我很有钱  (💬 爱你(x3) / 要说自己很有钱，就是不给犬绒花 / 迷信tv / 当数据民，是好事吗 / 又在显化)
+[175m] 🔥 [UNKNOWN] 要是农民都是很有钱的这几个。[UNKNOWN] 你知道什么意思。[UNKNOWN] 你我怎么不知道呢。[UNKNOWN] 谢谢。[UNKNOWN] 蛇今天侵占你脚尖的灯。[UNKNOWN] 我好变态啊。[UNKNOWN] 巴菲特给我卡个牌子无敌了。[UNKNOWN] 还有这种事谢谢快乐。[UNKNOWN] 当狗的盛年门票  (💬 爱你(x3) / 要说自己很有钱，就是不给犬绒花 / 你真的信这个吗 / 狗王 / （一段有钱人说的话）)
+[175m] 🔥 [UNKNOWN] 谢谢这个也不行。[UNKNOWN] 啊啊。[UNKNOWN] 这个真的是不能这样讲的。[UNKNOWN] 这个也也不可以说的。[UNKNOWN] 都不能说你知道吗。[UNKNOWN] 这种带有负面情绪的。[UNKNOWN] 都不可以在直播间说。[UNKNOWN] 直播间充满了积极正面磁场。[UNKNOWN] 以这个阳光的心态显化所有人民  (💬 嘻嘻 / 巴菲特都似了还能看直播的 / 对钱没有欲望 / 巴菲特不是强胎位去了 / 我老有钱了，但是一毛钱都不给绒姐花)
+[177m] 🔥 [UNKNOWN] 是的。[UNKNOWN] 阳光积极正面磁场直播间。[UNKNOWN] 禁年直播间来了。[UNKNOWN] 咋了。[UNKNOWN] 搬掉这些你们都没话讲了。[UNKNOWN] 谢虎喵鱼墨的灯牌。[UNKNOWN] 那你们也不是很喜欢全尔莫夫吗。[UNKNOWN] 我只能说如果ban掉这些。[UNKNOWN] 你们就没有话讲了  (💬 这不能说那不能说那我不说了 / 对不起 / 你也要做直播间皇帝？ / （夸夸小狗） / 😅😅)
+[177m] 🔥 [UNKNOWN] 没有话跟全尔莫夫讲的话。[UNKNOWN] 二十级等级奖我二十集。[UNKNOWN] 我看五十集向后辈学习。[UNKNOWN] 什么东西啊。[UNKNOWN] 以后这个又变态在哪里呀。[UNKNOWN] 真无语啊。[UNKNOWN] 问号。[UNKNOWN] 感人了感人了。[UNKNOWN] 然后那种牛嗯的  (💬 你也要做直播间皇帝？ / 别带小松绿节奏啊 / 好重；； / 对不起 / 压力rrm)
+[178m] 🔥 [UNKNOWN] 你猜啊。[UNKNOWN] 妹呀你别看了好吧。[UNKNOWN] 不然都爱说你自己爱你听的。[UNKNOWN] 有钱人只会说自己不爱钱。[UNKNOWN] 嗨。[UNKNOWN] 下播了大家。[UNKNOWN] 拜拜。[UNKNOWN] 晚上再见吧。[UNKNOWN] 今天晚上我好像联动呢。[UNKNOWN] 嗯今晚八点钟就播了播  (💬 别带小松绿节奏啊 / 小松绿吧 / 学习xsl直接50级等级墙 / 老松绿吧 / 直播间皇帝)
+[180m] 🔥 [UNKNOWN] 千般柔脸动。[UNKNOWN] 那嗯慢慢打火。[UNKNOWN] 晚上见拜拜。[UNKNOWN] 嗯。[UNKNOWN] 这里是煮面。[UNKNOWN] 好的明天去煮面了。[UNKNOWN] 联弄什么黄金矿工。[UNKNOWN] 等他们有人发动再转发一下吧。[UNKNOWN] 嘿嘿嗯呢拜拜  (💬 狗王(x4) / 贴贴(x3) / 晚上见吧小绒宝宝，我们来亲亲吧[亲亲][亲亲][亲亲] / 888 / 8888)
