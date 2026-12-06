@@ -1,0 +1,208 @@
+## 晚安回复
+
+---
+generatedAt: "2026-12-06T10:50:26.612Z"
+sourceHighlight: "录制-31368705-20261206-150850-658-「塞尔达传说：智慧的再现」最终回_AI_HIGHLIGHT.txt"
+provider: "daiYu"
+model: "gpt-6-luna"
+fallback: false
+attempts:
+  - provider: "daiYu"
+    model: "gpt-6-luna"
+    status: "success"
+    finishReason: "completed"
+    maxTokens: 100000
+    completionTokens: 442
+    promptTokens: 56779
+    cachedTokens: 0
+    cacheWriteTokens: 0
+    reasoningTokens: 321
+    apiModeRequested: "responses"
+    apiModeUsed: "responses"
+    sharedPromptCacheKey: "72c10f6565b93aa1f70b60ba5aff58c19a87e3ae39e201978de3f803bb633086"
+    sharedPromptPrefixChars: 85128
+    explicitPromptCache: "implicit_routed"
+    promptCacheRolloutBucket: 5013
+    totalTokens: 57221
+    requestId: "bad23c39-0412-4a72-ae30-e1a5074c21af"
+    responseId: "resp_025d674c6dfa1c2c016b153dea24f087d093303ed8c7833b84"
+    requestStarted: true
+---
+“知道能穿透就简单多了”——训练场里绕了半天才发现这个小技巧，终于一下豁然开朗，过关时弹幕都替你开心！最后还一路打到《智慧的再现》结局，托力道别那段也把人弄得有点舍不得。米米今天辛苦啦，能陪你见证最终回好开心，喜欢你！下午播了这么久，快好好歇一歇、补补电呀 (´∀`)
+
+---
+
+## Highlight
+
+【摘要】(保留率: 前35%热度 + 10%随机)
+---
+【参与者】计划参与: 无
+【参与者】实际出声: 无
+【归属说明】名单不证明逐句身份；实际出声仅指音轨匹配，也可能来自被观看内容。UNKNOWN和匿名标签不可归给房主。
+---
+[2m] 🔥 [UNKNOWN] 嗯嗯  (💬 喜欢(x15) / 上来视频起手吗 / 喝茶 / 米米米米米 / [米汀收藏集表情包_小睡])
+[4m] 🔥 [UNKNOWN] Hello hello hello。[UNKNOWN] 大家下午好。[UNKNOWN] 下午好。[UNKNOWN] 我是来自武林高校。[UNKNOWN] 推理社的普通手游。[UNKNOWN] 米天娜天下。[UNKNOWN] 下午好啊又见面了。[UNKNOWN] 慈悲。[UNKNOWN] 正常正常吧  (💬 喜欢(x19) / 谢谢(x9) / 下午好(x7) / 下午好下午好(x5) / 哈喽哈喽)
+[4m] 🔥 [UNKNOWN] 普通水瓶张咦哦。[UNKNOWN] 一千天谢谢你。[UNKNOWN] 谢谢潘大头谢谢潘大头的提督。[UNKNOWN] 谢谢你续费的提督。[UNKNOWN] 谢谢你一千天的陪伴。[UNKNOWN] 哇全家提督。[UNKNOWN] 谢谢你。[UNKNOWN] 谢谢潘多阿阿卡朵。[UNKNOWN] thank you  (💬 喜欢(x11) / 谢谢(x10) / 听起来蛮精神的 / 早早早早 / 下午好)
+[4m] 🔥 [UNKNOWN] 送给呃谢谢你的提督。[UNKNOWN] 哎呀有点忘词了。[UNKNOWN] 嗯他那头豪人大气。[UNKNOWN] 长生不老健健康康。[UNKNOWN] 永远不死。[UNKNOWN] 谢你的一千天的陪伴。[UNKNOWN] 谢谢青青。[UNKNOWN] 确实不是刚洗。[UNKNOWN] 今天早上今天是上午起来的早睡  (💬 喜欢(x8) / 谢谢(x4) / TQL / 谢谢谢谢 老板好人大气 / 哇，一千天)
+[5m] 🔥 [UNKNOWN] 早早起了一波。[UNKNOWN] 还是嗯突然忘记了。[UNKNOWN] 是去。[UNKNOWN] 太迟了。[UNKNOWN] 谢洛一瑾谢洛一锦的人气票。[UNKNOWN] 谢谢。[UNKNOWN] 一s谢一s到二十五刷到十九嗯。[UNKNOWN] 巨蟹座树谢谢你的星座盲盒。[UNKNOWN] 谢。[UNKNOWN] 你听今天不仅起的比较早  (💬 喜欢(x6) / 喝茶 / 早睡了 / 激动得忘词了（） / 好久没有收到这么贵重的礼物了)
+[5m] 🔥 [UNKNOWN] 还为了维持这个状态。[UNKNOWN] 他一早就点了奶茶。[UNKNOWN] 所以今天应该还能还能比较清醒吗。[UNKNOWN] 啊应该还能比较清新吧。[UNKNOWN] 应该嗯 昨晚早睡了吗。[UNKNOWN] 昨昨晚差不多三四点的样子。[UNKNOWN] 睡的算是早睡了吧。[UNKNOWN] 也周末来讲  (💬 喜欢 / 喝茶 / 今天怎么醒的这么早，昨晚早睡了吗 / 确实，听起来今天的米米精力充沛 / 今天work了吗前面)
+[6m] 🔥 [UNKNOWN] 是的开播之前在work。[UNKNOWN] 行后续等不到花开的粉钻灯牌。[UNKNOWN] 谢伊丽丝的粉钻灯牌。[UNKNOWN] 谢谢不幸宠名的薯条。[UNKNOWN] 谢谢你的赛博薯条。[UNKNOWN] 谢谢巴基喵。[UNKNOWN] 很担心你的粉色灯牌早在哪儿呢。[UNKNOWN] 都说了  (💬 早在哪 / 我打完本出来就三点多了 / 相比于通宵到早上是早睡了 / 以周末来讲感觉昨晚下的好早 / 我今天难得睡得十点才醒！)
+[6m] 🔥 [UNKNOWN] 对于周末来讲是是比较早了嘛。[UNKNOWN] 相比于通宵到早上是早睡了。[UNKNOWN] 是啊上午醒的呢。[UNKNOWN] 谢谢巴基。[UNKNOWN] 谢谢真白汉音的粉圈灯牌。[UNKNOWN] 说不定呢。[UNKNOWN] 米天现在是有点困意的。[UNKNOWN] 好一个星光铃铛的。[UNKNOWN] 恭喜恭喜谢谢你的怎么哭了  (💬 和我差不多时间睡觉的 / 能上午起来真的不容易，好好夸夸你 / 好健康的作息 / 还行 / 3点睡到9点的话差不多6个小时，算挺健康的了)
+[8m] 🔥 [UNKNOWN] 谢谢。[UNKNOWN] 真的挺多的呀。[UNKNOWN] 谢谢你的幸运盲盒。[UNKNOWN] 谢凌云的幸运盲盒。[UNKNOWN] 谢谢秋末的粉丝灯牌。[UNKNOWN] 谢亚里亚斯克劳蒂尔的打call。[UNKNOWN] 谢谢伽利法者。[UNKNOWN] 谢谢加利法者的薯条。[UNKNOWN] 谢谢你的三个灯条  (💬 喜欢(x4) / 问号 / 可能看到叶子就哭了 / 纸签和小兽都赚了 / 乐极生悲)
+[8m] 🔥 [UNKNOWN] 谢谢。[UNKNOWN] 然后谢谢温唯的。[UNKNOWN] 谢半夜刷的毛毛牌。[UNKNOWN] 谢谢白天扬期望的。[UNKNOWN] 时候给大家看看点视频进化啊。[UNKNOWN] 就是说点视频吗。[UNKNOWN] 谢谢雨声声的送谢灯牌。[UNKNOWN] 是的纸谦和小兽都那个哦哦好的。[UNKNOWN] 原来不是因为自己  (💬 喜欢 / 纸签和小兽都赚了 / 乐极生悲 / 噗，哭是因为米米说之前一天没睡的事啦（ / 话题不连贯导致的)
+[9m] 🔥 [UNKNOWN] 原来是为聆天而哭。[UNKNOWN] 好多好好的来吧。[UNKNOWN] 有人点视频给你们看。[UNKNOWN] 嗯你放开吧。[UNKNOWN] 这个图一出来就有点雷霆就说。[UNKNOWN] 谢谢道贼舒瓦辛格的不对。[UNKNOWN] 不是道泽。[UNKNOWN] 谢谢道贼舒瓦辛格道子三灯牌。[UNKNOWN] 谢谢佩欧森尔的粉身灯牌  (💬 喜欢 / 话题不连贯导致的 / 为米汀而流泪 / 昨天毛到了，第一时间来害同担 / 没睡的米米已经是过去式了，今天是睡了5个小时的米米)
+[9m] 🔥 [UNKNOWN] 谢谢了。[UNKNOWN] 人之间的一义之间的分算安排。[UNKNOWN] 谢。[UNKNOWN] 有点事先走了。[UNKNOWN] 赶紧放屁等一下扔炮扔术来帮你。[UNKNOWN] 全程无痛无感一天。[UNKNOWN] 即可出院头部队出进科技。[UNKNOWN] 嗯这种算是模拟恐怖吗。[UNKNOWN] 我像动了一下哦  (💬 喜欢(x3) / Sad(x3) / 我还以为是毛茸茸的呢 / 好像那种恐怖人偶啊 / 我看过了的 还算挺好玩的)
+[10m] 🔥 [UNKNOWN] 原来可能吧我是按。[UNKNOWN] 他报的体重给的麻药。[UNKNOWN] 别乱动计划马上要开始了。[UNKNOWN] 这是什么东西。[UNKNOWN] 快加药。[UNKNOWN] 哎呦没救了赶紧处理掉。[UNKNOWN] 他不行。[UNKNOWN] 有有点太不科学了。[UNKNOWN] 陈被捕女二十三岁  (💬 Sad(x3) / 喜欢 / 问号 / 我已经开始怕了 / 震撼人心的科技)
+[10m] 🔥 [UNKNOWN] 高一点六米左右。[UNKNOWN] 体型偏胖马是拥有是柠檬。[UNKNOWN] 就像二月二十八日。[UNKNOWN] 下午紧急插播新闻。[UNKNOWN] 一则今日清晨。[UNKNOWN] 有市民在河边发现。[UNKNOWN] 一对连在一起的人体残肢。[UNKNOWN] 警方初步怀疑为凶手。[UNKNOWN] 分尸后将受害者左右手缝合  (💬 喜欢 / Sad / 哦，镜像化？ / 玛雅 / 不敢看了)
+[10m] 🔥 [UNKNOWN] 但并未发现缝合痕迹。[UNKNOWN] 目前该残肢的身份不明。[UNKNOWN] 如有见过手帕长太有的厉害。[UNKNOWN] 太要求对称了就是。[UNKNOWN] 意境回旋浮在空中的一个奇异平面。[UNKNOWN] 其正面为能像镜子。[UNKNOWN] 一样反射光线的平面。[UNKNOWN] 反面为吸收于百分之一黑色平面AI  (💬 喜欢 / [米汀收藏集动态表情包_吓] / 这是镜像歪了是吧 / 这个手有点难绷 / 这是在搞什么实验，分裂吗)
+[11m] 🔥 [UNKNOWN] 它本身就带点恐怖谷的感觉。[UNKNOWN] 所以其实AI非常适合。[UNKNOWN] 做那种恐怖的东西。[UNKNOWN] 作用范围是以它自身。[UNKNOWN] 为横截面的球形空间。[UNKNOWN] 在进化发生的瞬间。[UNKNOWN] 镜面的反面一侧半球形。[UNKNOWN] 空间内的所有物质会消失  (💬 喜欢(x3) / 哦，就是有人想要对称脸，有一种镜化技术 / 都市科技来了 / 下雪了米米 / 是的)
+[11m] 🔥 [UNKNOWN] 取而代之的顺是下雪。[UNKNOWN] 被镜像都面下雪了吗。[UNKNOWN] 正面半球空间的物质对的。[UNKNOWN] 有些i生成没有意境的这个特性。[UNKNOWN] 我们可以帮助容貌交织。[UNKNOWN] 有点天生的进行头部对称术。[UNKNOWN] 通过将操作对象的。[UNKNOWN] 头颈部固定在净化的作用空间  (💬 ai很好发挥一些恐怖的创意 / 米米我都不敢正眼看屏幕了，虚着眼看的 / 这种画质风格的我们叫作清朝老片 / 确实下雪了 / 感觉没aptv那么好看啊)
+[11m] 🔥 [UNKNOWN] 内使镜面作为对称。[UNKNOWN] 平面评分对象的头部。[UNKNOWN] 这个操作风险也太高了。[UNKNOWN] 应该说没有什么成功。[UNKNOWN] 的可能性的地点为可升降平台。[UNKNOWN] 可根据说物理调整体面。[UNKNOWN] 不但你在纠结其对象姿势。[UNKNOWN] 我有两颗婴儿头部对称术之后  (💬 确实下雪了 / 感觉没aptv那么好看啊 / 喜欢 / 我有两个右脑？ / 是的 风险远大于成果)
+[12m] 🔥 [UNKNOWN] 回来就像变了一个人。[UNKNOWN] 我说的不是外观上的。[UNKNOWN] 他现在啊连我们的脸都认不出来了。[UNKNOWN] 哎呀妈我就是有点脸盲。[UNKNOWN] 而且还经常不认路。[UNKNOWN] 有时候就连在家里都会迷路。[UNKNOWN] 所以您认为这次手术。[UNKNOWN] 是不是因为你方发生变化的原因  (💬 这个玩意到底是用来干嘛的呢 / 有理论可能 / 目前没有看到收益啊 / 记得说如果人脸完全对称会看起来有点诡异 / 是的)
+[12m] 🔥 [UNKNOWN] 不可能他们都是很正规的。[UNKNOWN] 没有对我做什么。[UNKNOWN] 我第二天就拆封带回家了。[UNKNOWN] 绷蛋崩哪儿啊啊南风。[UNKNOWN] 你们涉嫌非法行医都停下来。[UNKNOWN] 跟我们走一趟。[UNKNOWN] 你们别站在那里危险。[UNKNOWN] 别动那个抑志气  (💬 喜欢 / 目前没有看到收益啊 / 记得说如果人脸完全对称会看起来有点诡异 / 是的 / 难绷)
+[12m] 🔥 [UNKNOWN] 嗯。[UNKNOWN] 净化抑制器是用来阻止进化发生的。[UNKNOWN] 毛嗯刚发现镜面能镜像物质的时候。[UNKNOWN] 我们很兴奋。[UNKNOWN] 哈。[UNKNOWN] 金财宝想着要发大财了。[UNKNOWN] 可到了第三次进化的时间。[UNKNOWN] 什么都没有发生。[UNKNOWN] 注意意境无法凭空创造物质  (💬 喜欢 / 难绷xs / 难绷可还行 / 问号 / 嗯 设定上还挺自洽的)
+[13m] 🔥 [UNKNOWN] 在意境反面的半球空间里。[UNKNOWN] 湮灭掉的物质会存储在意境之中。[UNKNOWN] 作为净化石生成新物质的物质来源。[UNKNOWN] 每次在试图进行进化的瞬间。[UNKNOWN] 只有平静死存的物质量。[UNKNOWN] 加上背面凸陷在哪呀。[UNKNOWN] 大于等于正面空间。[UNKNOWN] 里需要被镜像的量 也就是说  (💬 喜欢 / 想到了金偶像啊 / 湮灭掉的 / 哦，就是两边都有有东西！ / 不是，他们还镜化人干嘛？直接复制黄金不就完事了)
+[13m] 🔥 [UNKNOWN] 如果你的你镜像的那一脑。[UNKNOWN] 脑容容量不够大的话你进化过去。[UNKNOWN] 它只能取你的木板下限。[UNKNOWN] 多出来的脑子会留在一空间里。[UNKNOWN] 只不过他的清华和。[UNKNOWN] 西安交大在搞的快速成型机嘛。[UNKNOWN] 就像是三维机精。[UNKNOWN] 就是一个能打印万物的打印机  (💬 甚至还考虑物质守恒说是 / 原来是存盘读盘 / 物质守恒 / 骂谁没脑子呢！ / 科幻吧)
+[14m] 🔥 [UNKNOWN] 黄金给吞了。[UNKNOWN] 经过多次定量实验。[UNKNOWN] 可以确定液晶内的。[UNKNOWN] 金元素在随时间推移不断减少。[UNKNOWN] 嗯被他吃掉了一样。[UNKNOWN] 意经的面积也增大了。[UNKNOWN] 哦静哦夜他他跟我进给自己。[UNKNOWN] 真的啊眼镜。[UNKNOWN] 是的它在利用黄金来生长  (💬 喜欢(x3) / 不能凭空生成物质那可以快速加工吗 / 米米你是不是研究出来原理了，等你造一台 / 像是有限制条件的3d打印机 / 因为太过黑科技以至于难以感到恐怖（）)
+[14m] 🔥 [UNKNOWN] 生长就像是一个生物。[UNKNOWN] 毕竟也得吃饭的吗。[UNKNOWN] 科普急救知识带您。[UNKNOWN] 聚焦柠檬医院的真实急诊故事。[UNKNOWN] 凝眸一样。[UNKNOWN] ct结果出来了。[UNKNOWN] 腹腔大量积血而且是罕见的。[UNKNOWN] 全内脏反胃静美人啊。[UNKNOWN] 没事儿咱们有这个方儿准备手术  (💬 喜欢(x4) / 他自己还吃东西的？ / 还能升级 / 拓展了 / 米米我怕)
+[15m] 🔥 [UNKNOWN] 嗯嗯。[UNKNOWN] 交叉配血的结果。[UNKNOWN] 异常跟哪个型都不拧。[UNKNOWN] 戴个小机进来。[UNKNOWN] 先属o型红细胞。[UNKNOWN] 止血和升压药都。[UNKNOWN] 不起作用加大剂量换药。[UNKNOWN] 还是没反应。[UNKNOWN] 病人出现输血反应  (💬 喜欢 / 这个灯好吓人啊 / 那我复制点其他稀有金属 / 他们为什么会有经验呢 / 把我关外面什么意思)
+[15m] 🔥 [UNKNOWN] 为什么会这么回事儿。[UNKNOWN] 马上停有经验了。[UNKNOWN] 不出疗吗。[UNKNOWN] 死了。[UNKNOWN] 怎么会这样。[UNKNOWN] 所有药都无效。[UNKNOWN] 别拍了。[UNKNOWN] 你们知道守性吗。[UNKNOWN] 守性分子是跟自己的镜像不相同。[UNKNOWN] 不能互相重合的分子  (💬 把我关外面什么意思 / 镜面确实没办法，得换镜面药吧 / 还有手性分子的事? / 喜欢 / 岂敢)
+[16m] 🔥 [UNKNOWN] 比如左旋葡萄糖。[UNKNOWN] 虽然看着只是右旋。[UNKNOWN] 葡萄糖的镜像场的视频。[UNKNOWN] 不能被我们人类消化。[UNKNOWN] 就像是镜像的钥匙开不了原来的锁。[UNKNOWN] 其实啊进化是级别上的镜像。[UNKNOWN] 我们研究了被完整净化的生物。[UNKNOWN] 之前放射两周体内的所有  (💬 能把人镜面说明里面有的是人( / 还有手性 / 还真是 / 反物质？ / ，，我之前输了两周地塞米松)
+[16m] 🔥 [UNKNOWN] 是你之你耳朵的是属性都被反转了。[UNKNOWN] 普通的食物。[UNKNOWN] 你听不知道这个是什么呀。[UNKNOWN] 不起作用。[UNKNOWN] 所谢同尼松尼大人赢的。[UNKNOWN] 走向灯泡及像我一样的进化连体人。[UNKNOWN] 由于半边被镜像左右。[UNKNOWN] 神经信号对不上号  (💬 可怕 / 食人魔魔法师来了 / 双头食人魔 / 手性的虽然是镜像，但是可能有毒的 / 一个脖子两个脑袋来了)
+[16m] 🔥 [UNKNOWN] 应该早就死于体内了。[UNKNOWN] 进经不同引发的自身免疫攻击才对。[UNKNOWN] 但结果表明我们这种。[UNKNOWN] 嗯是来看电影的。[UNKNOWN] 除了部分净化后不。[UNKNOWN] 影响功能的结构蛋白之外。[UNKNOWN] 其他守性分子的守性都被保留了。[UNKNOWN] 并没有被镜像  (💬 喜欢(x3) / 治疗过敏的吧，地塞米松 / [米汀收藏集表情包_哈欠] / 所以刚刚的药物对镜像人没用？ / 目前没发现他们用人来做实验到底是想干嘛，收益在哪)
+[17m] 🔥 [UNKNOWN] 这也是为什么那些。[UNKNOWN] 做完头部对称数的人做完还想做。[UNKNOWN] 由于胶原酶分解。[UNKNOWN] 不了镜像的胶原蛋白。[UNKNOWN] 被净化的半边脸永远都不会老。[UNKNOWN] 那岂不是可以按反复进化。[UNKNOWN] 哪些分子属性反转会导致造物的。[UNKNOWN] 米汀也觉得好像从恐怖变成科幻了  (💬 喜欢(x4) / 所以刚刚的药物对镜像人没用？ / 目前没发现他们用人来做实验到底是想干嘛，收益在哪 / 题材是不是已经从恐怖变成科幻了 / 若有所思)
+[17m] 🔥 [UNKNOWN] 没有坑。[UNKNOWN] 没有那么什么恐怖的感觉了。[UNKNOWN] 在分子层面上选择性镜像。[UNKNOWN] 毫无疑问他拥有某种高级的智能。[UNKNOWN] 简直就是更。[UNKNOWN] 近日一个名为敬神。[UNKNOWN] 教的非法组织大肆宣扬敬神崇拜。[UNKNOWN] 多次通过解除闯入的方式  (💬 喜欢(x4) / 哈哈哈 / 走进科学 / 解释太多 / 是的，开始研究科学原理了)
+[17m] 🔥 [UNKNOWN] 在守卫下解除净化抑制器喂食净念。[UNKNOWN] 组织内人员相信镜面。[UNKNOWN] 是来自更高维度的神明。[UNKNOWN] 希望通过喂食他的。[UNKNOWN] 方式来让他生长是尸体。[UNKNOWN] 一举报内容。[UNKNOWN] 发现食有或散发神境降临。[UNKNOWN] 迎接新时代  (💬 xs / 喜欢 / [弥雾meow_嫌弃] / 是不是镜子本身有意识 / [UPOWER_2124647716_欲言又止])
+[18m] 🔥 [UNKNOWN] 敬神需要我们等到明近日。[UNKNOWN] 意境在多名邪教分子。[UNKNOWN] 的自杀式献祭中不断生长。[UNKNOWN] 其影响范围也越来越大。[UNKNOWN] 今日上午。[UNKNOWN] 在敬神教核心人员的抓捕行动中。[UNKNOWN] 警方在现场发现了一具与意境。[UNKNOWN] 公司创始人金靖一模一样的尸体  (💬 一直解释就变得科幻了，恐怖感在那里啊 / 原来异镜就是镜渊神！！ / 长那么大了 / 米米有学不上，是不是…… / 和我们镜渊 神学院有什么关系？)
+[18m] 🔥 [UNKNOWN] 经法医初步鉴定。[UNKNOWN] 死因为长期断绝。[UNKNOWN] 食物摄取导致的饥饿。[UNKNOWN] 死饿死了。[UNKNOWN] 他不是在监狱里吗。[UNKNOWN] 啊买楼也是。[UNKNOWN] 这只是那个哦恐怖部分回来了。[UNKNOWN] 大小眼高低眉头部对称术来帮你。[UNKNOWN] 全程无痛无感  (💬 喜欢(x3) / 米米有学不上，是不是…… / 和我们镜渊 神学院有什么关系？ / 已经这么大了 / 头尖尖的)
+[18m] 🔥 [UNKNOWN] 一天即可出院。[UNKNOWN] 意境科技哦回到开头了。[UNKNOWN] 感觉看到后面有点。[UNKNOWN] 不知道在说什么啊你说就说的。[UNKNOWN] 就像一开始知道在说什么一样。[UNKNOWN] 是你到转返。[UNKNOWN] 好然后谢谢了。[UNKNOWN] 新天。[UNKNOWN] 谢谢新添的小花花谢谢  (💬 喜欢(x4) / ，，， / 有点搞笑了 / 想到韩红那个梗图 / 镜渊（删掉神的问题吗！)
+[19m] 🔥 [UNKNOWN] 新添的三个星光铃铛片和釉叶和。[UNKNOWN] 一个梦魇之千千有五个啊。[UNKNOWN] 是一萌口 谢谢今天的幸运魔盒。[UNKNOWN] 谢。[UNKNOWN] 是研究的原理吗。[UNKNOWN] 你听没有啊你听只是在。[UNKNOWN] 嗯说他讲的是什么意思。[UNKNOWN] 用你听的语言说一遍  (💬 喜欢(x3) / 一开始你不是研究了原理吗！ / 一度有一点奇异搞笑（ / 原来异镜就是镜渊神，米米小心 / 米米有学不上，米米学校名字带镜，米米你……)
+[19m] 🔥 [UNKNOWN] 谢谢的豆粉三灯牌。[UNKNOWN] 谢谢蛋榜一三七的粉三灯牌。[UNKNOWN] 谢谢。[UNKNOWN] 低雨季的粉三灯牌。[UNKNOWN] 谢谢同命兄弟的日音斗粉三灯牌。[UNKNOWN] 米天的学校是鼓励高校啊。[UNKNOWN] 金渊神学院。[UNKNOWN] 你听并没有去啊。[UNKNOWN] 顶多有点奇搞小姐姐的  (💬 喜欢(x4) / 小心校服上带着镜渊神的标记 / 米米有学不上，米米学校名字带镜，米米你…… / 我都以为你能造机器了 / 本位面的米米只是被那边寄来了校服)
+[20m] 🔥 [UNKNOWN] 嗯可能不止一度。[UNKNOWN] 我刚刚讲的是什么来着啊。[UNKNOWN] 谢木关城。[UNKNOWN] 怎么末关城都没有显示在这边哦。[UNKNOWN] 显示了。[UNKNOWN] 谢谢里菲斯回归的粉色灯牌谢谢。[UNKNOWN] 呃末关城的五十。[UNKNOWN] 到二点五好运应验。[UNKNOWN] 谢谢你的好运应验  (💬 喜欢(x4) / 小心校服上带着镜渊神的标记 / 本位面的米米只是被那边寄来了校服 / 米米只有神学院寄的校服 / 镜渊神是镜像的米米的上的学校)
+[20m] 🔥 [UNKNOWN] 谢你的幸运魔盒谢谢。[UNKNOWN] 然后谢谢虎拳幺二的粉色灯牌是。[UNKNOWN] 是的我每天只是有他们的校服。[UNKNOWN] 原来夜境就是禁言蛇。[UNKNOWN] 谁跟你说夜境就是禁来的蛇呢。[UNKNOWN] 你听珊深说了。[UNKNOWN] 他的名字有相似之处。[UNKNOWN] 你不要直接挂钩好吗  (💬 喜欢(x9) / 镜渊神是镜像的米米的上的学校 / 小心校服上带着镜渊神的标记 / 怪不得米汀不把校服完全展示出来 / Sad)
+[20m] 🔥 [UNKNOWN] 把校服完全展完整展示出来。[UNKNOWN] 展示过。[UNKNOWN] 怎么会有说不完全展示的说法呀。[UNKNOWN] 那当然是展示过了。[UNKNOWN] 喝准备开始游戏了。[UNKNOWN] 时间够是吧。[UNKNOWN] 说不今天要尽任我给他完结了。[UNKNOWN] 吐出去。[UNKNOWN] 应该能完结吧  (💬 喜欢(x10) / mirror deep / 今天要完结了 / 平常不怎么展示而已 / 今天能完结吗)
+[22m] 🔥 [UNKNOWN] 但是我们已经在到场了。[UNKNOWN] 从当场开始吗。[UNKNOWN] 只能从闹场开始了来吧嗯。[UNKNOWN] 看来这边他没有。[UNKNOWN] 继承。[UNKNOWN] 每天之前上一次。[UNKNOWN] 直播来看了一眼的记忆。[UNKNOWN] 是从进这个房间开始存的档啊。[UNKNOWN] 你呀最终回了  (💬 先训练场吧，训练场有好多奖励 / 喝茶 / 喜欢 / 最终回咯 / 道场无穷无尽啊)
+[23m] 🔥 [UNKNOWN] 哎你走了。[UNKNOWN] 哎呀喂快会。[UNKNOWN] 还有吗。[UNKNOWN] 谢。[UNKNOWN] 等一下还有哪儿啊谢谢。[UNKNOWN] 就这怎么读的。[UNKNOWN] 先哎我没有干嘛呀。[UNKNOWN] 啊。[UNKNOWN] 唉还有人吗。[UNKNOWN] 看到了仙女全甲舰长  (💬 谢谢 / 哈哈哈 / 烤鳄鱼了 / 笑死 / 绕一圈找找)
+[24m] 🔥 [UNKNOWN] 欢迎新舰长。[UNKNOWN] 哎不是死完了吗。[UNKNOWN] 哦。[UNKNOWN] 等一下。[UNKNOWN] 等了好久。[UNKNOWN] 哟谢谢明天康康啊。[UNKNOWN] 谢谢虎泉u二的粉丝灯牌谢谢。[UNKNOWN] 阿拉普音。[UNKNOWN] 谢谢KYEREMALPRIME的舰长  (💬 谢谢(x12) / 欢迎新舰长！ / 喜欢 / 还有吗 / 现在要欢迎新舰长)
+[24m] 🔥 [UNKNOWN] 谢你的全家舰长。[UNKNOWN] 谢谢你的前舰长。[UNKNOWN] 阿里阿斗thank you。[UNKNOWN] 欢迎新舰长谢谢你的舰长。[UNKNOWN] 谢感谢。[UNKNOWN] 谢谢夏夜冰可乐的粉丝灯牌。[UNKNOWN] 谢谢修兵呃。[UNKNOWN] 修并飞狼心三的。[UNKNOWN] 粉丝灯牌  (💬 谢谢(x8) / 喜欢 / 欢迎新舰长！ / 没有找怪的时间估计一分钟出头就能过了 / 一个个英文字蹦好可爱hh)
+[25m] 🔥 [UNKNOWN] 嗯但是好像没有给我们呢。[UNKNOWN] 来我们再来再来试试看。[UNKNOWN] 我们刚才那个浪费了好多时间。[UNKNOWN] 我。[UNKNOWN] 这个打不到怎么办呢。[UNKNOWN] 他管打不到的。[UNKNOWN] 嗯。[UNKNOWN] 好看跑。[UNKNOWN] 欢迎。[UNKNOWN] 自己打看看  (💬 喜欢(x4) / 谢谢 / 纯粹是小蝙蝠太会躲了，我们30多秒就打完别的了 / 有什么？ / 先把蝙蝠都杀了！)
+[27m] 🔥 [UNKNOWN] 嗯呦很放炸弹吗  (💬 被恐龙一屁墩干火里了，难绷 / 蜥蜴在这里感觉没有很好用 / 随便拿下 / 喜欢 / 飞行怪和岩浆里的都不是很好打)
+[29m] 🔥 [UNKNOWN] 欢迎我在哪儿啊。[UNKNOWN] 谢谢林一的。[UNKNOWN] 夏林营的盛典门票圣路。[UNKNOWN] 那个蜥蜴有点太不吃人了。[UNKNOWN] 是的搞半天还得自己来全丢炸弹。[UNKNOWN] 瞄不准。[UNKNOWN] 哎呀你也职场。[UNKNOWN] 我。[UNKNOWN] 你别跑。[UNKNOWN] 停 你能不能行啊  (💬 蜥蜴老是喜欢秀走位 / 搞半天还得自己来 / 智仗在你手上呢 / 不知道奖励要多久 / 智杖hhh)
+[31m] 🔥 [UNKNOWN] 瞄准瞄准一字。[UNKNOWN] 冲。[UNKNOWN] 快走。[UNKNOWN] 听到了听到了。[UNKNOWN] 服了。[UNKNOWN] 还是直接用弓箭吧。[UNKNOWN] 拜。[UNKNOWN] 嗯累死了。[UNKNOWN] 哇我们是我们其实这算是。[UNKNOWN] 现在已经竖直碾压了过来  (💬 哈哈哈 / 什么操作啊 / 可爱~~~ / 还是弓箭好用 / 寄了寄了)
+[32m] 🔥 [UNKNOWN] 是的比西聪明妥了。[UNKNOWN] 嗯你呀对于指哪打哪的。[UNKNOWN] 需求饮料和回复新的道具了。[UNKNOWN] 喵喵这是要干嘛呀  (💬 喜欢(x4) / 弓箭好多了 / 毕竟只是怪物，哪有塞尔达厉害 / 这边修行好多啊 / 喝茶)
+[33m] ▫️ [UNKNOWN] 谢谢了。[UNKNOWN] 哎呀。[UNKNOWN] 理解用途也理解了好久。[UNKNOWN] 诶。[UNKNOWN] 对还有原来还要打怪。[UNKNOWN] 那岂不是。[UNKNOWN] 那岂不是往。[UNKNOWN] 征服街上。[UNKNOWN] 这个好像比我们现在的要更好  (💬 喜欢 / 最下面应该还有一块空间 / 要进门吗 / 就是杀怪 / 原来还是要打怪)
+[35m] ▫️ [UNKNOWN] 光训练场基础的不能带出来吗。[UNKNOWN] 小矿子进我们的粉色灯牌。[UNKNOWN] 哥哥。[UNKNOWN] 怎么办啊。[UNKNOWN] 来拜。[UNKNOWN] hello有要变冰块才行。[UNKNOWN] 可能。[UNKNOWN] 都可以。[UNKNOWN] 嗯怎么知道你。[UNKNOWN] 小宝贝  (💬 喜欢(x3) / 这次过得很顺利 / 那点球只能在里面用？ / 训练场之前也是要重新拿的吧 / 这次是智慧大考验了)
+[37m] 🔥 [UNKNOWN] 口吼啊。[UNKNOWN] 救命啊救命啊。[UNKNOWN] 这要怎么挡他呢。[UNKNOWN] 哟。[UNKNOWN] 这要怎么挡他呢。[UNKNOWN] 嗯呀。[UNKNOWN] 功夫能烤吗吗。[UNKNOWN] 你能你怎么把它举起来呢。[UNKNOWN] 问题是。[UNKNOWN] 有。[UNKNOWN] 就是  (💬 喜欢 / 哈哈哈 / 好长的米鸣 / 可爱捏 / 啊~！@~@~@！@~@)
+[38m] ▫️ [UNKNOWN] 你把他封住了你也没途径。[UNKNOWN] 像这个。[UNKNOWN] 呀。[UNKNOWN] 哎呦。[UNKNOWN] 啊。[UNKNOWN] 怎么办。[UNKNOWN] 哎呀。[UNKNOWN] 直接走。[UNKNOWN] 不是我们走干嘛呀。[UNKNOWN] 我们要杀他呀。[UNKNOWN] 你在说什么  (💬 喜欢(x5) / 或者找办法背身偷袭 / 厉害厉害 / 掉下去了 / 你招惹他干嘛 直接走呀！)
+[39m] 🔥 [UNKNOWN] 开心。[UNKNOWN] 我们所有任务都是要杀掉所有怪啊。[UNKNOWN] 嗯嗯哇。[UNKNOWN] 什么时候谁跟你赛跑啊。[UNKNOWN] 这也没有什么起点终点的。[UNKNOWN] 怎么会一屋子回去要赛跑呢。[UNKNOWN] 有。[UNKNOWN] 别。[UNKNOWN] 有。[UNKNOWN] 好看  (💬 喝茶 / 什么 我还以为是赛跑到终点的模式 / 没血了 / 这是目标啊 / 被守尸了)
+[41m] 🔥 [UNKNOWN] 啊。[UNKNOWN] 不是。[UNKNOWN] 那边弄个开心啥。[UNKNOWN] 好烦。[UNKNOWN] 不是但是你要等他那个啊。[UNKNOWN] 哇这里还有好好多地方要去。[UNKNOWN] 时间有点太难了。[UNKNOWN] 难把握了。[UNKNOWN] 快点。[UNKNOWN] 这有点冷  (💬 喜欢 / 他牙齿卡住地板了 / 还能这样 / 卡住了（ / 看起来不是临近一格他就不会转身)
+[42m] 🔥 [UNKNOWN] 有天主要是这个冰面。[UNKNOWN] 上面还很滑好恶心啊。[UNKNOWN] 你还找着你还你要瞄准它还很难瞄  (💬 喜欢 / 确实 滑冰太难走路了 / 不好控制啊 / 是啊，好滑啊 / 感觉需要背板慢慢推进)
+[44m] ▫️ [UNKNOWN] 小宝贝。[UNKNOWN] 滚 一  (💬 某种潜行 / 喜欢 / 嗯~感觉哪里不对劲！ / 感觉用冰块隔一下就能背身偷袭了)
+[46m] ▫️ [UNKNOWN] 滚。[UNKNOWN] 的一个一个花放下去了。[UNKNOWN] 嗯。[UNKNOWN] 呀什么。[UNKNOWN] 可以穿透。[UNKNOWN] 你不早说。[UNKNOWN] 呀。[UNKNOWN] 有点。[UNKNOWN] 你干嘛。[UNKNOWN] Hello等一下。[UNKNOWN] 这个应该往右边走  (💬 这火出来被吹灭了 / 灭了好家伙 / 那这个时间确实挺紧的了 / 要不要试试推冰块能不能对这个怪造成伤害 / 移动的时候按锁定会优先锁定怪物)
+[48m] 🔥 [UNKNOWN] 哥哥。[UNKNOWN] 有点麻烦了。[UNKNOWN] 你。[UNKNOWN] 有点麻烦了。[UNKNOWN] 有点麻烦了。[UNKNOWN] 有添麻烦了哟。[UNKNOWN] 但是这样的话。[UNKNOWN] 嗯哇。[UNKNOWN] 不过仔细想一想。[UNKNOWN] 但是那些都是我们。[UNKNOWN] 已经从不完成这故事的嗯  (💬 喝茶 / 喜欢 / 可以用篝火烧他 / 得把右边的冰块拖出来 / 下饭)
+[50m] ▫️ [UNKNOWN] 可能是障碍物。[UNKNOWN] 真伟大。[UNKNOWN] 等着。[UNKNOWN] 没关系。[UNKNOWN] 还真的是一个一个的来的时间。[UNKNOWN] 一定够。[UNKNOWN] 诶。[UNKNOWN] 谢伊丽丝的鼓鼓掌。[UNKNOWN] 但是这个要到多少呢。[UNKNOWN] 哦神速了  (💬 喜欢 / 好像隔着一定距离就没事 / 那只需要规划一下移动路径就好了 简单好多 / 下饭 / 1哎哎)
+[51m] 🔥 [UNKNOWN] 已经谢谢蓝猫雪的鼓鼓掌。[UNKNOWN] 谢林英的圣典灯票。[UNKNOWN] 谢谢爱死鼓鼓掌。[UNKNOWN] 是的知道能穿透就好了。[UNKNOWN] 谢莫奈斯的六。[UNKNOWN] 这算算一种知识所。[UNKNOWN] 你呦嗯你呀  (💬 知道能穿透就简单多了 / 研究出路线晚了点 / 已经是神速米了 / 黄油也是做冰沙的吗 / 肯定算吧！)
+[52m] ▫️ [UNKNOWN] 我们的弓箭是强化。[UNKNOWN] 过的这一次过。[UNKNOWN] 我们圣剑能够准确瞄准。[UNKNOWN] 走。[UNKNOWN] 但是真的感觉没有什么  (💬 [米汀收藏集表情包_看看] / u jump I jump / 飞天的感觉还是射箭是最容易的 / 这个仙人掌好扎人感觉 / 束缚之战 极)
+[55m] ▫️ [UNKNOWN] 击杀顺序拿了蝙蝠。[UNKNOWN] 我们都可以先不管了  (💬 喜欢 / 咿呀哈)
+[57m] ▫️ [UNKNOWN] 完全不行。[UNKNOWN] 不知道。[UNKNOWN] 先先研究一下。[UNKNOWN] 哦这里还有一车。[UNKNOWN] 这下面那个他没杀杀完。[UNKNOWN] 快消化。[UNKNOWN] 是啊。[UNKNOWN] 消化完了哟。[UNKNOWN] 谢谢。[UNKNOWN] 是拍特开拓的回三灯牌  (💬 喜欢(x6) / 感觉喷不到 / 喷太慢了 / 食人花能吃它吗 / 还是能吃掉的)
+[60m] ▫️ [UNKNOWN] 知道。[UNKNOWN] 哦啊  (💬 喜欢 / 大王花他好像吃不了 / 相生相克，火克植物 / 大王花反把食人花给吃了 / 烫嘴了)
+[62m] ▫️ [UNKNOWN] 嗯嗯。[UNKNOWN] 这边电都可以拿石头吗  (💬 这下电系克火系了 / 你也可以直接石头砸 / 食人花吃蜘蛛 蜘蛛打放电 电打蜗牛，环环相扣 / 喝茶 / 石头感觉有点慢了)
+[65m] 🔥 [UNKNOWN] 还是好慢呢。[UNKNOWN] 这火章鱼打的太慢死了。[UNKNOWN] 嘿。[UNKNOWN] 哦。[UNKNOWN] 嗯。[UNKNOWN] 说要。[UNKNOWN] 还是感觉先拿那个我比较好  (💬 喜欢 / 不同的怪适合不同的打法感觉 / 还需要优化一下路径 / 前面扔石头有点费劲 / 下饭)
+[66m] ▫️ [UNKNOWN] 是啊蝙蝠是刚好在这个位置的。[UNKNOWN] 啊还是巴掌鱼厉害。[UNKNOWN] 就不该指望那个花要慢慢消化的花。[UNKNOWN] 谢谢夜凉梦雪的鼓鼓掌。[UNKNOWN] 这一切值得吗。[UNKNOWN] 谢谢过我的鼓鼓掌。[UNKNOWN] 谢谢yes的鼓掌。[UNKNOWN] 谢。[UNKNOWN] 嗯  (💬 这个章鱼要打好久啊 / 花让他慢慢烧 / 八爪鱼厉害 / 喝茶 / 这次快好多)
+[67m] 🔥 [UNKNOWN] 谢梦亮送的鼓掌  (💬 那个花给她留一个怪也可以 / 无穷无尽的修行 / 就是不回血过关吧 感觉很简单)
+[69m] 🔥 [UNKNOWN] 这个东西好。[UNKNOWN] 这个东西这两个空有点麻烦。[UNKNOWN] 对那个吹风的有点麻烦嗯。[UNKNOWN] 有。[UNKNOWN] 放狼放狼感觉不是很合适。[UNKNOWN] 他们。[UNKNOWN] 终于终于瞄准了。[UNKNOWN] 你别嗷傲了。[UNKNOWN] 你别啊哈。[UNKNOWN] 这狼也不行啊  (💬 喜欢(x4) / 放狼看看 / 能一开始就丢炸弹或者弓箭打掉吧 / 两个吹风的干扰太大了 / 盾兵加控制)
+[71m] 🔥 [UNKNOWN] 是的林克变林克也好好脱了。[UNKNOWN] 服了呜。[UNKNOWN] 啊服了。[UNKNOWN] 牛他中间熬了。[UNKNOWN] 被打断了就没有小弟了。[UNKNOWN] 可要靠他们还是有点太不稚嫩了。[UNKNOWN] 三三。[UNKNOWN] 哟不用吸引火力吸引火力。[UNKNOWN] 他们全部都全部都醒了  (💬 喜欢(x3) / 最终还得是自己 / 心虚 / 感觉可以让狼开嘲讽 / 为啥有时候嗷小弟，有时候没有呢)
+[72m] 🔥 [UNKNOWN] 熬了几个狼然后全部都开始打。[UNKNOWN] 我们像刚才那样搭档角落。[UNKNOWN] 一五边的就根本就没动。[UNKNOWN] 谢夜兰梦水的鼓掌。[UNKNOWN] 谢蓝水美送到的粉三灯牌。[UNKNOWN] 哎还得是自己来嗯  (💬 还是自己打的快 / 还得是自己来 / 黄金蛋 / 感觉下次优先考虑自己打好了 / 高维召唤：林克形态)
+[73m] ▫️ [UNKNOWN] 我们还要放水留放水的空间。[UNKNOWN] 跑不过。[UNKNOWN] 哟。[UNKNOWN] 跑不过主要是林克。[UNKNOWN] 他没办法奔跑没办法闪。[UNKNOWN] 你知道吗。[UNKNOWN] 而且打一下他们好像就直接跑了。[UNKNOWN] 牛。[UNKNOWN] 嗯牛  (💬 喜欢 / 放怪嘲讽的话就没多少费用放水了 / 弓箭只能射一下，不太行 / 射到一下他们就传送了 / 不好射)
+[76m] 🔥 [UNKNOWN] 你打不打得到啊。[UNKNOWN] 你打不到就不要出招了。[UNKNOWN] 四如。[UNKNOWN] 我们是本来也会的吗。[UNKNOWN] 打乱了。[UNKNOWN] 嗯那是因为我们之前。[UNKNOWN] 其中一次肯定又对面的那个东西。[UNKNOWN] 他是一直在瞬移的。[UNKNOWN] 他普通瞬移的高度  (💬 他打不到哈哈哈 / 为什么要先沙法爷： / 喜欢 / 好像能戳到啊 / 旋转跳跃[妙])
+[77m] 🔥 [UNKNOWN] 我们是够不着的。[UNKNOWN] 他偶尔往地下。[UNKNOWN] 闪一下的时候就够得着。[UNKNOWN] 你弓箭的话是打到。[UNKNOWN] 一下之后的就都打不到了。[UNKNOWN] 是偶尔他们降低了高度。[UNKNOWN] 你能打得到。[UNKNOWN] 不是说不是说你拿打到了一次。[UNKNOWN] 就觉得啊这个其实是打得到的  (💬 那效率还是有点低了 / 戳死了一个冰的，但是只有一下 / 确实，偶尔才能达到效率太低了 / 蜥蜴和他们不在一个图层 / 命中率有点低)
+[78m] ▫️ [UNKNOWN] 但是我们可能来不及放。[UNKNOWN] 好哟还是用这种出生。[UNKNOWN] 不久就有冲刺的比较好。[UNKNOWN] 谢谢夜来梦雪。[UNKNOWN] 鼓鼓掌。[UNKNOWN] 这还没有神速吗。[UNKNOWN] 拜。[UNKNOWN] 嗯我终于了。[UNKNOWN] 嗯。[UNKNOWN] 冰墙荟萃嗯  (💬 喜欢(x3) / 喝茶 / 3只在打我们，放水太难了 / tql / 这个蝴蝶好厉害 牛牛)
+[79m] 🔥 [UNKNOWN] 有。[UNKNOWN] 这蝴蝶主要是我没有减肥。[UNKNOWN] 可以放三只。[UNKNOWN] 这个看起来就很麻烦。[UNKNOWN] 十分钟别。[UNKNOWN] 哦真是那么浓想起来。[UNKNOWN] 想起来了吗。[UNKNOWN] 想起来了一点不多。[UNKNOWN] 还有。[UNKNOWN] 呀  (💬 喜欢 / 群英荟萃，萝卜开会 / 最后一关了吧 / 10分我去 / 不愧是最后一关)
+[80m] ▫️ [UNKNOWN] 不看。[UNKNOWN] 有点不卡。[UNKNOWN] 想猫小鱼了。[UNKNOWN] 你上灯牌。[UNKNOWN] 那上  (💬 喜欢 / 蜥蜴跳的还挺远的 / 当时打的时候好像还不会用蜥蜴 可以看看一个硬直能打多久 / 蜥蜴舍身跳劈 / 喝茶)
+[83m] 🔥 [UNKNOWN] 这不有点太绕了吧。[UNKNOWN] 有点太久了吧。[UNKNOWN] 虽然我们一开始。[UNKNOWN] 确实浪费了一点时间。[UNKNOWN] 这个是我有点忘记他的打法了。[UNKNOWN] 哦要骗了。[UNKNOWN] 电玩电玩弄好。[UNKNOWN] 对昨天拉的。[UNKNOWN] 你优点太慢了就是说  (💬 喜欢(x3) / 怎么也该最后一轮了吧 / 时间拖太长了，不知道后面还有几只怪 / 这蜥蜴扎他感觉还蛮带劲的 / 逮捕)
+[84m] 🔥 [UNKNOWN] 等一下。[UNKNOWN] 哎蝙蝠呢变蝙蝠。[UNKNOWN] 找半天。[UNKNOWN] 你怎么才最后啊  (💬 喜欢(x3) / 喝茶 / 找蝙蝠找了一万年 / 笑死，在最后 / 因为是最后记住的吧)
+[85m] ▫️ [UNKNOWN] 谢谢灵一的圣诞门票。[UNKNOWN] 这是个嘛。[UNKNOWN] 哦。[UNKNOWN] 嗯这个是要火火蝙蝠吗。[UNKNOWN] 这有点忘了。[UNKNOWN] 走出。[UNKNOWN] 你听一想找。[UNKNOWN] 兵法兵法。[UNKNOWN] 好像没有地方。[UNKNOWN] 打不到。[UNKNOWN] 还得冰蝙蝠  (💬 喝茶 / 下饭 / 这只挺快的，1分半 / 喜欢 / 龙应该也有其它解法)
+[88m] 🔥 [UNKNOWN] 唉冰蝙蝠呢  (💬 喜欢 / 冰法不是刚刚打三法师拿到了吗 / 在道场里面的好像带不出来)
+[90m] ▫️ [UNKNOWN] 他都提在说些什么。[UNKNOWN] 有。[UNKNOWN] 我会好厉害的啊啊。[UNKNOWN] 挺厉害啊。[UNKNOWN] 蜥蜴战蛇。[UNKNOWN] 拜。[UNKNOWN] 享受周末玩弄开心。[UNKNOWN] 是的这个调调皮。[UNKNOWN] 太顺畅了。[UNKNOWN] 哦这是水里的  (💬 第二个一分半差不多 / 全是被打龙拖的时间 / 不到7分钟 / 龙那个飞行没什么办法吧 / 终极)
+[92m] 🔥 [UNKNOWN] 你猜怎么着。[UNKNOWN] 我们我们蜥蜴水里也能打。[UNKNOWN] 他两千啊。[UNKNOWN] 请下班吧。[UNKNOWN] 喂刚刚说面冠军和周末。[UNKNOWN] 周末娱乐呢。[UNKNOWN] 对不起。[UNKNOWN] 欢迎欢迎。[UNKNOWN] 让他们我知嗯在干嘛。[UNKNOWN] 能不能行啊  (💬 并非享受，紧急加班… / 又是这个 / 蜥蜴破甲好快啊 / 这次可以戳爆了 / 这鱼背上什么东西啊)
+[93m] 🔥 [UNKNOWN] 不行的话你听完。[UNKNOWN] 嗯好好  (💬 蜥蜴好像不能潜水啊 / 水里它不行啊 / 现在的能量条感觉可以完全自己打 / 诶，他到底能不能潜水 / 恐龙弹刀太严重了)
+[95m] ▫️ [UNKNOWN] 相信你  (💬 喜欢(x3) / 连环戳屁屁太难绷了 / 可以 / 蜥蜴还是可以的 / 能够着只是需要跳一下)
+[96m] 🔥 [UNKNOWN] hello。[UNKNOWN] 稍微多花了一丢丢时间。[UNKNOWN] 还好吧。[UNKNOWN] 这恐龙吹起来盖。[UNKNOWN] 自己帽盖自己梦天是。[UNKNOWN] 哦就是他谢我破的粉丝灯牌。[UNKNOWN] 摩尔丹香。[UNKNOWN] 这是最爽赖人全是无敌时间。[UNKNOWN] 小狐狸  (💬 跳高冠军 / 坠机了 / 猛的 / 撞的有点结实 / 脑壳挺硬)
+[97m] 🔥 [UNKNOWN] 看了他。[UNKNOWN] 看看他会往哪儿走。[UNKNOWN] 嘿真着啦。[UNKNOWN] 戳来一下真的吗。[UNKNOWN] 是的应该是可以戳的。[UNKNOWN] 唉输出时间更少呢。[UNKNOWN] 中文首席。[UNKNOWN] 哎呀。[UNKNOWN] 就说你在地上站着干嘛。[UNKNOWN] 结果你不是蝙蝠啊  (💬 喜欢 / 继续打这个龙 / hhh / 龙龙有点肉 / 拽球还不如戳两下来的快)
+[100m] 🔥 [UNKNOWN] 这是什么吗。[UNKNOWN] 快上去了快上去。[UNKNOWN] 快会不会飞呀。[UNKNOWN] 血压高的钱。[UNKNOWN] 天涯高和酒。[UNKNOWN] 受不了我。[UNKNOWN] 我。[UNKNOWN] 你故意的吗。[UNKNOWN] 你故意的吗。[UNKNOWN] 自己找角度对。[UNKNOWN] 哼  (💬 喜欢(x5) / 找错人了 / 我看你放的不是蝙蝠以为你有新打法 / 不是很智能 / 飞不上去hhh)
+[102m] 🔥 [UNKNOWN] 你呀。[UNKNOWN] 感觉他们半斤八两。[UNKNOWN] 母亲受不了了。[UNKNOWN] 丝袜哟。[UNKNOWN] 嗯。[UNKNOWN] 哦。[UNKNOWN] 呃。[UNKNOWN] 受不到。[UNKNOWN] 嗯嗯我们要是自己射箭。[UNKNOWN] 等待天就好了  (💬 喜欢 / 感觉不如电蝙蝠啊 / 还不如电蝙蝠 / 要不还是蝙蝠吧 / 可爱捏)
+[104m] ▫️ [UNKNOWN] 感觉就像地上的  (💬 蜘蛛要等它转起来放陷阱的时候电？ / 喜欢 / 米米花生林克速通了 / 后面也没什么太用能量的地方)
+[106m] ▫️ [UNKNOWN] 好谢谢你打呀。[UNKNOWN] 你不打我我。[UNKNOWN] 开车开开嗯。[UNKNOWN] 裁判超死了啊。[UNKNOWN] 没事两分钟也已经很快了。[UNKNOWN] 是的。[UNKNOWN] 哈哈。[UNKNOWN] 见识的时间。[UNKNOWN] 但这次我们试试看啊。[UNKNOWN] 试试看不赚那个纯输出能不能行  (💬 喜欢 / 哈哈哈 / 那我晕 / 在摆poss / [米汀收藏集动态表情包_loading])
+[109m] ▫️ [UNKNOWN] 珠子破了之后没锁定那个门。[UNKNOWN] 人生。[UNKNOWN] 谢谢m一n四m零的粉三灯牌。[UNKNOWN] 是固定顺序吗。[UNKNOWN] 他没去过中间啊。[UNKNOWN] 这会出中间吗。[UNKNOWN] 如果去的话那就是。[UNKNOWN] 那接下来好像去这边了吧。[UNKNOWN] 如果固定出去  (💬 喜欢 / 下饭 / 很癞皮 / 这个移动的顺序好像是固定的 / 少搓了一下)
+[111m] ▫️ [UNKNOWN] 那到初学来。[UNKNOWN] 又躺在这个地方。[UNKNOWN] 我。[UNKNOWN] 我在长沙好多了。[UNKNOWN] 经死了。[UNKNOWN] 看看那个小蜘蛛。[UNKNOWN] 刚刚爬起来哦不对。[UNKNOWN] 应该说他妈。[UNKNOWN] 多少写。[UNKNOWN] 对我还有这个问题  (💬 喜欢(x3) / 预言家 / [米汀收藏集表情包_看戏] / 精准语言 / 你说的没错)
+[113m] 🔥 [UNKNOWN] 这个可能还是。[UNKNOWN] 一开始用火。[UNKNOWN] 但是之后那个。[UNKNOWN] 谢谢超强感谢红魔鬼刀。[UNKNOWN] 只能拼蝙蝠。[UNKNOWN] 滚  (💬 喜欢(x5) / 豹豹猫猫 / 这夜啼发型还挺时髦 / 米米米米加油 / 从背后打打不到头盔)
+[117m] 🔥 [UNKNOWN] 我们还有经欢迎强我今年。[UNKNOWN] 怎么低了。[UNKNOWN] 嗯我还有个亲灵。[UNKNOWN] 居然精灵在这里面延生效。[UNKNOWN] 没想到哦对有邀请。[UNKNOWN] 谢林一的十年门票结束了吗。[UNKNOWN] 还有梦。[UNKNOWN] 哎有我不是怎么是你呀。[UNKNOWN] 停  (💬 有机会吗 / 有妖精 / 啊哇哇哇 / 死了死了 / 差点以为要嘎了)
+[117m] 🔥 [UNKNOWN] 好的你们。[UNKNOWN] 好用不打他打他  (💬 🐖来咯 / 一坤♥够用吗 / 罐子里有心吗 / 喜欢)
+[120m] 🔥 [UNKNOWN] 完了这个打球。[UNKNOWN] 有点有点难以安心打呀。[UNKNOWN] 完了难道不不打他那个球不够吗。[UNKNOWN] 但是我们。[UNKNOWN] 不那。[UNKNOWN] 不是我们那个。[UNKNOWN] 嗯。[UNKNOWN] 我们能量不够了呀。[UNKNOWN] 应该不是非要打球的哦  (💬 还好又奶了 / 饿～ / 不过自古对波左边输啊 / 紧张紧张紧张 / 还是别打球了)
+[121m] 🔥 [UNKNOWN] 十二分十三秒有点过于漫长了。[UNKNOWN] 你能不能给我们速速啊。[UNKNOWN] 这个重来一次代价很高的啊。[UNKNOWN] 谢午好下午好。[UNKNOWN] 绿色的衣服啊。[UNKNOWN] 谢姐妹啊。[UNKNOWN] 的粉三灯牌。[UNKNOWN] 向灵异的大哭哦呀。[UNKNOWN] 呃韩云  (💬 这苟赢了 / 米米下午好，刚睡醒 / 过了过了 / 喜欢 / 恐龙神力啊)
+[121m] 🔥 [UNKNOWN] 谢一乐死的鼓鼓掌。[UNKNOWN] 谢莫能死的鼓鼓掌。[UNKNOWN] 谢零一的升点门票。[UNKNOWN] 就不用忘我时间了那太好了。[UNKNOWN] 谢谢尔尔斯三升粉粉灯灯牌死了。[UNKNOWN] 天天那我们明天还缓  (💬 这应该不用在打了吧 / 米米米米可以去推主线咯 / 可以穿林克的衣服了 / 换衣服看看 / 好漫长的修行啊)
+[123m] ▫️ [UNKNOWN] 你听见的时候。[UNKNOWN] 来了没。[UNKNOWN] 在这儿呢。[UNKNOWN] 他会过来吗。[UNKNOWN] 他有在过来吗。[UNKNOWN] 嗯防火很好。[UNKNOWN] 他有先锋来吗。[UNKNOWN] 好像没有往下要打的吗。[UNKNOWN] 哦你来了。[UNKNOWN] 后面还有一个  (💬 喜欢 / 伊波娜之歌还记得是什么调吗 / 543543（ / 只要拿出胡萝卜就能召唤吗 / 没有吧)
+[124m] 🔥 [UNKNOWN] 你要一起吃的吗。[UNKNOWN] 嗯是那个脏的。[UNKNOWN] 你不要吗。[UNKNOWN] 谢蓝莎两耳的小花花。[UNKNOWN] 在这明我不能装。[UNKNOWN] 现在上来玩个小花花。[UNKNOWN] 啦  (💬 喜欢 / 这么挑剔吗 / 萝马 / 应该是要放草坪上面 / 还有讲究卫生的说法)
+[126m] ▫️ [UNKNOWN] 什么。[UNKNOWN] 嗯。[UNKNOWN] 嗯嗯  (💬 喜欢 / 等下过剧情才有用 / 没点着)
+[128m] 🔥 [UNKNOWN] 错过回旋镖大军了。[UNKNOWN] 不是对。[UNKNOWN] 谢谢。[UNKNOWN] 八零幺七百的人香灯牌还有哎。[UNKNOWN] 还以为是没瞄准呢。[UNKNOWN] 回旋镖大学很强的好吧。[UNKNOWN] 哎马路。[UNKNOWN] 嗯我还好吗。[UNKNOWN] 他个吧。[UNKNOWN] 不嘿谢  (💬 那么 / 哈哈哈哈哈 / 正义的群殴 / 太卑鄙了 / 还能这么玩)
+[131m] ▫️ [UNKNOWN] 中间那两个应该在差不多的位置。[UNKNOWN] 哦我们只有两格了。[UNKNOWN] 什么停。[UNKNOWN] 出发了出发了。[UNKNOWN] 穿了克的的衣服。[UNKNOWN] 我们从道场转了。[UNKNOWN] 经过了严苛的试炼。[UNKNOWN] 哎弄个什么严苛的训练。[UNKNOWN] 差点要了我的命  (💬 喜欢 / 好久不见的穿山甲)
+[133m] 🔥 [UNKNOWN] 哎怎么说来着那个延吉了。[UNKNOWN] 啊德酷树长老吗。[UNKNOWN] 这是。[UNKNOWN] 五。[UNKNOWN] 哎起床咦。[UNKNOWN] 好了小公主。[UNKNOWN] 仰卧起坐回复的更快。[UNKNOWN] 三个智障  (💬 喜欢 / 该摆床昏睡一下了 / 就是这句吧 / 严苛的训练几乎要了我的命 / 就是这样)
+[137m] 🔥 [UNKNOWN] 但我已经得到了力量的一部分。[UNKNOWN] 会拿到其余的部分。[UNKNOWN] 让这个力量为我所有。[UNKNOWN] 所以说我们刚刚好到这然后。[UNKNOWN] 见证有份也给我们发了一份是吧。[UNKNOWN] 那复制品本来本来没发现。[UNKNOWN] 我们等到分糖的时候。[UNKNOWN] 才发现分了一个到我们手上  (💬 当然是去那个人那里 / 塞尔达：我才是真正的被选中者 / 那肯定没资格啊 / 中间是个空的 / 还有这种好事)
+[137m] 🔥 [UNKNOWN] 另一部分在你手上。[UNKNOWN] 还有最后一部分。[UNKNOWN] 莫非在那家会受伤。[UNKNOWN] 哪家伙哦名鹤吧真可惜。[UNKNOWN] 我没空在你身上浪费时间了。[UNKNOWN] 嘿嘿你那一部分我最后来了啊。[UNKNOWN] 不是在你面前吗。[UNKNOWN] 你怕。[UNKNOWN] 是的就是  (💬 女神:都不白来 / 是的 / 来了就散一片 / 林克啦，这一部没有加农吗 / 她怕了)
+[138m] 🔥 [UNKNOWN] 哼你别怕。[UNKNOWN] 你别怕呀你别怕嗯。[UNKNOWN] 伟大的实领一定就在前面  (💬 喜欢 / 打不过跑了 / 她使用了抛下狠话 / 真假塞尔达演完了还有场真假林克能演（指衣服 / 这里直奔中心就行了)
+[141m] ▫️ [UNKNOWN] 能站得稳吗  (💬 也是成冻米了 / 这样下水了得绕好远了 / 何操作 / 不愧是塞尔达，在什么地方都能睡觉 / 真是随时随地入睡啊)
+[143m] ▫️ [UNKNOWN] 嗯。[UNKNOWN] 你是。[UNKNOWN] 我们这个都没有。[UNKNOWN] 我们这么都没有。[UNKNOWN] 怎么消耗。[UNKNOWN] 滚。[UNKNOWN] 嗯亏我特意把你留到最后解决了。[UNKNOWN] 要打便打。[UNKNOWN] 你要偏合你的原型吗。[UNKNOWN] 他不会会是要学我们的这么高了  (💬 零成本 / 感觉变林克的攻速应该是要大于一直召唤的)
+[145m] 🔥 [UNKNOWN] 走到了走到。[UNKNOWN] 不许。[UNKNOWN] 我不么。[UNKNOWN] 我这里。[UNKNOWN] 你怎么出来  (💬 开战 / 要战便战 / 她也是召唤流 / 他也是召唤师？ / 他也会用电)
+[148m] 🔥 [UNKNOWN] 嗯啊。[UNKNOWN] 他召唤我是个我们家能源的。[UNKNOWN] 倒是也没关系。[UNKNOWN] 林克一直在关注呢。[UNKNOWN] 啊我一到树里他跑了。[UNKNOWN] 这夜幕有点小我鼓不着。[UNKNOWN] 怎么救他呢。[UNKNOWN] 啊。[UNKNOWN] 他是不是看到我们  (💬 喜欢 / 不行！最终boss不能让椅子老师过 / 这就是我们的组合技口牙 / 没有三阶段还好 / 林克负责OMO)
+[149m] 🔥 [UNKNOWN] 刚刚变成他的样子了。[UNKNOWN] 会不会对我们有成见啊。[UNKNOWN] 应该不会吧。[UNKNOWN] 在一号非常的鼓鼓掌。[UNKNOWN] 奇奇妙妙的人气票节目。[UNKNOWN] nice的牛啊牛啊。[UNKNOWN] 他看到我们穿他衣服了吧。[UNKNOWN] 谢谢林音的打call哦  (💬 XS / 他生气了吗 / 你是不是复制我了！ / 你是？我是？ / 大爹来了，一会你就看他杀就行了)
+[149m] 🔥 [UNKNOWN] 我们现在也穿着都是小卡塔。[UNKNOWN] 闹的是三灯牌。[UNKNOWN] 林肯你没事吧。[UNKNOWN] 有没有哪里受伤不好换个视角。[UNKNOWN] 换个视角来看。[UNKNOWN] 感觉好微妙哦。[UNKNOWN] 你看他被关着了。[UNKNOWN] 然后他看到一个。[UNKNOWN] 穿着绿衣服的小公主  (💬 你是？我是？ / 大爹来了，一会你就看他杀就行了 / xs / 还真是哈哈哈 / 米米你们是不是镜那个了)
+[149m] 🔥 [UNKNOWN] 现在还闹。[UNKNOWN] 然后打着打着变成了一个。[UNKNOWN] 空无状态的他又继续打。[UNKNOWN] 然后一会儿又换回这个绿衣服。[UNKNOWN] 这个被关着关着。[UNKNOWN] 看到有一个自己的。[UNKNOWN] coser来救自己了。[UNKNOWN] 林空你没事吧。[UNKNOWN] 有没有哪里受伤  (💬 xs / 还真是哈哈哈 / 米米你们是不是镜那个了 / 笑死 / 你是绿帽剑士，那我是谁)
+[150m] 🔥 [UNKNOWN] 我明白了。[UNKNOWN] 传说中的永主和智慧之公主。[UNKNOWN] 你指的就是你们两个。[UNKNOWN] 萨达林肯你们体内都有伟大神力。[UNKNOWN] 哦还有扣拜是吧。[UNKNOWN] 但最后一部分人旧。[UNKNOWN] 呃依旧在空无手上。[UNKNOWN] 哪怕只是我伟大神殿的一部分  (💬 你是林克那我是谁 / 这coser还会用自己的技能 / 异镜，我使用了异镜 / 我们一开始看到那个镜什么视频来着，对上了 / coser笑死)
+[150m] 🔥 [UNKNOWN] 也十分强大。[UNKNOWN] 所以不能放任哭无不管。[UNKNOWN] 校导我们把我们从林克复制品。[UNKNOWN] 我没有吗。[UNKNOWN] 你听不太记得哦。[UNKNOWN] 哦焦糖ok。[UNKNOWN] 你是。[UNKNOWN] 那说啊。[UNKNOWN] 哦我们死不了。[UNKNOWN] cocos到军没了  (💬 托力是怎么和哑巴讲话的 / 怎么还是哑巴 / 交谈就行了 / 林克能成为召唤物吗 / 我怕有武器吗)
+[151m] 🔥 [UNKNOWN] 一旦进入那里面很难再出来了。[UNKNOWN] 这的准备好了吗。[UNKNOWN] 好啊。[UNKNOWN] 给你哦吼。[UNKNOWN] 哈哈啊 我们强化过的那个。[UNKNOWN] 出发吧嗯按错了。[UNKNOWN] 哇空炸日空无写缘起的粉才能排。[UNKNOWN] 他有空间展示的。[UNKNOWN] 没有这个有点像  (💬 喜欢 / 林克能变成召唤物吗 / 不能变身了 / 不能变身啦 / 是不是到最终了)
+[152m] 🔥 [UNKNOWN] 我们是真迪救公主的那个地方。[UNKNOWN] 我怎么挺嘞。[UNKNOWN] 对什么什么不什么加。[UNKNOWN] 不加不充下电再再打。[UNKNOWN] 你听正在充电中。[UNKNOWN] 就是我们走一段段眼神交流一下吗。[UNKNOWN] 怎么追我们呢。[UNKNOWN] 我痛苦痛。[UNKNOWN] 啊司仪大人你要也不错  (💬 喜欢 / 那个什么什么大人内部 / 甲卟甲卟大人 / 加卜加卜大人体内（雾 / 要不冲下电再打)
+[153m] 🔥 [UNKNOWN] 哦这人马。[UNKNOWN] 怎么我们都要结束。[UNKNOWN] 都还没有叫人马呀。[UNKNOWN] 今天。[UNKNOWN] 领扣你稍等。[UNKNOWN] 我们睡一觉就来谢西之的比心。[UNKNOWN] 先先知道明星。[UNKNOWN] 在迷途森林吗。[UNKNOWN] 但是我们刚刚迷途。[UNKNOWN] 森林没有遇到他呀  (💬 先沙召唤师再打前排不是常识吗（ / 先睡觉 / 这才看见人马 / 还真是 / 没见到过吗)
+[154m] 🔥 [UNKNOWN] 我没有松开了。[UNKNOWN] 没有新好用。[UNKNOWN] 嗯白用不见了干嘛。[UNKNOWN] 哦知道了。[UNKNOWN] 嗯周末应该  (💬 喝茶 / 只能打完出去看看了 / 兵分两路 / 喜欢 / 岂敢)
+[156m] 🔥 [UNKNOWN] 倒没啦。[UNKNOWN] 帮帮你。[UNKNOWN] 还是我们蜥蜴比较厉害。[UNKNOWN] 一直的下去就行了啊。[UNKNOWN] 不过他那边。[UNKNOWN] 确实要太麻烦了。[UNKNOWN] 雕像还是。[UNKNOWN] 你。[UNKNOWN] 嗯只有执着。[UNKNOWN] 我有。[UNKNOWN] 哈哈  (💬 喜欢 / 还是恐龙比较厉害 / 太好了，冰魔像在隔壁 / 蜥蜴大人完胜林克啊 / 林克被雕像疯狂折磨)
+[157m] 🔥 [UNKNOWN] 快点发车。[UNKNOWN] 不会斩断了吧给我们吧。[UNKNOWN] 不会啊。[UNKNOWN] 为什么过去啊。[UNKNOWN] 为什么过去了。[UNKNOWN] 怎么会这样呢。[UNKNOWN] 他在玩什么啊啊。[UNKNOWN] 别回来。[UNKNOWN] 刚打叠色。[UNKNOWN] 哇哦嗯你好  (💬 可爱滴捏 / 难绷 / 听到了溺水的声音（ / 喜欢 / 这又是啥)
+[158m] 🔥 [UNKNOWN] 我以为是不爱呢。[UNKNOWN] 嗯。[UNKNOWN] 我们多体验几层  (💬 给林克搭路 / 喜欢 / 要帮林克上去吧 / 送个电梯过去看看 / 给他电梯？)
+[161m] 🔥 [UNKNOWN] 真不容易呀。[UNKNOWN] 疼。[UNKNOWN] 一把八给我。[UNKNOWN] 嗯汇合了还挺快的。[UNKNOWN] 没电了。[UNKNOWN] 手机没电了。[UNKNOWN] 明天溜了拜拜。[UNKNOWN] 一会儿见。[UNKNOWN] 等一下是不是完全没充上电呢。[UNKNOWN] 这里  (💬 米米不动了 / 上去了 / 单人版双人成行啊 / 原来如此 / 感觉还有第二关)
+[161m] 🔥 [UNKNOWN] 感觉估计这条线不太行了。[UNKNOWN] 是吗。[UNKNOWN] 是在充电。[UNKNOWN] 啥又让他来代步了。[UNKNOWN] 不知道对椅子是多大的损耗。[UNKNOWN] 一会儿不会给米汀弹个消息。[UNKNOWN] 直播吧。[UNKNOWN] 走嗯。[UNKNOWN] 想去打他肚子。[UNKNOWN] 让这个世界归吾  (💬 只能让椅子玩了 / 好奇怪 / 消失了，让椅子代播一会 / 喝茶 / [米汀收藏集动态表情包_吓唬])
+[163m] 🔥 [UNKNOWN] 归零。[UNKNOWN] 车啊欢迎您欢迎您。[UNKNOWN] 然后然后。[UNKNOWN] 哇所以那个复制品名塞尔达。[UNKNOWN] 他到底有没有他自己的人格啊。[UNKNOWN] 没听之前还以为他是拜农。[UNKNOWN] 的哪个人格呢。[UNKNOWN] 哎呀得酷树长老吓死了。[UNKNOWN] 哦他们那个  (💬 喜欢(x3) / 也不是没有人打游戏不放立绘的，应该没什么问题 / 大补 / 归零归零归零归归归零 / 他也要染红吗)
+[163m] 🔥 [UNKNOWN] 空舞正在创造一处。[UNKNOWN] 非一处非常大的裂风。[UNKNOWN] 沉重和人们正在被不断吞噬。[UNKNOWN] 在林荫的打候  (💬 感觉加农也只是空无的小弟一样 / 好大的裂隙 / 哇，好多裂缝 / 归零了 / 加农在空无面前排不上号)
+[165m] ▫️ [UNKNOWN] 喜欢哥爱我欢喜  (💬 喜欢 / 鬼速通 / 你是可以拽住手拉出来弱点的 / 空无看来是下定决心露两手啊)
+[166m] ▫️ [UNKNOWN] 来刷刷手机哦厉害。[UNKNOWN] 来我们合作五千成为了。[UNKNOWN] 对哎呀。[UNKNOWN] 答错了。[UNKNOWN] 嗯对。[UNKNOWN] 身会成型。[UNKNOWN] 手拉出来他就过去可以旋转了。[UNKNOWN] 全复游戏。[UNKNOWN] 他是拖拖地的伙伴们。[UNKNOWN] 统领你不会是孙小婉了吧  (💬 留一手 / 现在它没有对手了 / 深藏不露了现在 / 喜欢 / 林克配合的不错)
+[168m] 🔥 [UNKNOWN] 啊。[UNKNOWN] 有什么用。[UNKNOWN] 掉下去之前能戳到一下就好了。[UNKNOWN] 不错不错。[UNKNOWN] 啊看来你也解决完这边了。[UNKNOWN] 那么好像洋哈哈的面具哦  (💬 是托力的族人吧 / 吃吃吃 / 是的 / 原来米汀背后是有椅子的 / 会不会是)
+[172m] ▫️ [UNKNOWN] 荧光教堂的佛像灯塔。[UNKNOWN] 哇太浓啊。[UNKNOWN] 坏的刘龙游戏戏。[UNKNOWN] 勇气对一次两手。[UNKNOWN] 没空还是。[UNKNOWN] 不是。[UNKNOWN] 勇气。[UNKNOWN] 聪明。[UNKNOWN] 被带走了  (💬 喜欢(x4) / 这里也有塞尔达摇篮曲的变调 / boss刚养好的胳膊)
+[176m] ▫️ [UNKNOWN] 我  (💬 囤了这么多冰沙不就是boss战用的 / 冰沙赶紧都吃了吧，没机会吃了 / 差点搓到了 / 没完全拉出来 / 这是最终boss了啊)
+[178m] 🔥 [UNKNOWN] 哦。[UNKNOWN] 这个。[UNKNOWN] 发出来。[UNKNOWN] 嗯。[UNKNOWN] 林可盼公主。[UNKNOWN] 那我们怎么分。[UNKNOWN] 哦我们不分了。[UNKNOWN] 谢谢林哥的打call。[UNKNOWN] 谢一龙。[UNKNOWN] 你面前的鼓掌谜题能出来了吗。[UNKNOWN] 等一下还没有冲到百分之二十  (💬 喜欢 / 还好林克无限血，被火烧薯就有的笑了（ / 拔萝卜 / 拔出来了 / 紧张刺激的QTE环节)
+[178m] 🔥 [UNKNOWN] 觉得我哦还没死呢。[UNKNOWN] 谢椰死的鼓掌。[UNKNOWN] 是。[UNKNOWN] 你是。[UNKNOWN] 呃哦。[UNKNOWN] 哇哦。[UNKNOWN] 完全还原托里好厉害。[UNKNOWN] 空无的话托利他只有眼睛嘴巴。[UNKNOWN] 我们的职责是修复受伤的时间。[UNKNOWN] 不受伤了你就没有存在的理由了  (💬 喜欢(x4) / 这虚无大底是似了 / 我看米米想分一块 / 米汀不准出来 / 没死透啊)
+[181m] 🔥 [UNKNOWN] 意思吗。[UNKNOWN] 你可以换工作。[UNKNOWN] 现在正在裂缝的空物不在了。[UNKNOWN] 不用再担心了。[UNKNOWN] 问我的我们的职责结束了。[UNKNOWN] 是从回到三女人哦。[UNKNOWN] 三女神大人顺便入眠了。[UNKNOWN] 所以要在这里说再见了。[UNKNOWN] 小道你怎么了  (💬 来我们塞尔达手底下工作吧！ / 三女人大神 / 米：换工作（震声） / 晚安托力 / 喝茶)
+[182m] 🔥 [UNKNOWN] 海拉罗恢复了原样。[UNKNOWN] 该做的事情都做完了。[UNKNOWN] 可你却不开心吗。[UNKNOWN] 啊我懂了。[UNKNOWN] 我不能再陪伴在你身边楼下的。[UNKNOWN] 还有一个强颜欢笑。[UNKNOWN] 应该就是你们说谢谢吧。[UNKNOWN] 我以前还不太明白。[UNKNOWN] 但现在我懂了  (💬 不考虑来我们这边工作吗？ / 托力原来是补天石 / 你走了我怎么打二周目啊；； / 我们还有全收集没凹呢 / Sad)
+[183m] 🔥 [UNKNOWN] 我该走了。[UNKNOWN] 萨达的眉毛。[UNKNOWN] 还是中残了下达。[UNKNOWN] 我真的很高兴能遇见你  (💬 Sad / 谢谢 / 林克呢 / 托哥！别走！ / 阿里嘎多……哦没得多……)
+[184m] 🔥 [UNKNOWN] 您可回来了。[UNKNOWN] 公主又回来了。[UNKNOWN] 脑补得他们的台词。[UNKNOWN] 嗯嗯yes i等。[UNKNOWN] 这不是一直在等林晨回来。[UNKNOWN] 樱桃也在等公主回来。[UNKNOWN] 谢我男送的玩具小花。[UNKNOWN] 我是不可能走到现在的回来的。[UNKNOWN] 然后啊然后怎么  (💬 喜欢(x5) / 两个人都回来了 / 都回来了 / 合理脑补 / 嗯，没准是说开饭了（)
+[185m] 🔥 [UNKNOWN] 啊然后怎么了。[UNKNOWN] 呃嗯又还是开始笑了。[UNKNOWN] 嗯这一段震惊比涕。[UNKNOWN] 是真不知道怎么了。[UNKNOWN] 对哦。[UNKNOWN] 哎林哥他能说话吗。[UNKNOWN] 不是之前刚刚那个看。[UNKNOWN] 是日记还是什么。[UNKNOWN] 说他没办法说话了  (💬 喜欢 / 那确实 吧 / link原来会说话啊） / 开口了 / 翻译大师啊米)
+[186m] 🔥 [UNKNOWN] 谢谢等一下。[UNKNOWN] 谢谢 Us的玩结小花。[UNKNOWN] 谢谢人之间一之间的玩结小花。[UNKNOWN] 谢二三的粉色灯牌。[UNKNOWN] 谢谢灵音的小花花。[UNKNOWN] 谢谢破。[UNKNOWN] 谢谢帕里斯帕劳的小花花。[UNKNOWN] 谢灵魂的触碰的玩具小花。[UNKNOWN] 谢谢灵音的玩结小花  (💬 喜欢(x4) / 恭喜椅子通关 / 哇！林克你居然能说话（震惊） / 是啊 村里文献说的 / 消失的米)
+[186m] 🔥 [UNKNOWN] 谢谢外境的。[UNKNOWN] 小花花。[UNKNOWN] 在指针与童表法的完全撒画。[UNKNOWN] 谢谢哦是被我哦对哦。[UNKNOWN] 被空无吞到的那这里。[UNKNOWN] 也算是他回来了吗。[UNKNOWN] 谢指针与童秒法的。[UNKNOWN] 丸子小花小外套XXG的小呵呵。[UNKNOWN] 是哦粉钻灯牌谢谢  (💬 喜欢(x4) / 恭喜椅子通关 / 林克的声音是被无吞掉的 现在回来了 / 可能都回来了吧 除了托力 / 堂堂完结)
+[186m] 🔥 [UNKNOWN] 约丽丝的玩家才华。[UNKNOWN] 谢谢了。[UNKNOWN] 樊昌的小画花十二星期三的小花花。[UNKNOWN] 请发用户我也想等结吻。[UNKNOWN] 没人抢写很少好像很少。[UNKNOWN] 好像很多。[UNKNOWN] 短裤先切开这个玩件才换谁容易要得。[UNKNOWN] 玩具撒花。[UNKNOWN] 谢谢新天的玩具小花  (💬 喜欢 / 哦，空无吞的呀 / 裂缝消失了说话能力大概也回来了吧 / 主播没电了椅子代播 / 恭喜椅子大神胜利通关)
+[187m] 🔥 [UNKNOWN] 这都是各个地方的。[UNKNOWN] 这个是各个地方的后续了。[UNKNOWN] 可以呀。[UNKNOWN] 你听都还说电没有充上来现在。[UNKNOWN] 我们还没有收服过。[UNKNOWN] 人马。[UNKNOWN] 也该下了都是刚刚好。[UNKNOWN] 六点左右。[UNKNOWN] 虽然没有全升集  (💬 喜欢(x4) / 恭喜椅子大神胜利通关 / 完结撒花 / 我举报，米米用椅子代打通关了！ / 主播被三女神神力封印了)
+[187m] 🔥 [UNKNOWN] 但是我们应该插的东西不多啊。[UNKNOWN] 看一下。[UNKNOWN] 能加速吗。[UNKNOWN] 我想摸你到。[UNKNOWN] 嗯。[UNKNOWN] 是的七没有买。[UNKNOWN] 感觉主要是那个人马。[UNKNOWN] 人马我们也没有收复。[UNKNOWN] 但是感觉这个要全升级很难的  (💬 喜欢(x5) / 喝茶 / 差不多差不多 / 嗯 很圆满了 / 心没有满)
+[188m] 🔥 [UNKNOWN] 因为我们都不知道选什么。[UNKNOWN] 所以不知道烫成扇子不方便。[UNKNOWN] 兵法和对兵法没有然后三其。[UNKNOWN] 黑甲武士我们收到的。[UNKNOWN] 三级的那个应该是白甲。[UNKNOWN] 我们很早说了。[UNKNOWN] 是的这个版本感觉不太等一下。[UNKNOWN] 我看看  (💬 喜欢(x4) / 喝茶 / 主播缺的复制物至少还有冰法和三级黑甲武士 / 竞技场了两个小时然后时间刚好 / 没有对照就不好找了)
+[188m] 🔥 [UNKNOWN] 也不会。[UNKNOWN] 嗯嗯。[UNKNOWN] 啦啦。[UNKNOWN] 出来了。[UNKNOWN] 嗯知道吗。[UNKNOWN] 全说次感觉可以晚上吗。[UNKNOWN] 嗯现在我应该考虑一下。[UNKNOWN] 晚上玩什么哦。[UNKNOWN] 那个他弟弟醒了。[UNKNOWN] 就在床上一直不动的那个弟弟  (💬 喜欢(x4) / 反正任天堂又没有全成就白金，本来就不强迫全收集 / 喝茶 / 要全收集感觉得一晚上吧 / 好耶)
+[189m] 🔥 [UNKNOWN] 我们之前去村子里面。[UNKNOWN] 就好像是神隐之后一直没反应的。[UNKNOWN] 可也活了。[UNKNOWN] 嗯晚上就要看看吧。[UNKNOWN] 晚上再想想玩什么。[UNKNOWN] 咱了s二出来之后才做APP。[UNKNOWN] 以前游戏不好。[UNKNOWN] 全手机嗯理解理解。[UNKNOWN] 这里是林克家吗  (💬 喜欢 / 晚上看看吧 / 晚上要开新坑吗？ / 有候选吗 / 晚上再想都不迟)
+[190m] 🔥 [UNKNOWN] 还是林克家干嘛。[UNKNOWN] 过两天十号。[UNKNOWN] 十号会出那个雷顿雷顿教授的。[UNKNOWN] 没听楚那个玩玩看。[UNKNOWN] 哦对了这里收集印章。[UNKNOWN] 我们也没有收集完。[UNKNOWN] 我们最后一张好像还差四个啊。[UNKNOWN] 云客家在地上了。[UNKNOWN] 原来之前有人说林克家是锦鲤  (💬 喜欢 / 晚上再说吧~ / 是林克家 / 原来林克家不是井底 / 惊讶)
+[190m] 🔥 [UNKNOWN] 每天当真了。[UNKNOWN] 啦。[UNKNOWN] 以前玩过雷霆教授吗。[UNKNOWN] 好像以前在NDS上面玩过一点点。[UNKNOWN] 但好像没有一部完整玩过的。[UNKNOWN] 那个房子里有个绿色的帽子。[UNKNOWN] 这个小东西叫什么来着。[UNKNOWN] 他哥哥回来了吗  (💬 喜欢(x3) / 好哦，到时候看看 / 哈哈哈 / 井底 / 那个房子里有个绿帽子 暗示还挺明显的吧)
+[191m] 🔥 [UNKNOWN] 感觉你这个这个画面。[UNKNOWN] 应该就是他哥哥回来了的意思吧。[UNKNOWN] 啊对红的。[UNKNOWN] 得枯树长老。[UNKNOWN] 嗯应该就是按时他关回来了。[UNKNOWN] 等到了中好了。[UNKNOWN] 鹰派在位的话。[UNKNOWN] 不过味的是什么东西啊。[UNKNOWN] 感觉味的像饼干呢  (💬 喜欢(x3) / 这是他哥回来了 / 林克这一作不是在森林里长大了吧 / 哥哥坐热气球回来了？)
+[192m] 🔥 [UNKNOWN] 啦。[UNKNOWN] 他没有名字。[UNKNOWN] 他好像就叫塞尔达的吗。[UNKNOWN] 要吃饼干你可以用。[UNKNOWN] 淘宝闪购搜索米袋的粮票点。[UNKNOWN] 或者呃。[UNKNOWN] 或者美团搜索米汀零二一二点饼干。[UNKNOWN] 好吧哦我有李子在嘴里了。[UNKNOWN] 难得说  (💬 喜欢(x3) / 我要吃饼干 / 没有喂这是在摸吧 / 烤苹果 / 宫本茂说过林克的绿帽子是因为灵感来自于彼得·潘与罗宾汉)
+[193m] 🔥 [UNKNOWN] 嗯猫猫。[UNKNOWN] 猫猫还看书了吗。[UNKNOWN] 哦魔杖存在这里了。[UNKNOWN] 所以。[UNKNOWN] 棉花糖之后到底有没有好好洗洗啊。[UNKNOWN] 应该有吧。[UNKNOWN] 谢谢冯小颖的粉山灯牌。[UNKNOWN] 嗯直接把我们打回主界面吗。[UNKNOWN] 竟然  (💬 喜欢(x4) / 还有老吴 / 粮票和1212 / 有学问的猫猫 / 裱起来了)
+[194m] 🔥 [UNKNOWN] 哦嗯鱼。[UNKNOWN] 是的既然那没有二初目选项吗。[UNKNOWN] 完全。[UNKNOWN] 我们还能出去吗。[UNKNOWN] 他是有一颗星星哦。[UNKNOWN] 哦。[UNKNOWN] 尚未记住的。[UNKNOWN] 哦可以出去嗯什么。[UNKNOWN] 暗y星之碎片有这么多。[UNKNOWN] 啊倒还挺方便的  (💬 喜欢(x3) / 没有二周目啊 / 现在在进去应该是结局之前？ / 看看有没有人传文件打印一个看看 / 咚咚咚)
+[195m] 🔥 [UNKNOWN] 就说走吧。[UNKNOWN] 是的会指路就还好。[UNKNOWN] 会指路的话。[UNKNOWN] 还好还好。[UNKNOWN] 一。[UNKNOWN] 嗯。[UNKNOWN] 对呀这我们不是该过了吗。[UNKNOWN] 没收集过的在哪儿啊。[UNKNOWN] 什么意思啊。[UNKNOWN] 我没有自己判断有没有收起过吗  (💬 喜欢(x3) / 哈哈哈 / 我们有漏这么多东西吗 / 心碎才一半多一单啊 / 和旷野之息一样啊。回到救公主之前，给你多一颗星星)
+[195m] 🔥 [UNKNOWN] 怎么这样。[UNKNOWN] 白色啊。[UNKNOWN] 力量碎片那一下。[UNKNOWN] 本来想着那可以拿一下。[UNKNOWN] 那现在还是那还是别拿了。[UNKNOWN] 那还是别拿了。[UNKNOWN] 走吧走了。[UNKNOWN] 是的。[UNKNOWN] 很想着去收集一下呢。[UNKNOWN] 等一下  (💬 喜欢(x5) / 白色 / 这个是显示你盖过的吧 / xs / ohno……)
+[197m] 🔥 [UNKNOWN] 没听还有出现一下。[UNKNOWN] 这里没电关机了都。[UNKNOWN] 嗯。[UNKNOWN] 现在充上来了。[UNKNOWN] 估计是乐乐。[UNKNOWN] 能回来了以后启动了启动资本呗。[UNKNOWN] 准备一张照片。[UNKNOWN] 嗯嗯。[UNKNOWN] 主要感觉也不用衣服。[UNKNOWN] 其实一会儿不在的话  (💬 喜欢(x3) / 等你出现 / 手柄给我 我替你拿 / 现在能回来了了吗？ / 没电的好彻底)
+[198m] 🔥 [UNKNOWN] 现在看看这边好像也不是很好。[UNKNOWN] 这不是很好看游戏的样子。[UNKNOWN] 没有连。[UNKNOWN] 嗯。[UNKNOWN] 没有。[UNKNOWN] 空学抄网的话没有加速的话。[UNKNOWN] 好像不太方便。[UNKNOWN] 算了。[UNKNOWN] 是的。[UNKNOWN] 是置底也完结了  (💬 喜欢(x6) / 谢谢(x3) / 这个不会引来山药ai / 没有魔法 / 逛商店要魔法吧)
+[199m] 🔥 [UNKNOWN] 智慧的在线也完结了。[UNKNOWN] 就先到这儿了吧。[UNKNOWN] 嗯。[UNKNOWN] 走了走了。[UNKNOWN] 我们今天下午。[UNKNOWN] 今天的下午台也差不多就到这里了。[UNKNOWN] 明天留一点时间稍微去睡一睡。[UNKNOWN] 大家。[UNKNOWN] 晚上再见吧还在闪耀  (💬 喜欢(x12) / 谢谢(x5) / 拜拜拜拜(x3) / 算了算了 / 白白喵)
+[199m] 🔥 [UNKNOWN] 晚上做什么。[UNKNOWN] 可能晚上再想。[UNKNOWN] 晚上就要考虑吧。[UNKNOWN] 下一步赛散不散。[UNKNOWN] 应该就是织梦到了当。[UNKNOWN] 嗯嗯再等等吗谢谢。[UNKNOWN] 叶峰在烟风闹过无常。[UNKNOWN] 虽然明天也还没有饿去休息一会儿。[UNKNOWN] 那么大家在打野拜拜  (💬 喜欢(x7) / 拜拜拜拜(x5) / 拜拜米米 / 谢谢 / 晚上再见，米米)
+[200m] 🔥 [UNKNOWN] 你会被插队吗。[UNKNOWN] 什么叫被插队。[UNKNOWN] 现在没有排上。[UNKNOWN] 没有给他赔上漆啊。[UNKNOWN] 只是说下一步应该是致梦的。[UNKNOWN] 不是说下一个要完成。[UNKNOWN] 梦的这马上要玩的是什么呢。[UNKNOWN] 只是说他在塞尔达传说。[UNKNOWN] 这个赛道里面它是下一个  (💬 拜拜拜拜(x14) / 喜欢(x12) / 8888 / 拜拜米米 / 888)
+[200m] 🔥 [UNKNOWN] 不代表在米汀的代玩游戏里面。[UNKNOWN] 他是下一个。[UNKNOWN] 暂时哦不到时候。[UNKNOWN] 中间应该要提一提。[UNKNOWN] 嗯那么晚上再见。[UNKNOWN] 拜谢谢大家了那看。[UNKNOWN] 我们赛达传说智慧的再现最钟馗。[UNKNOWN] 谢谢大家��看我们椅子通关啊  (💬 拜拜拜拜(x12) / 喜欢(x11) / 8888 / 888 / 晚上看看了)
+[201m] 🔥 [UNKNOWN] 拜。[UNKNOWN] 谢谢叶风的鼓掌谢谢乐一景。[UNKNOWN] 谢谢乐一景的喜欢画画。[UNKNOWN] 谢谢你的小花花  (💬 拜拜拜拜(x9) / 8888 / 喜欢 / 888 / 哈哈哈)
+[204m] 🔥 [UNKNOWN] 谢谢青眼的粉色灯牌。[UNKNOWN] 好了大家拜  (💬 喜欢 / 拜拜拜拜 / 晚上见，好好休息)
