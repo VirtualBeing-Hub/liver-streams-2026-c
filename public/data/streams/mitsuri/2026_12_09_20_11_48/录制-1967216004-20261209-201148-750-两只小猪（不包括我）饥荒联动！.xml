@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="#s"?>
+<i>
+  <!--
+mikufans录播姬 2.18.1-codex-danmaku-reconnect-singleflight.1+22.Branch.codex-danmaku-reconnect-singleflight.Sha.d7fd76001d74eb4aa01441c7793be8d779309d55
+https://rec.danmuji.org/user/danmaku/
+本文件的弹幕信息兼容mikufans主站视频弹幕XML格式
+本XML自带样式可以在浏览器里打开（推荐使用Chrome）
+
+sc 为SuperChat
+gift为礼物
+guard为上船
+
+attribute "raw" 为原始数据
+-->
+  <chatserver>chat.bilibili.com</chatserver>
+  <chatid>0</chatid>
+  <mission>0</mission>
+  <maxlimit>1000</maxlimit>
+  <state>0</state>
+  <real_name>0</real_name>
+  <source>0</source>
+  <BililiveRecorder version="2.18.1-codex-danmaku-reconnect-singleflight.1+22" />
+  <BililiveRecorderRecordInfo roomid="1967216004" shortid="0" name="三理Mit3uri" title="两只小猪（不包括我）饥荒联动！" areanameparent="虚拟主播" areanamechild="虚拟日常" start_time="2026-12-09T20:11:48.9643280+08:00" />
+  <BililiveRecorderXmlStyle><z:stylesheet version="1.0" id="s" xml:id="s" xmlns:z="http://www.w3.org/1999/XSL/Transform"><z:output method="html"/><z:template match="/"><html><meta name="viewport" content="width=device-width"/><title>mikufans录播姬弹幕文件 - <z:value-of select="/i/BililiveRecorderRecordInfo/@name"/></title><style>body{margin:0}h1,h2,p,table{margin-left:5px}table{border-spacing:0}td,th{border:1px solid grey;padding:1px}th{position:sticky;top:0;background:#4098de}tr:hover{background:#d9f4ff}div{overflow:auto;max-height:80vh;max-width:100vw;width:fit-content}</style><h1><a href="https://rec.danmuji.org">mikufans录播姬</a>弹幕XML文件</h1><p>本文件不支持在 IE 浏览器里预览，请使用 Chrome Firefox Edge 等浏览器。</p><p>文件用法参考文档 <a href="https://rec.danmuji.org/user/danmaku/">https://rec.danmuji.org/user/danmaku/</a></p><table><tr><td>录播姬版本</td><td><z:value-of select="/i/BililiveRecorder/@version"/></td></tr><tr><td>房间号</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@roomid"/></td></tr><tr><td>主播名</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@name"/></td></tr><tr><td>录制开始时间</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@start_time"/></td></tr><tr><td><a href="#d">弹幕</a></td><td>共<z:value-of select="count(/i/d)"/>条记录</td></tr><tr><td><a href="#guard">上船</a></td><td>共<z:value-of select="count(/i/guard)"/>条记录</td></tr><tr><td><a href="#sc">SC</a></td><td>共<z:value-of select="count(/i/sc)"/>条记录</td></tr><tr><td><a href="#gift">礼物</a></td><td>共<z:value-of select="count(/i/gift)"/>条记录</td></tr></table><h2 id="d">弹幕</h2><div id="dm"><table><tr><th>用户名</th><th>出现时间</th><th>用户ID</th><th>弹幕</th><th>参数</th></tr><z:for-each select="/i/d"><tr><td><z:value-of select="@user"/></td><td></td><td></td><td><z:value-of select="."/></td><td><z:value-of select="@p"/></td></tr></z:for-each></table></div><script>Array.from(document.querySelectorAll('#dm tr')).slice(1).map(t=>t.querySelectorAll('td')).forEach(t=>{let p=t[4].textContent.split(','),a=p[0];t[1].textContent=`${(Math.floor(a/60/60)+'').padStart(2,0)}:${(Math.floor(a/60%60)+'').padStart(2,0)}:${(a%60).toFixed(3).padStart(6,0)}`;t[2].innerHTML=`&lt;a target=_blank rel="nofollow noreferrer" href="https://space.bilibili.com/${p[6]}"&gt;${p[6]}&lt;/a&gt;`})</script><h2 id="guard">舰长购买</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>舰长等级</th><th>购买数量</th><th>出现时间</th></tr><z:for-each select="/i/guard"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="@level"/></td><td><z:value-of select="@count"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div><h2 id="sc">SuperChat 醒目留言</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>内容</th><th>显示时长</th><th>价格</th><th>出现时间</th></tr><z:for-each select="/i/sc"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="."/></td><td><z:value-of select="@time"/></td><td><z:value-of select="@price"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div><h2 id="gift">礼物</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>礼物名</th><th>礼物数量</th><th>出现时间</th></tr><z:for-each select="/i/gift"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="@giftname"/></td><td><z:value-of select="@giftcount"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div></html></z:template></z:stylesheet></BililiveRecorderXmlStyle>
+  <gift ts="0.377" user="啊啊啊啊-__-" uid="646820829" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="12.502,1,25,16777215,1796818322090,0,292763262,0" user="claim77">榨金理神</d>
+  <d p="13.803,1,25,16777215,1796818324222,0,1328864,0" user="莉莉家的典狱长">看你</d>
+  <gift ts="14.651" user="小鞠知顺花" uid="515184815" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="14.651,1,25,16777215,1796818324318,0,404628927,0" user="zwsc要人命">看你</d>
+  <d p="17.704,1,25,16777215,1796818327161,0,1411085596,0" user="小小七海az">看你</d>
+  <d p="19.001,1,25,16777215,1796818328732,0,1411085596,0" user="小小七海az">疑问</d>
+  <d p="19.845,1,25,16777215,1796818329352,0,89293246,0" user="可可碎片星冰乐">看你</d>
+  <d p="20.303,1,25,14893055,1796818330130,0,1719166469,0" user="_Swhaze">[UPOWER_2030198123_看你]</d>
+  <d p="29.399,1,25,16777215,1796818339164,0,292763262,0" user="claim77">大卫带</d>
+  <d p="30.284,1,25,14893055,1796818339750,0,6505731,0" user="Lu_luluul">看你</d>
+  <gift ts="30.284" user="That9255" uid="367450032" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="31.621,1,25,16777215,1796818342074,0,20452305,0" user="白河豚怎么你了">笑死</d>
+  <d p="31.621,1,25,16777215,1796818342212,0,9195529,0" user="_xianglin_">真的🐷来了</d>
+  <d p="56.731,1,25,65532,1796818366149,0,1500568,0" user="我试了三年了">看你</d>
+  <d p="56.732,1,25,14893055,1796818366438,0,313165160,0" user="犬来小八">谁是🐷一看便知</d>
+  <d p="59.305,1,25,16777215,1796818368788,0,1411085596,0" user="小小七海az">看你</d>
+  <d p="63.200,4,25,14893055,1796818373735,0,50467252,0" user="Jenn1G弹灌饼">谁是🐷一看便知</d>
+  <d p="64.510,1,25,16777215,1796818374681,0,402620493,0" user="Sakuraせつみ">看你</d>
+  <gift ts="73.177" user="剑来不了" uid="313081306" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="74.899,1,25,14893055,1796818385190,0,383711170,0" user="Pecco丶">我去不早说</d>

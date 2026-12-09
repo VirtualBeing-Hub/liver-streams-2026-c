@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="#s"?>
+<i>
+  <!--
+mikufans录播姬 2.18.1-codex-danmaku-reconnect-singleflight.1+22.Branch.codex-danmaku-reconnect-singleflight.Sha.d7fd76001d74eb4aa01441c7793be8d779309d55
+https://rec.danmuji.org/user/danmaku/
+本文件的弹幕信息兼容mikufans主站视频弹幕XML格式
+本XML自带样式可以在浏览器里打开（推荐使用Chrome）
+
+sc 为SuperChat
+gift为礼物
+guard为上船
+
+attribute "raw" 为原始数据
+-->
+  <chatserver>chat.bilibili.com</chatserver>
+  <chatid>0</chatid>
+  <mission>0</mission>
+  <maxlimit>1000</maxlimit>
+  <state>0</state>
+  <real_name>0</real_name>
+  <source>0</source>
+  <BililiveRecorder version="2.18.1-codex-danmaku-reconnect-singleflight.1+22" />
+  <BililiveRecorderRecordInfo roomid="1820703922" shortid="0" name="花礼Harei" title="悠闲小鼠^^" areanameparent="网游" areanamechild="英雄联盟" start_time="2026-12-09T20:11:50.7957242+08:00" />
+  <BililiveRecorderXmlStyle><z:stylesheet version="1.0" id="s" xml:id="s" xmlns:z="http://www.w3.org/1999/XSL/Transform"><z:output method="html"/><z:template match="/"><html><meta name="viewport" content="width=device-width"/><title>mikufans录播姬弹幕文件 - <z:value-of select="/i/BililiveRecorderRecordInfo/@name"/></title><style>body{margin:0}h1,h2,p,table{margin-left:5px}table{border-spacing:0}td,th{border:1px solid grey;padding:1px}th{position:sticky;top:0;background:#4098de}tr:hover{background:#d9f4ff}div{overflow:auto;max-height:80vh;max-width:100vw;width:fit-content}</style><h1><a href="https://rec.danmuji.org">mikufans录播姬</a>弹幕XML文件</h1><p>本文件不支持在 IE 浏览器里预览，请使用 Chrome Firefox Edge 等浏览器。</p><p>文件用法参考文档 <a href="https://rec.danmuji.org/user/danmaku/">https://rec.danmuji.org/user/danmaku/</a></p><table><tr><td>录播姬版本</td><td><z:value-of select="/i/BililiveRecorder/@version"/></td></tr><tr><td>房间号</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@roomid"/></td></tr><tr><td>主播名</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@name"/></td></tr><tr><td>录制开始时间</td><td><z:value-of select="/i/BililiveRecorderRecordInfo/@start_time"/></td></tr><tr><td><a href="#d">弹幕</a></td><td>共<z:value-of select="count(/i/d)"/>条记录</td></tr><tr><td><a href="#guard">上船</a></td><td>共<z:value-of select="count(/i/guard)"/>条记录</td></tr><tr><td><a href="#sc">SC</a></td><td>共<z:value-of select="count(/i/sc)"/>条记录</td></tr><tr><td><a href="#gift">礼物</a></td><td>共<z:value-of select="count(/i/gift)"/>条记录</td></tr></table><h2 id="d">弹幕</h2><div id="dm"><table><tr><th>用户名</th><th>出现时间</th><th>用户ID</th><th>弹幕</th><th>参数</th></tr><z:for-each select="/i/d"><tr><td><z:value-of select="@user"/></td><td></td><td></td><td><z:value-of select="."/></td><td><z:value-of select="@p"/></td></tr></z:for-each></table></div><script>Array.from(document.querySelectorAll('#dm tr')).slice(1).map(t=>t.querySelectorAll('td')).forEach(t=>{let p=t[4].textContent.split(','),a=p[0];t[1].textContent=`${(Math.floor(a/60/60)+'').padStart(2,0)}:${(Math.floor(a/60%60)+'').padStart(2,0)}:${(a%60).toFixed(3).padStart(6,0)}`;t[2].innerHTML=`&lt;a target=_blank rel="nofollow noreferrer" href="https://space.bilibili.com/${p[6]}"&gt;${p[6]}&lt;/a&gt;`})</script><h2 id="guard">舰长购买</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>舰长等级</th><th>购买数量</th><th>出现时间</th></tr><z:for-each select="/i/guard"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="@level"/></td><td><z:value-of select="@count"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div><h2 id="sc">SuperChat 醒目留言</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>内容</th><th>显示时长</th><th>价格</th><th>出现时间</th></tr><z:for-each select="/i/sc"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="."/></td><td><z:value-of select="@time"/></td><td><z:value-of select="@price"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div><h2 id="gift">礼物</h2><div><table><tr><th>用户名</th><th>用户ID</th><th>礼物名</th><th>礼物数量</th><th>出现时间</th></tr><z:for-each select="/i/gift"><tr><td><z:value-of select="@user"/></td><td><a rel="nofollow noreferrer"><z:attribute name="href"><z:text>https://space.bilibili.com/</z:text><z:value-of select="@uid" /></z:attribute><z:value-of select="@uid"/></a></td><td><z:value-of select="@giftname"/></td><td><z:value-of select="@giftcount"/></td><td><z:value-of select="@ts"/></td></tr></z:for-each></table></div></html></z:template></z:stylesheet></BililiveRecorderXmlStyle>
+  <d p="2.220,1,25,14893055,1796818314634,0,4941873,0" user="居巡">[花礼Harei收藏集表情包_妈咪]</d>
+  <d p="4.854,4,25,14893055,1796818316301,0,512024970,0" user="Mashiro155">[花礼Harei收藏集表情包_加载]</d>
+  <d p="4.854,4,25,14893055,1796818316793,0,21251768,0" user="暝嗜">[花礼Harei收藏集表情包_何意味]</d>
+  <d p="6.178,4,25,14893055,1796818318084,0,412827593,0" user="予澈い">[花礼Harei收藏集表情包_prpr]</d>
+  <d p="6.179,4,25,14893055,1796818318354,0,485070,0" user="大黑鼠的暴躁铁块">？</d>
+  <d p="6.179,1,25,16777215,1796818318413,0,500917392,0" user="用户194837ixheb738">？</d>
+  <d p="6.179,1,25,16777215,1796818318623,0,253490365,0" user="丛刃悠米">何意</d>
+  <d p="7.425,1,25,14893055,1796818319753,0,177715395,0" user="閃丨光">？</d>
+  <d p="12.622,1,25,14893055,1796818324897,0,3493265187801889,0" user="恒温示意">[花礼Harei收藏集表情包_何意味]</d>
+  <d p="13.016,4,25,14893055,1796818324595,0,190946524,0" user="黎音の小鲵酥Q">何意</d>
+  <d p="14.343,1,25,14893055,1796818325875,0,197730,0" user="麦道威尔">？</d>
+  <d p="14.343,1,25,14893055,1796818326494,0,1283820,0" user="七夜怜QAQ">何意</d>
+  <d p="14.343,1,25,16777215,1796818326760,0,629548018,0" user="聆星音">[花礼Harei收藏集表情包_哈气]</d>
+  <d p="16.520,4,25,14893055,1796818328562,0,485070,0" user="大黑鼠的暴躁铁块">又是你妈妈又是你妈妈又是你妈妈</d>
+  <d p="16.843,4,25,14893055,1796818328989,0,3461581952256234,0" user="三陈小祥-xxx">比心</d>
+  <d p="17.830,1,25,16777215,1796818329381,0,500917392,0" user="用户194837ixheb738">np</d>
+  <d p="20.801,1,25,16777215,1796818332901,0,433508132,0" user="逍遥君_Official">[花礼Harei收藏集表情包_真的155]</d>
+  <d p="21.724,1,25,16772431,1796818332971,0,9297196,0" user="黑糖炒栗">懒得喷</d>
+  <d p="23.397,4,25,14893055,1796818335112,0,1495732540,0" user="低调的15字">[花礼Harei收藏集表情包_何意味]</d>
+  <d p="23.397,4,25,14893055,1796818335727,0,3546766240647637,0" user="好像有个会1">有个武器卡池名字叫花礼</d>
+  <d p="24.705,1,25,14893055,1796818335968,0,386110100,0" user="超级斗丁">hl花礼</d>
+  <d p="24.706,4,25,14893055,1796818337022,0,57125818,0" user="随便叫个啥喵">[花礼Harei收藏集表情包_口水黄豆]</d>
+  <d p="25.624,1,25,14893055,1796818337339,0,3493265187801889,0" user="恒温示意">[花礼Harei收藏集表情包_prpr]</d>
+  <d p="28.275,1,25,16777215,1796818339555,0,253490365,0" user="丛刃悠米">何意</d>
+  <d p="28.275,4,25,14893055,1796818339882,0,3493123349023394,0" user="黍雲砚">onp</d>
+  <d p="28.275,1,25,14893055,1796818340050,0,3493265187801889,0" user="恒温示意">哈哈哈哈</d>
+  <d p="28.675,1,25,16777215,1796818340515,0,1768261814,0" user="東風夏夜寒蝉">哈哈哈哈</d>
+  <d p="34.760,1,25,16777215,1796818346468,0,13072354,0" user="明前奶绿的儿子">我砍我再砍</d>
+  <d p="34.760,1,25,16777215,1796818346940,0,5596982,0" user="来い春">别硬蹭</d>
+  <d p="37.320,1,25,14893055,1796818348775,0,3493265187801889,0" user="恒温示意">哈哈哈哈</d>
+  <d p="37.696,1,25,16777215,1796818349580,0,1768261814,0" user="東風夏夜寒蝉">饿了想吃</d>
+  <d p="37.696,1,25,14893055,1796818350133,0,19088544,0" user="马猴烧酒练习生">叫你名字你可以起诉了吧这算侵权了吧</d>
+  <d p="39.920,4,25,14893055,1796818351254,0,74150052,0" user="小鼠家的北鱼">哈哈哈哈</d>
+  <d p="42.521,1,25,14893055,1796818354099,0,3493265187801889,0" user="恒温示意">哈哈哈哈</d>
+  <d p="48.098,4,25,14893055,1796818360150,0,1346944,0" user="竹达小愛Akiayana_zZ">鼠爱大米</d>
+  <d p="49.341,1,25,16777215,1796818361024,0,1768261814,0" user="東風夏夜寒蝉">小鼠天使</d>
+  <d p="50.324,1,25,14893055,1796818361573,0,4941873,0" user="居巡">[花礼Harei收藏集表情包_加载]</d>
+  <gift ts="50.739" user="史上最大大雪球" uid="491175249" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="50.739,1,25,65532,1796818362729,0,1454911,0" user="阳炎aqua">[花礼Harei收藏集表情包_真的155]</d>
+  <gift ts="52.060" user="linkxyz" uid="13439867" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="54.267,4,25,14893055,1796818365589,0,56922358,0" user="妄想症Echo">这么早吗</d>
+  <d p="54.267,4,25,14893055,1796818365750,0,74150052,0" user="小鼠家的北鱼">雪泽</d>
+  <d p="54.268,4,25,14893055,1796818366194,0,174394950,0" user="轮回Avalon">雪绘？</d>
+  <d p="56.823,1,25,16777215,1796818369027,0,505283154,0" user="瑞弥岁悠灵栞礼米帕___">那个雪绘？</d>
+  <d p="57.245,1,25,14893055,1796818368561,0,64509,0" user="喵喵秒咕咕">有好看的了</d>
+  <d p="59.853,4,25,14893055,1796818372185,0,166225717,0" user="小鼠家的波斯猫">雪绘？</d>
+  <d p="61.100,4,25,14893055,1796818372402,0,1346944,0" user="竹达小愛Akiayana_zZ">港啥</d>
+  <d p="64.999,1,25,16777215,1796818377199,0,433508132,0" user="逍遥君_Official">册那</d>
+  <d p="65.918,4,25,14893055,1796818377914,0,142546351,0" user="青蛇书生">今晚就挂在这儿当工作背景音了</d>
+  <d p="66.298,1,25,14893055,1796818377707,0,652231,0" user="枯树独鸣伤">[花礼Harei收藏集表情包_何意味]</d>
+  <d p="67.217,1,25,16777215,1796818379298,0,505283154,0" user="瑞弥岁悠灵栞礼米帕___">不是雪泽？</d>
+  <d p="67.596,1,25,14893055,1796818379847,0,386110100,0" user="超级斗丁">雪绘[捂脸]</d>
+  <d p="68.518,1,25,16772431,1796818380216,0,9297196,0" user="黑糖炒栗">[花礼Harei收藏集表情包_何意味]</d>
+  <gift ts="68.965" user="That9255" uid="367450032" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="68.966,1,25,14893055,1796818381161,0,3493120641599861,0" user="ZJWC">[花礼Harei收藏集表情包_何意味]</d>
+  <d p="68.966,1,25,14893055,1796818381207,0,19088544,0" user="马猴烧酒练习生">小鼠保佑</d>
+  <d p="69.865,1,25,16777215,1796818381604,0,20094090,0" user="Jill点一杯SugarRush">哇嘎哩共</d>
+  <d p="69.866,1,25,14893055,1796818382312,0,35856097,0" user="仿生猫梦不到电子鼠">[花礼Harei收藏集表情包_何意味]</d>
+  <gift ts="70.201" user="芝士坦丁堡_Official" uid="16988342" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="70.201,4,25,14893055,1796818382136,0,504984608,0" user="一五五小鼠家养P酱">[花礼Harei收藏集表情包_何意味]</d>
+  <gift ts="71.543" user="lovehappyyyy" uid="925570" giftname="粉丝团灯牌" giftcount="1" />
+  <d p="71.543,1,25,14893055,1796818383081,0,652231,0" user="枯树独鸣伤">哈哈哈哈</d>
+  <gift ts="72.842" user="That9255" uid="367450032" giftname="喜欢你" giftcount="1" />
